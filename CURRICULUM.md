@@ -12,9 +12,9 @@ The full detailed curriculum with research foundations is in this file.
 <!--
 CURRICULUM LICENSE
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0)
-Free to use and adapt for non-commercial purposes with attribution to LUMIO.
+Free to use and adapt for non-commercial purposes with attribution to JONAKI.
 Commercial use requires written permission.
-Original publication: github.com/henaswarnali-tech/Lumio — March 2026
+Original publication: github.com/henaswarnali-tech/JONAKI — March 2026
 -->
 
 # JONAKI Curriculum — The Full Picture
@@ -26,11 +26,11 @@ Original publication: github.com/henaswarnali-tech/Lumio — March 2026
 
 This document exists because one person sat down and tried to answer an uncomfortable question: why does every platform that claims to serve the world's most excluded learners still quietly assume those learners have internet access, a functioning school, a stable home, and a brain that works the way the system was built for?
 
-LUMIO started as an answer to that question. This curriculum document is where the thinking behind it lives.
+JONAKI started as an answer to that question. This curriculum document is where the thinking behind it lives.
 
-If you're a developer deciding whether to contribute — this will tell you what you'd be building and why it's designed the way it is. If you're an educator who wants to improve a unit — this will give you the research context behind every decision so you can make a better one. If you're a translator bringing LUMIO to a new language community — this will help you understand what's culturally non-negotiable and what's open to local interpretation. If you're a student who somehow stumbled into this file — welcome. You deserve to know exactly what we think you're capable of.
+If you're a developer deciding whether to contribute — this will tell you what you'd be building and why it's designed the way it is. If you're an educator who wants to improve a unit — this will give you the research context behind every decision so you can make a better one. If you're a translator bringing JONAKI to a new language community — this will help you understand what's culturally non-negotiable and what's open to local interpretation. If you're a student who somehow stumbled into this file — welcome. You deserve to know exactly what we think you're capable of.
 
-This is not a neutral document. It is built on the belief that the children and adults LUMIO serves are not charity cases or passive recipients of someone else's generosity. They are learners. They are intelligent. They are already doing remarkable things with very little. LUMIO's job is to put tools in their hands and get out of the way.
+This is not a neutral document. It is built on the belief that the children and adults JONAKI serves are not charity cases or passive recipients of someone else's generosity. They are learners. They are intelligent. They are already doing remarkable things with very little. JONAKI's job is to put tools in their hands and get out of the way.
 
 We're still building this. Some sections need expert review — those are marked. Some decisions we're less certain about than others — those are noted. If you spot something wrong, something missing, or something that could be better: please tell us. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -63,33 +63,33 @@ GRADUATION  →  Certificates + Portfolio + Transcript + Ready for what's next
 
 Before we get into the detail, it's worth being honest about where this comes from.
 
-LUMIO's curriculum draws on decades of education research, but it also draws on something research alone can't provide — direct observation of what happens to children and adults when the system fails them, and what they do anyway. We've tried to hold both of those things at once: the rigour of evidence and the wisdom of lived experience.
+JONAKI's curriculum draws on decades of education research, but it also draws on something research alone can't provide — direct observation of what happens to children and adults when the system fails them, and what they do anyway. We've tried to hold both of those things at once: the rigour of evidence and the wisdom of lived experience.
 
 Here are the foundational ideas that shaped every decision in this document.
 
-**Mastery learning works.** Benjamin Bloom's 1968 research showed that when students are given the time and support they need, the vast majority of them can achieve the same outcomes as the highest performers in a time-limited class. The problem is not the student. The problem is the constraint on time. LUMIO removes that constraint entirely. There are no deadlines, no time pressure, and no limit on retakes. This isn't a concession to low expectations — it's the opposite. It's the structural change that actually produces mastery.
+**Mastery learning works.** Benjamin Bloom's 1968 research showed that when students are given the time and support they need, the vast majority of them can achieve the same outcomes as the highest performers in a time-limited class. The problem is not the student. The problem is the constraint on time. JONAKI removes that constraint entirely. There are no deadlines, no time pressure, and no limit on retakes. This isn't a concession to low expectations — it's the opposite. It's the structural change that actually produces mastery.
 
-**The "not yet" matters more than you'd think.** Carol Dweck's decades of research on growth mindset demonstrates that how students interpret difficulty determines whether they persist through it. Students who are told they are "wrong" or "failed" tend to disengage. Students who understand that they haven't mastered something *yet* tend to return. Every piece of LUMIO's assessment language is designed around this — not as a feel-good gimmick but as a pedagogical decision grounded in evidence.
+**The "not yet" matters more than you'd think.** Carol Dweck's decades of research on growth mindset demonstrates that how students interpret difficulty determines whether they persist through it. Students who are told they are "wrong" or "failed" tend to disengage. Students who understand that they haven't mastered something *yet* tend to return. Every piece of JONAKI's assessment language is designed around this — not as a feel-good gimmick but as a pedagogical decision grounded in evidence.
 
-**Trauma changes the brain and the classroom.** Bruce Perry and Bessel van der Kolk's research on childhood trauma is unambiguous: a child who has experienced chronic stress, violence, or neglect cannot access the prefrontal cortex — the thinking, reasoning part of the brain — in the same way as a child who feels safe. This has enormous implications for any curriculum targeting vulnerable learners. Teaching methods that create further stress, shame, or anxiety make learning physiologically harder. LUMIO's design — no rankings, no public failure, no time pressure, private emotional processing — isn't softness. It's neuroscience.
+**Trauma changes the brain and the classroom.** Bruce Perry and Bessel van der Kolk's research on childhood trauma is unambiguous: a child who has experienced chronic stress, violence, or neglect cannot access the prefrontal cortex — the thinking, reasoning part of the brain — in the same way as a child who feels safe. This has enormous implications for any curriculum targeting vulnerable learners. Teaching methods that create further stress, shame, or anxiety make learning physiologically harder. JONAKI's design — no rankings, no public failure, no time pressure, private emotional processing — isn't softness. It's neuroscience.
 
-**Self-determination drives learning.** Deci and Ryan's Self-Determination Theory identifies three core human needs that predict intrinsic motivation: autonomy (the sense that you are in control of your choices), competence (the sense that you are growing and capable), and relatedness (the sense that you belong to something). LUMIO is designed to satisfy all three. Students choose their own pathway. Mastery-based progression builds genuine competence. The community and shared purpose create belonging.
+**Self-determination drives learning.** Deci and Ryan's Self-Determination Theory identifies three core human needs that predict intrinsic motivation: autonomy (the sense that you are in control of your choices), competence (the sense that you are growing and capable), and relatedness (the sense that you belong to something). JONAKI is designed to satisfy all three. Students choose their own pathway. Mastery-based progression builds genuine competence. The community and shared purpose create belonging.
 
-**The brain can grow.** Michael Merzenich's research on neuroplasticity — the brain's ability to restructure itself in response to learning — is foundational to how LUMIO talks about intelligence with students. Every learner we serve has likely been told, explicitly or implicitly, that they are not smart enough, not fast enough, or simply too far behind. Neuroplasticity research offers a corrective that is not a platitude but a documented biological fact: every time you learn something new, your brain physically changes. You are not fixed. You are in progress.
+**The brain can grow.** Michael Merzenich's research on neuroplasticity — the brain's ability to restructure itself in response to learning — is foundational to how JONAKI talks about intelligence with students. Every learner we serve has likely been told, explicitly or implicitly, that they are not smart enough, not fast enough, or simply too far behind. Neuroplasticity research offers a corrective that is not a platitude but a documented biological fact: every time you learn something new, your brain physically changes. You are not fixed. You are in progress.
 
-**Phonics works for literacy.** The evidence base for systematic phonics instruction is among the most robust in all of educational research (National Reading Panel, 2000; UK Rose Review, 2006). LUMIO's early literacy units follow a systematic phonics approach — not because it's fashionable but because decades of comparison studies show it produces better outcomes for more learners, particularly those who don't have strong reading models at home.
+**Phonics works for literacy.** The evidence base for systematic phonics instruction is among the most robust in all of educational research (National Reading Panel, 2000; UK Rose Review, 2006). JONAKI's early literacy units follow a systematic phonics approach — not because it's fashionable but because decades of comparison studies show it produces better outcomes for more learners, particularly those who don't have strong reading models at home.
 
-**Language acquisition follows patterns.** Stephen Krashen's Input Hypothesis proposes that language is acquired through comprehensible input — exposure to language that is just slightly above the learner's current level. LUMIO's mandatory English thread is structured around this: starting with the alphabet and spoken greetings, moving incrementally through sentences, paragraphs, and eventually professional communication. English is never drilled in isolation from meaning.
+**Language acquisition follows patterns.** Stephen Krashen's Input Hypothesis proposes that language is acquired through comprehensible input — exposure to language that is just slightly above the learner's current level. JONAKI's mandatory English thread is structured around this: starting with the alphabet and spoken greetings, moving incrementally through sentences, paragraphs, and eventually professional communication. English is never drilled in isolation from meaning.
 
-**Financial literacy education has evidence behind it.** The OECD's research on financial literacy across 18 countries found that financial education significantly improves financial behaviour when it is taught early, practically, and in ways that connect to students' real lives. LUMIO's financial education starts in Grade 4 and deepens throughout every pathway — not as a business elective but as a fundamental life skill that every student, in every pathway, deserves.
+**Financial literacy education has evidence behind it.** The OECD's research on financial literacy across 18 countries found that financial education significantly improves financial behaviour when it is taught early, practically, and in ways that connect to students' real lives. JONAKI's financial education starts in Grade 4 and deepens throughout every pathway — not as a business elective but as a fundamental life skill that every student, in every pathway, deserves.
 
-**Creativity can be developed.** The research basis for treating creativity as a learnable skill rather than an innate trait comes from multiple directions — cognitive psychology (Guilford's divergent thinking research), education (Ken Robinson's work on creative education), and economics (NESTA's research on the creative economy). LUMIO teaches specific, practicable creativity techniques across all pathways because the evidence suggests this works.
+**Creativity can be developed.** The research basis for treating creativity as a learnable skill rather than an innate trait comes from multiple directions — cognitive psychology (Guilford's divergent thinking research), education (Ken Robinson's work on creative education), and economics (NESTA's research on the creative economy). JONAKI teaches specific, practicable creativity techniques across all pathways because the evidence suggests this works.
 
-**Biodiversity loss is accelerating.** The IPBES Global Assessment (2019) found that around one million plant and animal species are currently threatened with extinction — more than at any previous point in human history. This is the scientific context for LUMIO's biodiversity curriculum. It is not environmental sentiment. It is documented fact with direct implications for the food systems, water systems, and economies that LUMIO students live within.
+**Biodiversity loss is accelerating.** The IPBES Global Assessment (2019) found that around one million plant and animal species are currently threatened with extinction — more than at any previous point in human history. This is the scientific context for JONAKI's biodiversity curriculum. It is not environmental sentiment. It is documented fact with direct implications for the food systems, water systems, and economies that JONAKI students live within.
 
-**Climate change is a justice issue, not just a science issue.** The IPCC's Sixth Assessment Report (2022) confirms what climate justice advocates have documented for decades: the communities most severely affected by climate change are predominantly those in low-income countries that have contributed least to global emissions. Bangladesh, to pick one example directly relevant to LUMIO's origin, is among the most climate-vulnerable countries in the world despite producing a small fraction of global emissions. Teaching climate change without teaching climate justice is incomplete education.
+**Climate change is a justice issue, not just a science issue.** The IPCC's Sixth Assessment Report (2022) confirms what climate justice advocates have documented for decades: the communities most severely affected by climate change are predominantly those in low-income countries that have contributed least to global emissions. Bangladesh, to pick one example directly relevant to JONAKI's origin, is among the most climate-vulnerable countries in the world despite producing a small fraction of global emissions. Teaching climate change without teaching climate justice is incomplete education.
 
-**AI is already reshaping the labour market.** The World Economic Forum's Future of Jobs Report (2023) projects that 83 million jobs globally will be displaced by automation in the coming years, while 69 million new roles will be created — a net displacement of 14 million jobs. The roles most at risk are those involving routine data processing, manual labour in structured environments, and repetitive clerical tasks. The roles least at risk are those involving reasoning, creativity, interpersonal relationships, and ethical judgment. LUMIO deliberately builds the second category of skills throughout its entire curriculum.
+**AI is already reshaping the labour market.** The World Economic Forum's Future of Jobs Report (2023) projects that 83 million jobs globally will be displaced by automation in the coming years, while 69 million new roles will be created — a net displacement of 14 million jobs. The roles most at risk are those involving routine data processing, manual labour in structured environments, and repetitive clerical tasks. The roles least at risk are those involving reasoning, creativity, interpersonal relationships, and ethical judgment. JONAKI deliberately builds the second category of skills throughout its entire curriculum.
 
 ---
 
@@ -97,25 +97,25 @@ Here are the foundational ideas that shaped every decision in this document.
 
 This section deserves more than a paragraph at the end of the document. How we assess students shapes what they believe about themselves. In many cases, it shapes what they are willing to attempt for the rest of their lives.
 
-LUMIO's assessment philosophy is built on six commitments, each grounded in research:
+JONAKI's assessment philosophy is built on six commitments, each grounded in research:
 
 **1. Mastery, not comparison.**
-LUMIO never shows students how they compare to other learners. There are no leaderboards, class rankings, or any mechanism that positions one student's success against another's failure. The research on competitive grading (Kohn, 1993; Deci, Koestner & Ryan, 1999) consistently shows that it undermines intrinsic motivation, particularly for learners who are already behind or already feel excluded. Every student's progress is their own story — not a point on a distribution.
+JONAKI never shows students how they compare to other learners. There are no leaderboards, class rankings, or any mechanism that positions one student's success against another's failure. The research on competitive grading (Kohn, 1993; Deci, Koestner & Ryan, 1999) consistently shows that it undermines intrinsic motivation, particularly for learners who are already behind or already feel excluded. Every student's progress is their own story — not a point on a distribution.
 
 **2. Time is not a test.**
-There are no timed assessments in LUMIO. The relationship between working quickly and working well is weak. The relationship between anxiety and poor performance is strong — well-documented in test anxiety research going back decades. Removing time pressure costs nothing and removes a barrier that disproportionately affects learners with ADHD, anxiety, trauma histories, and non-standard working memory profiles. These are exactly the learners LUMIO is designed for.
+There are no timed assessments in JONAKI. The relationship between working quickly and working well is weak. The relationship between anxiety and poor performance is strong — well-documented in test anxiety research going back decades. Removing time pressure costs nothing and removes a barrier that disproportionately affects learners with ADHD, anxiety, trauma histories, and non-standard working memory profiles. These are exactly the learners JONAKI is designed for.
 
 **3. "Not yet" instead of "wrong."**
-This is Carol Dweck's contribution, applied consistently and seriously. When a student gets something wrong in LUMIO, the response is never punitive. It is informative: here is what you got right, here is what needs more practice, here is a way to look at it differently. The student can try again after reviewing the relevant content. This is not about protecting feelings — it is about protecting the willingness to try again, which is the actual mechanism of learning.
+This is Carol Dweck's contribution, applied consistently and seriously. When a student gets something wrong in JONAKI, the response is never punitive. It is informative: here is what you got right, here is what needs more practice, here is a way to look at it differently. The student can try again after reviewing the relevant content. This is not about protecting feelings — it is about protecting the willingness to try again, which is the actual mechanism of learning.
 
 **4. Mastery is real, not inflated.**
-At the same time, certificates in LUMIO mean something. The 70% mastery threshold for grade advancement is deliberate — it represents genuine demonstrated understanding, not participation. Blockchain verification means no certificate can be faked or inflated. We do not pass students through content they have not understood, because that would be a lie, and the students who rely on these certificates to access employment or higher education deserve the truth about their own capabilities.
+At the same time, certificates in JONAKI mean something. The 70% mastery threshold for grade advancement is deliberate — it represents genuine demonstrated understanding, not participation. Blockchain verification means no certificate can be faked or inflated. We do not pass students through content they have not understood, because that would be a lie, and the students who rely on these certificates to access employment or higher education deserve the truth about their own capabilities.
 
 **5. Progress is visible as movement, not measurement.**
 The app shows students their progress as their character moving through a learning map — discovering new territory, reaching new stages, unlocking new choices. This framing is drawn from game design research (McGonigal, 2011; Gee, 2003) on intrinsic motivation and sense of agency. A percentage score tells a student where they stand. A map tells them where they're going.
 
 **6. Effort and accuracy are both worth celebrating.**
-LUMIO's feedback system acknowledges both. A student who tries something difficult and gets it wrong after genuine effort receives a different response than a student who skips through without engaging. The research on effort-based praise (Mueller & Dweck, 1998) is clear: praising effort produces more persistence than praising outcomes. This matters especially for learners who have been told — often implicitly, through years of institutional failure — that they are just not capable.
+JONAKI's feedback system acknowledges both. A student who tries something difficult and gets it wrong after genuine effort receives a different response than a student who skips through without engaging. The research on effort-based praise (Mueller & Dweck, 1998) is clear: praising effort produces more persistence than praising outcomes. This matters especially for learners who have been told — often implicitly, through years of institutional failure — that they are just not capable.
 
 ---
 
@@ -127,17 +127,17 @@ These aren't mission statement words. They're decisions that affect every unit, 
 
 **Skills over certificates.** Every lesson is designed around a question: what can the student do differently after this that they couldn't do before? If the answer is "nothing — they just know a fact," the lesson needs to be redesigned. Certificates are evidence of real capability, not attendance records.
 
-**Ethics throughout everything.** Ethics is never a standalone subject in LUMIO. It runs through every pathway, every grade, every career track. Business ethics in the Business pathway. Historical ethics in Grade 4. Medical ethics in the Health pathway. Environmental ethics in Agriculture. Digital ethics in Grade 5. We made this decision because ethical reasoning is a skill, and like all skills, it develops through practice across varied contexts — not through a single class.
+**Ethics throughout everything.** Ethics is never a standalone subject in JONAKI. It runs through every pathway, every grade, every career track. Business ethics in the Business pathway. Historical ethics in Grade 4. Medical ethics in the Health pathway. Environmental ethics in Agriculture. Digital ethics in Grade 5. We made this decision because ethical reasoning is a skill, and like all skills, it develops through practice across varied contexts — not through a single class.
 
-**Multiple income thinking from the start.** Teaching students to have one income source is teaching them to be fragile. Nassim Taleb's concept of antifragility — building structures that benefit from variability rather than being destroyed by it — is directly applicable to personal finance. LUMIO teaches multiple income streams explicitly from Grade 4, and deeply throughout every pathway, because financial resilience is not a luxury skill for vulnerable communities. It is a survival skill.
+**Multiple income thinking from the start.** Teaching students to have one income source is teaching them to be fragile. Nassim Taleb's concept of antifragility — building structures that benefit from variability rather than being destroyed by it — is directly applicable to personal finance. JONAKI teaches multiple income streams explicitly from Grade 4, and deeply throughout every pathway, because financial resilience is not a luxury skill for vulnerable communities. It is a survival skill.
 
-**English alongside everything, not instead of anything.** This decision was made carefully and can be revisited by contributors who have stronger expertise. Our reasoning: English is currently the dominant language of global employment, international higher education, and online economic opportunity. Denying English instruction to learners because they speak another language is a form of gatekeeping, even when it is well-intentioned. At the same time, a student's home language is part of their identity and cognitive foundation — there is strong evidence (Cummins, 2000) that bilingual education produces better outcomes than immersion-only approaches. LUMIO teaches both, simultaneously, from Grade 1.
+**English alongside everything, not instead of anything.** This decision was made carefully and can be revisited by contributors who have stronger expertise. Our reasoning: English is currently the dominant language of global employment, international higher education, and online economic opportunity. Denying English instruction to learners because they speak another language is a form of gatekeeping, even when it is well-intentioned. At the same time, a student's home language is part of their identity and cognitive foundation — there is strong evidence (Cummins, 2000) that bilingual education produces better outcomes than immersion-only approaches. JONAKI teaches both, simultaneously, from Grade 1.
 
-**Three career directions that are genuinely different.** Most education systems prepare students for one thing: employment. LUMIO prepares students for three: working for themselves, working for others, and building something that works without them. These require genuinely different skills, mindsets, and preparations. Treating them as variations of the same thing would be misleading.
+**Three career directions that are genuinely different.** Most education systems prepare students for one thing: employment. JONAKI prepares students for three: working for themselves, working for others, and building something that works without them. These require genuinely different skills, mindsets, and preparations. Treating them as variations of the same thing would be misleading.
 
-**Creative thinking for everyone.** Creativity is the one skill that consistently appears across lists of what automation cannot replace — and it is the skill most consistently suppressed by traditional education systems (Robinson, 2006; Runco, 2014). LUMIO teaches specific creativity techniques in every pathway and designs simulations that have no single correct answer, because the ability to approach problems with originality is too important to leave only to students who choose the Creative pathway.
+**Creative thinking for everyone.** Creativity is the one skill that consistently appears across lists of what automation cannot replace — and it is the skill most consistently suppressed by traditional education systems (Robinson, 2006; Runco, 2014). JONAKI teaches specific creativity techniques in every pathway and designs simulations that have no single correct answer, because the ability to approach problems with originality is too important to leave only to students who choose the Creative pathway.
 
-**Future-ready, not future-scared.** AI, automation, climate change, and the globalisation of the labour market are not threats LUMIO shields students from. They are realities LUMIO prepares students to navigate. The curriculum is honest about what is changing, honest about what it means, and honest about what students can do about it. Optimism without honesty is not hope — it is deception.
+**Future-ready, not future-scared.** AI, automation, climate change, and the globalisation of the labour market are not threats JONAKI shields students from. They are realities JONAKI prepares students to navigate. The curriculum is honest about what is changing, honest about what it means, and honest about what students can do about it. Optimism without honesty is not hope — it is deception.
 
 ---
 
@@ -145,7 +145,7 @@ These aren't mission statement words. They're decisions that affect every unit, 
 
 Around one in seven people worldwide is neurodivergent in some way. In communities with high rates of trauma, malnutrition, and limited access to early childhood support, this proportion may be higher. Any learning platform that doesn't account for neurodivergent learners is, by definition, excluding a significant portion of the people it claims to serve.
 
-LUMIO offers four learner modes, selected during onboarding through eight visual questions that don't require literacy. No diagnosis is needed, and students can change modes at any time.
+JONAKI offers four learner modes, selected during onboarding through eight visual questions that don't require literacy. No diagnosis is needed, and students can change modes at any time.
 
 **ADHD Mode** is built around what we know about attention regulation. ADHD involves genuine differences in dopamine and norepinephrine systems that affect sustained attention, working memory, and impulse control. The mode uses 3-minute micro-sessions instead of longer lessons, provides reward signals every 2 questions rather than at lesson end, reduces visual clutter to a maximum of 3 screen elements, sends break reminders every 15 minutes, and shows progress as character movement rather than abstract metrics. Research on ADHD learning support (Barkley, 2015) consistently finds that frequent reward cycles and reduced cognitive load produce better learning outcomes than extended concentration demands.
 
@@ -165,7 +165,7 @@ We want to be transparent about this decision because it's one that contributors
 
 The argument for mandatory English is pragmatic, not ideological. Research on global labour markets (ILO, 2022) consistently finds that English proficiency is one of the strongest individual predictors of access to higher-wage work in developing economies. Remote work platforms — which represent one of the most significant economic opportunities available to skilled workers in low-income countries — are predominantly English-language environments. International scholarships overwhelmingly require English proficiency. University education at institutions outside a student's home country almost universally requires it.
 
-We are not saying English is superior to other languages. We are saying that in the current structure of the global economy, English proficiency gives LUMIO students access to opportunities they would otherwise be locked out of — and LUMIO exists precisely to unlock those doors.
+We are not saying English is superior to other languages. We are saying that in the current structure of the global economy, English proficiency gives JONAKI students access to opportunities they would otherwise be locked out of — and JONAKI exists precisely to unlock those doors.
 
 English is taught alongside the student's home language throughout, following Krashen's comprehensible input theory — beginning with the highly familiar (greetings, numbers, their own name) and building incrementally toward academic and professional fluency. We explicitly do not treat English as a replacement for the student's native language, which is both their cognitive foundation and their cultural identity.
 
@@ -190,13 +190,13 @@ Most education systems — formal and informal — prepare students for a single
 
 Self-employment, job-seeking, and entrepreneurship require genuinely different skills, genuinely different mindsets, and genuinely different risk profiles. Teaching them as three flavours of the same thing would be dishonest and unhelpful.
 
-**Direction 1 — Self-Employment** means you are the business. You trade your skill for money directly. A tailor, a freelance designer, a market trader, a private tutor. Your freedom is real — you set your own hours and your own prices. Your income ceiling is also real — it's limited by the hours in your day. LUMIO teaches this direction honestly: the freedom is genuine, the limitation is genuine, and the path forward involves building multiple income streams over time so your livelihood isn't entirely dependent on your continuing to work every day.
+**Direction 1 — Self-Employment** means you are the business. You trade your skill for money directly. A tailor, a freelance designer, a market trader, a private tutor. Your freedom is real — you set your own hours and your own prices. Your income ceiling is also real — it's limited by the hours in your day. JONAKI teaches this direction honestly: the freedom is genuine, the limitation is genuine, and the path forward involves building multiple income streams over time so your livelihood isn't entirely dependent on your continuing to work every day.
 
-**Direction 2 — Job-Seeking** means entering someone else's system as an employee. This is often the most accessible path immediately after completing LUMIO. It provides stability, structure, and a starting point. LUMIO teaches it without romanticising it — employment has real constraints, worker rights exist and matter, and building additional income streams alongside employment is wise rather than disloyal.
+**Direction 2 — Job-Seeking** means entering someone else's system as an employee. This is often the most accessible path immediately after completing JONAKI. It provides stability, structure, and a starting point. JONAKI teaches it without romanticising it — employment has real constraints, worker rights exist and matter, and building additional income streams alongside employment is wise rather than disloyal.
 
-**Direction 3 — Entrepreneurship** means building a system that earns beyond your own hours. It is the highest-risk and highest-potential direction, and LUMIO is honest about both. Most new businesses fail. Most of them fail for the same preventable reasons — no validated market need, insufficient capital, poor financial management. LUMIO teaches students to avoid those reasons rather than to be naive about them.
+**Direction 3 — Entrepreneurship** means building a system that earns beyond your own hours. It is the highest-risk and highest-potential direction, and JONAKI is honest about both. Most new businesses fail. Most of them fail for the same preventable reasons — no validated market need, insufficient capital, poor financial management. JONAKI teaches students to avoid those reasons rather than to be naive about them.
 
-**Why the combination matters:** The most financially resilient people we know of combine all three — they have employment for stability, freelance work for income diversity, and are slowly building something of their own. LUMIO teaches this combination explicitly, because it's wisdom that doesn't get passed down to people who didn't grow up around financially successful adults, and most LUMIO students didn't.
+**Why the combination matters:** The most financially resilient people we know of combine all three — they have employment for stability, freelance work for income diversity, and are slowly building something of their own. JONAKI teaches this combination explicitly, because it's wisdom that doesn't get passed down to people who didn't grow up around financially successful adults, and most JONAKI students didn't.
 
 ---
 
@@ -257,7 +257,7 @@ Counting real objects 1–5 → Numbers to 10 → Zero → More and less → Num
 
 #### Unit 1.4 — My Body, My Feelings, My World
 
-This is where LUMIO departs most visibly from most curricula for early learners. We teach feelings explicitly, from the first grade, because emotional literacy is cognitive literacy — a student who cannot name their emotional state, cannot regulate it, and a student who cannot regulate it cannot learn. This is not a soft-skills detour. It is the foundation that makes everything else possible.
+This is where JONAKI departs most visibly from most curricula for early learners. We teach feelings explicitly, from the first grade, because emotional literacy is cognitive literacy — a student who cannot name their emotional state, cannot regulate it, and a student who cannot regulate it cannot learn. This is not a soft-skills detour. It is the foundation that makes everything else possible.
 
 Body parts and their names → Five senses → All feelings are valid — none are wrong → What to do with big feelings → My family — all family types are valid → My community → Living vs non-living → Basic needs: food, water, shelter, safety, love
 
@@ -277,7 +277,7 @@ Why correct anatomical names? Research on child protection consistently finds th
 
 Why "you are never in trouble for telling"? Because most abusive adults explicitly tell children that telling will get them in trouble, or won't be believed, or will hurt the people they love. Naming this manipulation directly and early is protective.
 
-**Simulation — My Neighbourhood:** Students navigate an animated neighbourhood, identify how characters are feeling, and make daily decisions. The simulation has no single correct answer — it shows students that the same situation can be handled in different ways with different outcomes. This kind of open-ended simulation is used throughout LUMIO because research on game-based learning (Gee, 2003) shows that agency and consequence-exploration produce deeper learning than passive instruction.
+**Simulation — My Neighbourhood:** Students navigate an animated neighbourhood, identify how characters are feeling, and make daily decisions. The simulation has no single correct answer — it shows students that the same situation can be handled in different ways with different outcomes. This kind of open-ended simulation is used throughout JONAKI because research on game-based learning (Gee, 2003) shows that agency and consequence-exploration produce deeper learning than passive instruction.
 
 **Grade 1 Certificate — Blockchain verified on mastery**
 
@@ -285,7 +285,7 @@ Why "you are never in trouble for telling"? Because most abusive adults explicit
 
 ### Grade 2 — Reading and Reasoning
 
-By Grade 2, students have the phonological and phonics foundation for reading. The transition from "learning to read" to "reading to learn" is one of the most significant cognitive shifts in early education — and one of the places where under-resourced learners most often fall behind, because they don't have access to the quantity of texts that makes this transition happen naturally. LUMIO tries to close that gap.
+By Grade 2, students have the phonological and phonics foundation for reading. The transition from "learning to read" to "reading to learn" is one of the most significant cognitive shifts in early education — and one of the places where under-resourced learners most often fall behind, because they don't have access to the quantity of texts that makes this transition happen naturally. JONAKI tries to close that gap.
 
 **Goal:** Read simple sentences · Add and subtract · Understand health and the body · Community and environment · Deepen emotional and relational skills
 
@@ -327,9 +327,9 @@ This is where biodiversity enters the curriculum for the first time. Not as an a
 
 Empathy — other people have feelings too → Reading feelings in faces and situations → What helps when someone is sad, and what doesn't → Physical and emotional boundaries → Respecting others' right to say no → Online safety basics → Mindfulness: breathing anchor, 5-4-3-2-1 grounding
 
-The mindfulness content in LUMIO is drawn from evidence-based Mindfulness-Based Stress Reduction (MBSR) research adapted for children (Zoogman et al., 2015). Brief mindfulness practice — particularly the 5-4-3-2-1 grounding technique, which orients students to the present through their senses — has documented benefits for anxiety regulation, attention, and emotional control in school-age children. We include it not as a wellness trend but as a practical, accessible tool.
+The mindfulness content in JONAKI is drawn from evidence-based Mindfulness-Based Stress Reduction (MBSR) research adapted for children (Zoogman et al., 2015). Brief mindfulness practice — particularly the 5-4-3-2-1 grounding technique, which orients students to the present through their senses — has documented benefits for anxiety regulation, attention, and emotional control in school-age children. We include it not as a wellness trend but as a practical, accessible tool.
 
-**Simulation — The Village Challenge:** A community problem with no single solution. Students make decisions about water, waste, and conflict. Different choices produce different outcomes. No single answer is correct. This simulation structure is used repeatedly throughout LUMIO because research on problem-based learning (Hmelo-Silver, 2004) shows that working through ambiguous, real-world-like problems produces more transferable skills than drilling on problems with predetermined answers.
+**Simulation — The Village Challenge:** A community problem with no single solution. Students make decisions about water, waste, and conflict. Different choices produce different outcomes. No single answer is correct. This simulation structure is used repeatedly throughout JONAKI because research on problem-based learning (Hmelo-Silver, 2004) shows that working through ambiguous, real-world-like problems produces more transferable skills than drilling on problems with predetermined answers.
 
 **Grade 2 Certificate — Blockchain verified**
 
@@ -337,7 +337,7 @@ The mindfulness content in LUMIO is drawn from evidence-based Mindfulness-Based 
 
 ### Grade 3 — Thinking About the World
 
-Grade 3 is where LUMIO students start to think beyond their immediate surroundings — to understand systems, causes, and consequences. This is also where the brain is developmentally ready for abstract reasoning to begin (Piaget's concrete operational stage, roughly ages 7–11), which is why science content like food chains and weather patterns appears here rather than earlier.
+Grade 3 is where JONAKI students start to think beyond their immediate surroundings — to understand systems, causes, and consequences. This is also where the brain is developmentally ready for abstract reasoning to begin (Piaget's concrete operational stage, roughly ages 7–11), which is why science content like food chains and weather patterns appears here rather than earlier.
 
 **Goal:** Read to learn · Multiply and divide · Natural science including ecosystems · Manage emotions · Brain science basics
 
@@ -351,7 +351,7 @@ The shift from decoding to comprehension strategy instruction is one of the most
 
 Reading short English non-fiction → Writing a simple English paragraph → Asking and answering questions → English email format → Maths vocabulary in English → Describing places and people in English
 
-By Grade 3, English is becoming functional. Students can communicate basic needs and information. The introduction of email format here is deliberate — email is one of the primary channels of professional communication that LUMIO students will use to access global opportunities, and learning its conventions early normalises professional communication as a skill, not an elite privilege.
+By Grade 3, English is becoming functional. Students can communicate basic needs and information. The introduction of email format here is deliberate — email is one of the primary channels of professional communication that JONAKI students will use to access global opportunities, and learning its conventions early normalises professional communication as a skill, not an elite privilege.
 
 #### Unit 3.3 — Multiplication and Division
 
@@ -365,7 +365,7 @@ This unit is doing several things simultaneously, and it's worth explaining each
 
 Living things and their life processes → Plants: structure, photosynthesis, how they grow → Animal classification → Food chains: what they are, why they matter, what happens when one link breaks → Habitats: what makes a habitat, what destroys one → Water cycle → Weather vs climate — they are not the same thing → Human impact on nature: deforestation, pollution, habitat loss
 
-**On food chains and biodiversity:** A food chain is not just science — it is a survival system. Every species in a chain depends on others. When one disappears, others are affected, and the effects cascade in ways that often aren't visible until significant damage has already been done. The IPBES Global Assessment (2019) found that 75% of the terrestrial environment and about 66% of the marine environment has been significantly altered by human actions. The foods that LUMIO students eat — rice, wheat, fruit, vegetables — depend on insects for pollination, soil organisms for fertility, and birds for pest control. Biodiversity is not an abstract concept. It is the system that produces food.
+**On food chains and biodiversity:** A food chain is not just science — it is a survival system. Every species in a chain depends on others. When one disappears, others are affected, and the effects cascade in ways that often aren't visible until significant damage has already been done. The IPBES Global Assessment (2019) found that 75% of the terrestrial environment and about 66% of the marine environment has been significantly altered by human actions. The foods that JONAKI students eat — rice, wheat, fruit, vegetables — depend on insects for pollination, soil organisms for fertility, and birds for pest control. Biodiversity is not an abstract concept. It is the system that produces food.
 
 **On climate:** We introduce climate change in Grade 3 as scientific fact: the Earth's climate is warming faster than it has at any natural point in the last 800,000 years, and the primary driver is human industrial activity. This is not a contested finding — the scientific consensus (97%+ of active climate scientists, per Cook et al., 2013) is unambiguous. We are careful to present this without creating anxiety or hopelessness — Grade 3 is the introduction, not the full weight of the problem. That comes in Grade 4 and 5.
 
@@ -391,7 +391,7 @@ The neuroplasticity content here is not motivational filler — it is a correcti
 
 ### Grade 4 — The Bigger Picture
 
-Grade 4 is where LUMIO students start grappling with the world as it actually is — including parts of it that are unjust, complicated, or genuinely difficult. This is a deliberate pedagogical choice. Research on critical pedagogy (Freire, 1970; hooks, 1994) shows that learners who are given an honest picture of the world and the tools to think about it are more engaged, more motivated, and ultimately more capable of acting effectively within it than learners who receive a sanitised version.
+Grade 4 is where JONAKI students start grappling with the world as it actually is — including parts of it that are unjust, complicated, or genuinely difficult. This is a deliberate pedagogical choice. Research on critical pedagogy (Freire, 1970; hooks, 1994) shows that learners who are given an honest picture of the world and the tools to think about it are more engaged, more motivated, and ultimately more capable of acting effectively within it than learners who receive a sanitised version.
 
 **Goal:** Write with purpose · Fractions and percentages · World geography and history · Multiple income streams · Climate justice · Relationships and creativity
 
@@ -411,13 +411,13 @@ By Grade 4, English is approaching functional fluency. Students can read simple 
 
 Fractions visually → Equivalent fractions → Comparing fractions → Adding and subtracting fractions → Decimals → Percentages → Length, weight, volume → Perimeter and area → Real-world word problems
 
-Fractions are notoriously difficult for students taught procedurally without conceptual foundation. Research (Siegler et al., 2012) shows that fraction understanding is one of the strongest predictors of later algebra success. LUMIO starts with visual representations — what does one-third actually look like — before introducing procedures, because the conceptual foundation makes the procedures meaningful and memorable.
+Fractions are notoriously difficult for students taught procedurally without conceptual foundation. Research (Siegler et al., 2012) shows that fraction understanding is one of the strongest predictors of later algebra success. JONAKI starts with visual representations — what does one-third actually look like — before introducing procedures, because the conceptual foundation makes the procedures meaningful and memorable.
 
 #### Unit 4.4 — World Geography, Cultures, and Climate Justice
 
 Physical vs human geography → 7 continents and 5 oceans → How borders were drawn → Climate zones → Natural resources: who has them, who controls them, who benefits → Migration and refugees → Culture as human expression → Human impact at global scale
 
-**On climate justice:** The IPCC AR6 report (2022) documents what climate justice researchers have been saying for decades: the populations experiencing the worst effects of climate change are predominantly those in low-income countries and regions that have contributed least to the emissions driving it. Bangladesh is a specific example relevant to LUMIO's origin — a country that produces approximately 0.4% of global emissions but has been consistently identified as one of the most climate-vulnerable nations on Earth. Teaching climate change without teaching this asymmetry is incomplete.
+**On climate justice:** The IPCC AR6 report (2022) documents what climate justice researchers have been saying for decades: the populations experiencing the worst effects of climate change are predominantly those in low-income countries and regions that have contributed least to the emissions driving it. Bangladesh is a specific example relevant to JONAKI's origin — a country that produces approximately 0.4% of global emissions but has been consistently identified as one of the most climate-vulnerable nations on Earth. Teaching climate change without teaching this asymmetry is incomplete.
 
 We are careful here to distinguish between what is documented scientific fact and what involves value judgments about responsibility and response. Students are taught to make this distinction themselves — a critical thinking skill that applies far beyond climate.
 
@@ -427,7 +427,7 @@ We are careful here to distinguish between what is documented scientific fact an
 
 What is history and why it matters → Ancient civilisations → How knowledge spread between cultures — often in directions opposite to what standard textbooks suggest → Colonisation — honest, age-appropriate, non-traumatising → Resistance and independence → The 20th century → Local history in each language version → Ordinary people who changed history → You are making history now
 
-**On honest history:** We have made a deliberate choice to present history accurately rather than comfortably. Colonisation happened. It had devastating consequences for colonised peoples. Many contemporary inequalities — including the ones affecting LUMIO students — are direct descendants of those systems. Teaching this is not politically divisive — it is factually accurate, and it is directly relevant to the lives of the students LUMIO serves.
+**On honest history:** We have made a deliberate choice to present history accurately rather than comfortably. Colonisation happened. It had devastating consequences for colonised peoples. Many contemporary inequalities — including the ones affecting JONAKI students — are direct descendants of those systems. Teaching this is not politically divisive — it is factually accurate, and it is directly relevant to the lives of the students JONAKI serves.
 
 At the same time, we are careful about how this is taught. The goal is not to produce anger or helplessness but understanding — and to show that resistance and agency have always existed alongside oppression.
 
@@ -437,7 +437,7 @@ This is where financial education shifts from awareness to depth. The OECD's res
 
 What money actually is → How value is created → Active income: trading time for money → Passive income: systems that earn for you → Why one income source is one point of failure → Real examples of multiple income streams in everyday life → Budgeting → Saving as non-negotiable → Wants vs needs → Introduction to entrepreneurship
 
-**On the passive income claim:** We are explicit with students that passive income is not a shortcut. It requires real upfront work to build. The "passive income" content that circulates on social media is often misleading, occasionally fraudulent, and targets people in exactly the financial circumstances of many LUMIO students. LUMIO teaches the real path: build one income source first, stabilise it, then use a portion of your time and income to build a second. This is how financial resilience is actually built — slowly, with consistency.
+**On the passive income claim:** We are explicit with students that passive income is not a shortcut. It requires real upfront work to build. The "passive income" content that circulates on social media is often misleading, occasionally fraudulent, and targets people in exactly the financial circumstances of many JONAKI students. JONAKI teaches the real path: build one income source first, stabilise it, then use a portion of your time and income to build a second. This is how financial resilience is actually built — slowly, with consistency.
 
 **Creativity as economic skill:** The introduction of creativity as an economic tool rather than just an artistic one is deliberate. Research from the NESTA creative economy work (2013) and the World Economic Forum's Future of Jobs framework consistently places creative problem-solving among the skills most resistant to automation. This is the first mention of that connection. It will deepen through Grade 5 and every pathway.
 
@@ -467,7 +467,7 @@ Grade 5 is designed to give students the tools to make an informed choice about 
 
 What an argument is: claim, evidence, reasoning → Strong vs weak evidence → Logical fallacies — how smart people are tricked → Bias — everyone has it, including you → Media literacy → Statistical literacy: what numbers actually mean → Ethical reasoning applied to real situations → Structured debate → My 200-word argument on a real issue
 
-The case for explicit critical thinking instruction is well-documented (Abrami et al., 2008). Students who receive explicit instruction in argumentation, evidence evaluation, and logical reasoning perform better on a wide range of academic and real-world tasks than students who acquire these skills implicitly, if they acquire them at all. Given that LUMIO students are likely entering a media environment full of misinformation, political manipulation, and commercial persuasion, critical thinking is not a luxury subject. It is self-protection.
+The case for explicit critical thinking instruction is well-documented (Abrami et al., 2008). Students who receive explicit instruction in argumentation, evidence evaluation, and logical reasoning perform better on a wide range of academic and real-world tasks than students who acquire these skills implicitly, if they acquire them at all. Given that JONAKI students are likely entering a media environment full of misinformation, political manipulation, and commercial persuasion, critical thinking is not a luxury subject. It is self-protection.
 
 #### Unit 5.2 — English Communication — Pre-Professional
 
@@ -479,15 +479,15 @@ By Grade 5, English communication is approaching the level required for internat
 
 What is an economy → Supply and demand → How money moves → Income types: salary, freelance, business profit, passive, investment → Building multiple income streams step by step → Budgeting at adult level → Debt: tool or trap → Entrepreneurship: from idea to first paying customer → Global economy and trade → Economic inequality: causes and what the evidence says actually changes it → Financial goal setting for life
 
-**On the gig economy and remote work:** The emergence of global remote work platforms represents, for skilled workers in low-income countries, one of the most significant economic opportunities in the history of global labour. A developer in Dhaka can earn rates that were previously available only to people in London or New York. The barriers to entry — language, professional skills, a digital presence — are exactly what LUMIO builds.
+**On the gig economy and remote work:** The emergence of global remote work platforms represents, for skilled workers in low-income countries, one of the most significant economic opportunities in the history of global labour. A developer in Dhaka can earn rates that were previously available only to people in London or New York. The barriers to entry — language, professional skills, a digital presence — are exactly what JONAKI builds.
 
-**On careers in a changing economy:** This is where LUMIO is most explicit about automation. The WEF Future of Jobs Report (2023) projects net job displacement of 14 million roles over the next five years. The jobs most at risk are those involving routine data entry, basic customer interactions, and predictable physical tasks. The jobs most protected are those requiring judgment, creativity, interpersonal skill, and ethical reasoning. We teach students directly: here is what is changing, here is what is being replaced, here are the skills LUMIO has been building throughout your time with us that are genuinely resistant to automation.
+**On careers in a changing economy:** This is where JONAKI is most explicit about automation. The WEF Future of Jobs Report (2023) projects net job displacement of 14 million roles over the next five years. The jobs most at risk are those involving routine data entry, basic customer interactions, and predictable physical tasks. The jobs most protected are those requiring judgment, creativity, interpersonal skill, and ethical reasoning. We teach students directly: here is what is changing, here is what is being replaced, here are the skills JONAKI has been building throughout your time with us that are genuinely resistant to automation.
 
 #### Unit 5.4 — Digital Literacy, AI, and the Future
 
 How the internet works → Effective and critical searching → Source evaluation → Online safety → Professional digital communication → Social media: real benefits and documented harms → Your digital footprint → Artificial intelligence: what it actually is
 
-**AI literacy in depth:** AI is one of the most misunderstood technologies in the public conversation, and the gap between what AI is and what people think it is causes real problems — both for people who are unnecessarily afraid of it and for people who trust it uncritically. LUMIO teaches what AI actually is: a pattern-matching system trained on large quantities of human-generated data. It produces outputs that look intelligent because it has been trained on millions of examples of intelligent outputs. It is not conscious. It does not understand. It can be confidently wrong.
+**AI literacy in depth:** AI is one of the most misunderstood technologies in the public conversation, and the gap between what AI is and what people think it is causes real problems — both for people who are unnecessarily afraid of it and for people who trust it uncritically. JONAKI teaches what AI actually is: a pattern-matching system trained on large quantities of human-generated data. It produces outputs that look intelligent because it has been trained on millions of examples of intelligent outputs. It is not conscious. It does not understand. It can be confidently wrong.
 
 This matters because: (1) it helps students use AI tools effectively, (2) it helps students catch AI errors rather than propagating them, and (3) it helps students understand which jobs AI will and won't replace — allowing them to invest their learning time wisely.
 
@@ -505,21 +505,21 @@ Multiple intelligences: no single type of smart → My learning style → My val
 
 **On multiple intelligences:** We draw on Gardner's framework here while being transparent that it is contested in cognitive science — the evidence for distinct neural systems corresponding to each "intelligence" is weak. What is well-supported is the broader claim: different people have different cognitive profiles, and traditional academic measures capture only a subset of meaningful human capability. The practical value of the framework for our students is not its precise neuroscience but its cultural message: there are many ways to be capable, and the one the school system measured you on is not the only one that matters.
 
-**Creativity as a life skill — in depth:** Creativity is not talent. It is the skill of making unexpected connections between existing ideas to produce something new. Every human brain can do this. Most formal education systematically suppresses it by rewarding only predetermined correct answers (Robinson, 2006). LUMIO's commitment to simulations with multiple correct answers, and to explicitly teaching creativity techniques, is a structural attempt to reverse this suppression. The specific techniques taught — brainstorming, mind mapping, lateral thinking, random stimulus methods, creative constraint — come from cognitive psychology research on divergent thinking (Guilford, 1967) and from design education practice.
+**Creativity as a life skill — in depth:** Creativity is not talent. It is the skill of making unexpected connections between existing ideas to produce something new. Every human brain can do this. Most formal education systematically suppresses it by rewarding only predetermined correct answers (Robinson, 2006). JONAKI's commitment to simulations with multiple correct answers, and to explicitly teaching creativity techniques, is a structural attempt to reverse this suppression. The specific techniques taught — brainstorming, mind mapping, lateral thinking, random stimulus methods, creative constraint — come from cognitive psychology research on divergent thinking (Guilford, 1967) and from design education practice.
 
 #### Unit 5.6 — Mental Health, Rights, and Advocacy
 
 What mental health is → Anxiety, low mood, grief: normalised and explained → When professional support helps → Supporting a friend without burning yourself out → Child and human rights: UNCRC simplified and applied → Standing up for yourself with evidence and calm → Standing up for others → Advocacy: how change happens from the community level
 
-The UN Convention on the Rights of the Child is international law that most countries have ratified. Most children covered by it have never heard of it. Knowing your rights is the first step to claiming them. LUMIO teaches the UNCRC in simplified, applied form — not as an abstract legal document but as a set of practical entitlements that apply to every student's life.
+The UN Convention on the Rights of the Child is international law that most countries have ratified. Most children covered by it have never heard of it. Knowing your rights is the first step to claiming them. JONAKI teaches the UNCRC in simplified, applied form — not as an abstract legal document but as a set of practical entitlements that apply to every student's life.
 
 #### Unit 5.7 — University and Scholarship Readiness (Optional)
 
-What university actually requires → Academic writing structure → Research and referencing → How to write a personal statement — your story, honestly told → How LUMIO transcripts and portfolios support applications → What to expect in university's first year → Scholarship basics: what they are, where to find them, what they require → Choosing whether university is right for you — it is not the only path
+What university actually requires → Academic writing structure → Research and referencing → How to write a personal statement — your story, honestly told → How JONAKI transcripts and portfolios support applications → What to expect in university's first year → Scholarship basics: what they are, where to find them, what they require → Choosing whether university is right for you — it is not the only path
 
 *This module is optional but strongly recommended for any student who wants to pursue higher education.*
 
-**Simulation — The Debate Chamber:** Real-world issue. Research sources. Build an argument. Present it. Respond to challenges. Revise your position based on new information. The simulation is specifically designed to produce the experience of changing your mind based on evidence — which is one of the hardest and most important intellectual skills LUMIO teaches.
+**Simulation — The Debate Chamber:** Real-world issue. Research sources. Build an argument. Present it. Respond to challenges. Revise your position based on new information. The simulation is specifically designed to produce the experience of changing your mind based on evidence — which is one of the hardest and most important intellectual skills JONAKI teaches.
 
 **Simulation — The Business Simulator:** Start with small capital. Build a micro-business through 10 simulated months. Face real challenges: a competitor who undercuts you, an economic downturn, a product that doesn't sell. Adapt strategy. Discover whether you enjoy this kind of thinking — because that discovery is part of making an informed pathway choice.
 
@@ -531,7 +531,7 @@ What university actually requires → Academic writing structure → Research an
 
 # ★ CHOICE POINT 1: Which Pathway? ★
 
-At the end of Grade 5, every student sees a pathway selection screen. This is the first genuinely student-directed moment in their LUMIO journey. Everything before this was the same for everyone — building the same foundations. Now students choose based on who they are, what they love, and where they want to go.
+At the end of Grade 5, every student sees a pathway selection screen. This is the first genuinely student-directed moment in their JONAKI journey. Everything before this was the same for everyone — building the same foundations. Now students choose based on who they are, what they love, and where they want to go.
 
 We want to explain how this screen is designed, because the design matters. Students are shown real people from communities like their own who followed each pathway and where it led them. They are not shown aspiration models from wealthy countries. They see what Technical, Business, Creative, Health, Agriculture, and Education actually look like in contexts they might recognise.
 
@@ -633,7 +633,7 @@ Financial psychology: why people make poor financial decisions even when they kn
 
 Identifying real problems worth solving — vs problems that only seem important to you → Market research without spending money → Idea validation: asking real people before building anything → Understanding what customers actually want vs what they say they want → Minimum viable product: the smallest version that tests your idea → Why most businesses fail before they start — the real reasons, not the mythology
 
-*Research note: The failure rate for new businesses is routinely cited at 90% over five years, but the causes are well-documented and largely preventable: no validated market need (the most common), insufficient capital, the wrong team, and outcompeted products. LUMIO teaches students to address the first of these — which is responsible for more failures than all others combined — through rigorous validation before commitment.*
+*Research note: The failure rate for new businesses is routinely cited at 90% over five years, but the causes are well-documented and largely preventable: no validated market need (the most common), insufficient capital, the wrong team, and outcompeted products. JONAKI teaches students to address the first of these — which is responsible for more failures than all others combined — through rigorous validation before commitment.*
 
 **Ethics:** The difference between identifying an opportunity and exploiting a vulnerability. The difference between solving a real problem and manufacturing a fake problem so you can sell a solution to it. These distinctions matter, and they are not always obvious. Ethical marketing: what forms of persuasion are legitimate and what cross into manipulation.
 
@@ -685,7 +685,7 @@ Design is a discipline with a body of knowledge. Colour theory, typography, comp
 
 Colour theory: why colours affect people the way they do → Typography: how type choices communicate before a word is read → Composition and visual hierarchy → The design process: brief → research → ideas → execution → feedback → iteration → What makes communication clear vs confusing → How to give and receive critique: both require practice
 
-**Ethics:** Copyright and intellectual property from a creator's perspective. What you own. What you can use freely. What requires permission. Why using someone else's creative work without attribution or payment harms real people's livelihoods — often people in exactly the same economic circumstances as LUMIO's students.
+**Ethics:** Copyright and intellectual property from a creator's perspective. What you own. What you can use freely. What requires permission. Why using someone else's creative work without attribution or payment harms real people's livelihoods — often people in exactly the same economic circumstances as JONAKI's students.
 
 **Creativity skill:** Idea generation techniques — brainstorming (generating many ideas before evaluating any), mind mapping, lateral thinking (Edward de Bono's structured approach), random stimulus methods. Creative confidence: research on creative self-efficacy (Tierney & Farmer, 2002) shows that people who believe they can be creative produce more creative outputs than those who don't — regardless of their actual baseline creative ability. The confidence is part of the skill. Iteration: the creative cycle is making → feedback → making better, not making perfect first.
 
@@ -693,7 +693,7 @@ Colour theory: why colours affect people the way they do → Typography: how typ
 
 Figma fundamentals → Canva mastery → Designing for different contexts: social media, print, web, mobile → Brand identity fundamentals → Design systems → Accessibility in design: designing for people with visual impairments, colour blindness, dyslexia
 
-*Note on accessibility: Designing for accessibility produces better design for everyone — this is well-documented in UX research (Pernice, 2020). The constraints introduced by designing for people with different visual or cognitive profiles consistently produce cleaner, more focused, more usable designs. LUMIO teaches accessibility not just as an ethical obligation but as a quality discipline.*
+*Note on accessibility: Designing for accessibility produces better design for everyone — this is well-documented in UX research (Pernice, 2020). The constraints introduced by designing for people with different visual or cognitive profiles consistently produce cleaner, more focused, more usable designs. JONAKI teaches accessibility not just as an ethical obligation but as a quality discipline.*
 
 **AI in creative work:** What AI image and design tools can currently do and their specific limitations. The ongoing legal and ethical debate about ownership of AI-generated images trained on human artists' work. How to use AI as a starting point or assistant rather than a replacement for creative judgment. Why genuine creative skill — the ability to communicate a specific idea effectively to a specific audience — continues to command higher rates than AI-assisted commodity production.
 
@@ -757,7 +757,7 @@ CPR: theory and practice → Choking → Bleeding control → Burns → Fracture
 
 *Aligned to International Red Cross first aid standards. Expert review requested from qualified first aid instructors.*
 
-*Research note: First aid skills save lives when they exist in the community — not just in healthcare facilities. Studies on bystander CPR consistently show that the single most important determinant of cardiac arrest survival is whether someone nearby knows and uses CPR before professional emergency services arrive. LUMIO's first aid module is not a token health topic. It is direct, documentable lifesaving knowledge.*
+*Research note: First aid skills save lives when they exist in the community — not just in healthcare facilities. Studies on bystander CPR consistently show that the single most important determinant of cardiac arrest survival is whether someone nearby knows and uses CPR before professional emergency services arrive. JONAKI's first aid module is not a token health topic. It is direct, documentable lifesaving knowledge.*
 
 **Simulation — The Emergency Room:** Real-time emergency scenarios. Multiple simultaneous patients. Limited resources. Students prioritise, treat, and decide when to refer. The simulation is designed to create genuine decision-making pressure in a safe context — because the skill being developed is judgment under stress, not just knowledge of procedures.
 
@@ -795,7 +795,7 @@ Disease at population level → Community health worker role in different contex
 
 **Level 1 — Soil, Seeds, and Systems**
 
-Agriculture is one of the oldest and most sophisticated knowledge systems humans have developed. Much of that knowledge — particularly traditional and indigenous knowledge about local ecosystems — has been systematically marginalised in favour of industrial monoculture approaches that have proven, over time, to be less resilient, more environmentally damaging, and ultimately less productive per unit of land under climate stress. LUMIO's agricultural curriculum honours both modern science and traditional knowledge.
+Agriculture is one of the oldest and most sophisticated knowledge systems humans have developed. Much of that knowledge — particularly traditional and indigenous knowledge about local ecosystems — has been systematically marginalised in favour of industrial monoculture approaches that have proven, over time, to be less resilient, more environmentally damaging, and ultimately less productive per unit of land under climate stress. JONAKI's agricultural curriculum honours both modern science and traditional knowledge.
 
 Soil science: what makes soil productive and what degrades it → Plant biology: how plants grow and what they need → Seed selection and seed saving → Crop rotation: the soil science behind it → Companion planting → Understanding local climate and microclimate
 
@@ -807,7 +807,7 @@ Soil science: what makes soil productive and what degrades it → Plant biology:
 
 Irrigation methods and their true costs and benefits → Rainwater harvesting → Drought-resistant crops and varieties → Flood management → Climate-smart farming: this is not optional for farmers in vulnerable regions, it is survival → Reading weather patterns and long-term climate trends → How farmers in your region are already adapting successfully
 
-**Biodiversity in agriculture:** Industrial monoculture — farming one crop over large areas — is the dominant model globally, but research (pretty much all of it) shows it produces soils that degrade rapidly, requires increasing chemical inputs, and is devastatingly vulnerable to disease and weather events. Diverse farms are more resilient. Pollinators — whose populations are declining globally (IPBES, 2016) — are essential to the crops most LUMIO students eat. Building biodiversity back into farming is not environmentalism. It is agronomy.
+**Biodiversity in agriculture:** Industrial monoculture — farming one crop over large areas — is the dominant model globally, but research (pretty much all of it) shows it produces soils that degrade rapidly, requires increasing chemical inputs, and is devastatingly vulnerable to disease and weather events. Diverse farms are more resilient. Pollinators — whose populations are declining globally (IPBES, 2016) — are essential to the crops most JONAKI students eat. Building biodiversity back into farming is not environmentalism. It is agronomy.
 
 **Level 3 — Modern and Sustainable Techniques**
 
@@ -849,7 +849,7 @@ Food security as a global challenge and a local opportunity → Agroforestry: in
 
 **Level 1 — How People Learn**
 
-There's something slightly uncomfortable about the fact that most people who teach — including most teachers in formal school systems — have never studied how learning actually works. Education as a field has been generating rigorous research for over a century. Most of that research doesn't reach the people doing the teaching. LUMIO's Education pathway starts here: what does the evidence actually say about how human beings acquire knowledge, and how can we use that to teach more effectively?
+There's something slightly uncomfortable about the fact that most people who teach — including most teachers in formal school systems — have never studied how learning actually works. Education as a field has been generating rigorous research for over a century. Most of that research doesn't reach the people doing the teaching. JONAKI's Education pathway starts here: what does the evidence actually say about how human beings acquire knowledge, and how can we use that to teach more effectively?
 
 Brain development from infancy through adulthood → Learning styles: what the evidence actually says (the popular "visual/auditory/kinesthetic" model is not well-supported; the research on cognitive load theory and spacing effects is) → Attention and working memory → Play-based learning: why it works, what the evidence shows → The role of emotion in memory and learning → Why traditional education systems fail so many learners — and what research says works instead
 
@@ -859,7 +859,7 @@ Brain development from infancy through adulthood → Learning styles: what the e
 
 Lesson planning that starts with what the learner needs, not what the curriculum requires → Bloom's Taxonomy questioning techniques: the difference between questions that test recall and questions that develop thinking → Managing a learning group through relationship rather than punishment → Inclusive education: designing for diverse learners → Formative assessment: checking understanding without creating anxiety → Giving feedback that improves learning rather than damages confidence
 
-**Creativity in education:** An education that produces creative thinkers looks structurally different from one that produces compliant memorisers. Open-ended questions. Problems with multiple correct answers. Simulations. The research on creativity in education (Craft, 2000; Robinson, 2006) shows that these approaches can be embedded in any subject. LUMIO's Education pathway teaches how.
+**Creativity in education:** An education that produces creative thinkers looks structurally different from one that produces compliant memorisers. Open-ended questions. Problems with multiple correct answers. Simulations. The research on creativity in education (Craft, 2000; Robinson, 2006) shows that these approaches can be embedded in any subject. JONAKI's Education pathway teaches how.
 
 **Level 3 — Child and Adolescent Development**
 
@@ -869,7 +869,7 @@ Piaget's developmental stages: what children can cognitively do at different age
 
 **Level 4 — Community and Adult Education**
 
-How adults learn differently from children (andragogy vs pedagogy — Knowles, 1984) → Non-formal education: learning outside institutional structures → Running community learning groups with mixed ages and levels → Peer teaching: structuring it so it actually works, not just using it as a cost-saving measure → Facilitating difficult community conversations → Informal assessment → How to run LUMIO-based learning groups in communities without internet
+How adults learn differently from children (andragogy vs pedagogy — Knowles, 1984) → Non-formal education: learning outside institutional structures → Running community learning groups with mixed ages and levels → Peer teaching: structuring it so it actually works, not just using it as a cost-saving measure → Facilitating difficult community conversations → Informal assessment → How to run JONAKI-based learning groups in communities without internet
 
 **Multiple income streams for educators:** Teaching position + private tutoring · Creating and selling curriculum materials · Online course creation · Writing educational content for NGOs and publishers · Consulting for governments and international organisations · Facilitating workshops · Training other educators
 
@@ -944,23 +944,23 @@ Business English Writing · English for Job Interviews · English for Customer C
 
 ## Scholarships — What Your Students Need to Know
 
-This section exists because of a straightforward observation: most scholarship information is inaccessible to the people who need it most. It assumes you have a school counsellor, know where to look, understand the conventions of international applications, and have the English to navigate scholarship websites. Most LUMIO students have none of these things. This section is an attempt to provide what they need directly.
+This section exists because of a straightforward observation: most scholarship information is inaccessible to the people who need it most. It assumes you have a school counsellor, know where to look, understand the conventions of international applications, and have the English to navigate scholarship websites. Most JONAKI students have none of these things. This section is an attempt to provide what they need directly.
 
-A scholarship is funding for education that doesn't need to be repaid. It is given by governments, universities, foundations, and international organisations. They exist because funders understand — most of them genuinely — that talent is equally distributed but opportunity is not. They are looking for people like LUMIO's students. The barrier is that those students don't know where to look, what to say, or how to say it.
+A scholarship is funding for education that doesn't need to be repaid. It is given by governments, universities, foundations, and international organisations. They exist because funders understand — most of them genuinely — that talent is equally distributed but opportunity is not. They are looking for people like JONAKI's students. The barrier is that those students don't know where to look, what to say, or how to say it.
 
 **Types of scholarships:**
 
-*Need-based:* Financial need must be documented. Many students from LUMIO's communities will qualify.
+*Need-based:* Financial need must be documented. Many students from JONAKI's communities will qualify.
 
-*Merit-based:* Strong academic record, leadership, or demonstrated skills. LUMIO's verified transcript and portfolio are directly relevant.
+*Merit-based:* Strong academic record, leadership, or demonstrated skills. JONAKI's verified transcript and portfolio are directly relevant.
 
-*Field-specific:* Health, agriculture, technology, education, environment. These align directly with LUMIO pathways.
+*Field-specific:* Health, agriculture, technology, education, environment. These align directly with JONAKI pathways.
 
 *Country-specific:* Many wealthy countries specifically fund students from developing countries. This is not charity — it is investment, and students should know they are eligible.
 
 *Community-specific:* For women, first-generation students, rural students, students with disabilities.
 
-**Major scholarships accessible to LUMIO graduates:**
+**Major scholarships accessible to JONAKI graduates:**
 
 | Scholarship | Country | Who It's For | What It Covers |
 |-------------|---------|-------------|---------------|
@@ -975,17 +975,17 @@ A scholarship is funding for education that doesn't need to be repaid. It is giv
 | Aga Khan Foundation | Varies | Outstanding developing country students | Full funding |
 | BRAC-BSRM | Bangladesh | Bangladeshi students specifically | Partial funding |
 
-**What applications require and how LUMIO prepares students for each:**
+**What applications require and how JONAKI prepares students for each:**
 
-*Strong academic record:* LUMIO's blockchain-verified transcript is evidence. Mastery-based advancement means every certificate represents genuine demonstrated knowledge.
+*Strong academic record:* JONAKI's blockchain-verified transcript is evidence. Mastery-based advancement means every certificate represents genuine demonstrated knowledge.
 
-*Personal statement:* The most important part of most scholarship applications. LUMIO teaches personal statement writing explicitly. Students build a draft throughout Grade 5.
+*Personal statement:* The most important part of most scholarship applications. JONAKI teaches personal statement writing explicitly. Students build a draft throughout Grade 5.
 
-*Community impact:* Scholarship committees want students who contribute beyond themselves. LUMIO's community-focused simulations and projects give students real examples to write about.
+*Community impact:* Scholarship committees want students who contribute beyond themselves. JONAKI's community-focused simulations and projects give students real examples to write about.
 
-*English proficiency:* LUMIO builds this from Grade 1. Stage 3's Academic English course is specifically designed for this requirement.
+*English proficiency:* JONAKI builds this from Grade 1. Stage 3's Academic English course is specifically designed for this requirement.
 
-*References:* LUMIO cannot provide this directly, but students who completed LUMIO through an educator can ask that educator. Students who contributed to the LUMIO open source community may approach the project maintainer.
+*References:* JONAKI cannot provide this directly, but students who completed JONAKI through an educator can ask that educator. Students who contributed to the JONAKI open source community may approach the project maintainer.
 
 *Financial documentation:* Guidance on gathering and presenting financial circumstances honestly.
 
@@ -996,13 +996,13 @@ A scholarship is funding for education that doesn't need to be repaid. It is giv
 - iefa.org
 - Each target university's own scholarship page
 
-**An honest word about this:** Most scholarship applicants are rejected. This is not a reason to not apply. It is a reason to apply to many, to apply early, and to write the most honest and specific application possible. The personal statement that says "I want to help my community" without specifics loses to the one that says "I used LUMIO to teach myself design over two years while supporting my family, and here is the work I produced, and here is what I intend to do with the opportunity."
+**An honest word about this:** Most scholarship applicants are rejected. This is not a reason to not apply. It is a reason to apply to many, to apply early, and to write the most honest and specific application possible. The personal statement that says "I want to help my community" without specifics loses to the one that says "I used JONAKI to teach myself design over two years while supporting my family, and here is the work I produced, and here is what I intend to do with the opportunity."
 
-The students who win international scholarships are not usually the ones with the easiest circumstances. They are usually the ones who overcame the most and can articulate what that built in them. A LUMIO graduate who went from zero literacy to professional skills, self-taught, with no resources — that is a compelling story. Tell it honestly.
+The students who win international scholarships are not usually the ones with the easiest circumstances. They are usually the ones who overcame the most and can articulate what that built in them. A JONAKI graduate who went from zero literacy to professional skills, self-taught, with no resources — that is a compelling story. Tell it honestly.
 
 ---
 
-## Graduation — What Every LUMIO Graduate Receives
+## Graduation — What Every JONAKI Graduate Receives
 
 ### 1. Blockchain-Verified Certificates
 One per completed grade. One per completed pathway level. One per Stage 3 course. Each has a QR code for instant verification by any employer or university in the world. The verification is tamper-proof and cannot be inflated or faked.
@@ -1011,7 +1011,7 @@ One per completed grade. One per completed pathway level. One per Stage 3 course
 Every course completed. Every skill demonstrated. Every simulation passed. Dates and mastery levels. Formatted for employer review and university application. Verifiable via QR code. This document is designed to do what a formal school transcript does for students who attended formal school — and to be equally accepted.
 
 ### 3. Graduate Portfolio
-Real work created throughout the app: essays, business plans, design projects, code samples, health education materials, curriculum units, agricultural plans. Hosted on a permanent LUMIO portfolio page linked to the student's certificates. An employer or university can see not just what a student knows but what they made.
+Real work created throughout the app: essays, business plans, design projects, code samples, health education materials, curriculum units, agricultural plans. Hosted on a permanent JONAKI portfolio page linked to the student's certificates. An employer or university can see not just what a student knows but what they made.
 
 ### 4. Employment Readiness
 Professional CV built in the app. Cover letter template in native language and English. Practised interview responses for the chosen field. Knowledge of worker rights. A personal plan for building multiple income streams.
@@ -1032,18 +1032,18 @@ We want to explain our thinking here in some detail, because these decisions are
 
 Trauma-informed practice (Perry, 2006; van der Kolk, 2014) starts from the understanding that many children have experienced events that affect their nervous system's basic regulatory functioning. A child who has experienced chronic stress or abuse does not process information, build relationships, or respond to authority in the same way as a child who has not. Content that re-activates trauma responses — through shame, graphic descriptions, or forced disclosure — does not help these children. It re-harms them.
 
-**The trust ladder:** Many educational resources tell children to "tell a trusted adult" if something is wrong. This advice assumes the existence of a trusted adult — which many LUMIO users simply do not have. Their parents or guardians may be the source of the problem. The teachers at their school, if they have one, may not be trained to respond or may be legally required to report in ways that create additional danger for the child. "Tell a trusted adult" is not wrong advice — but as the only advice, it fails the children who need help most.
+**The trust ladder:** Many educational resources tell children to "tell a trusted adult" if something is wrong. This advice assumes the existence of a trusted adult — which many JONAKI users simply do not have. Their parents or guardians may be the source of the problem. The teachers at their school, if they have one, may not be trained to respond or may be legally required to report in ways that create additional danger for the child. "Tell a trusted adult" is not wrong advice — but as the only advice, it fails the children who need help most.
 
-LUMIO teaches a trust ladder instead:
+JONAKI teaches a trust ladder instead:
 1. Name it to yourself — your feelings are valid information, not evidence that something is wrong with you
 2. Write it in your private journal — even if no one ever reads it
 3. Tell one person outside your immediate situation if you can safely do so
 4. Access a helpline if one exists and is safe in your location
 5. Keep this knowledge — use it when you are older and in a safer situation
 
-**Private journal:** After sensitive lessons, LUMIO offers a private journal stored only on the device. Never synced. Never accessible to anyone else. One gentle offer. No pressure. No consequences for using it or not using it.
+**Private journal:** After sensitive lessons, JONAKI offers a private journal stored only on the device. Never synced. Never accessible to anyone else. One gentle offer. No pressure. No consequences for using it or not using it.
 
-**No AI for sensitive disclosures.** LUMIO does not use AI chat to respond to trauma disclosures, abuse reports, or statements of crisis. We made this decision because: (1) AI responses in these contexts can be harmful, unpredictable, or legally complex; (2) children who disclose to AI may believe they have been helped when they have not; (3) the appropriate response to a child disclosing harm is human connection and appropriate referral, neither of which AI can provide. This decision is permanent and changes only with formal involvement from qualified trauma specialists.
+**No AI for sensitive disclosures.** JONAKI does not use AI chat to respond to trauma disclosures, abuse reports, or statements of crisis. We made this decision because: (1) AI responses in these contexts can be harmful, unpredictable, or legally complex; (2) children who disclose to AI may believe they have been helped when they have not; (3) the appropriate response to a child disclosing harm is human connection and appropriate referral, neither of which AI can provide. This decision is permanent and changes only with formal involvement from qualified trauma specialists.
 
 Full guidelines and open invitation to child psychologists and trauma specialists: [CHILD_SAFETY_PSYCHOLOGY.md](CHILD_SAFETY_PSYCHOLOGY.md)
 
@@ -1051,13 +1051,13 @@ Full guidelines and open invitation to child psychologists and trauma specialist
 
 ## Assessment Philosophy — Applied Throughout
 
-We put a long version of this earlier in the document. Here is the practical version: how each principle appears in the actual experience of using LUMIO.
+We put a long version of this earlier in the document. Here is the practical version: how each principle appears in the actual experience of using JONAKI.
 
-**"Not yet" never "wrong."** When a student gets something wrong, LUMIO shows them what they got right, identifies the specific concept that needs more practice, offers a different way to look at it, and invites them to try again after reviewing. The word "wrong" never appears. The word "failed" never appears. This is not euphemism — it is accurate. A student who hasn't mastered something yet is not wrong. They are in progress.
+**"Not yet" never "wrong."** When a student gets something wrong, JONAKI shows them what they got right, identifies the specific concept that needs more practice, offers a different way to look at it, and invites them to try again after reviewing. The word "wrong" never appears. The word "failed" never appears. This is not euphemism — it is accurate. A student who hasn't mastered something yet is not wrong. They are in progress.
 
 **Unlimited retakes, always after review.** A student cannot simply click through an assessment repeatedly. After an unsuccessful attempt, the relevant lesson content reappears with an invitation to review before trying again. This is Bloom's mastery learning made concrete: the assumption that every student can achieve mastery given enough time and appropriate support.
 
-**No scores, only movement.** The app shows students their character moving through a learning map. New territory opens up. New choices become available. Progress is spatial and narrative, not numerical. There is no percentage, no grade letter, no points total. The research on self-determination theory (Deci & Ryan, 2000) shows that external rewards — including grades — undermine intrinsic motivation when people are already intrinsically engaged. LUMIO tries to maintain intrinsic motivation rather than replacing it with external metrics.
+**No scores, only movement.** The app shows students their character moving through a learning map. New territory opens up. New choices become available. Progress is spatial and narrative, not numerical. There is no percentage, no grade letter, no points total. The research on self-determination theory (Deci & Ryan, 2000) shows that external rewards — including grades — undermine intrinsic motivation when people are already intrinsically engaged. JONAKI tries to maintain intrinsic motivation rather than replacing it with external metrics.
 
 **Certificates mean something.** The 70% mastery threshold is not arbitrary. It represents genuine demonstrated understanding — not perfect knowledge, but real capability. Blockchain verification means these certificates cannot be inflated. We respect students enough to make the certificates worth having.
 
@@ -1067,9 +1067,9 @@ We put a long version of this earlier in the document. Here is the practical ver
 
 ## Languages
 
-LUMIO launches in English and Bengali. Every other language is added by community contributors who speak that language and understand the communities it serves.
+JONAKI launches in English and Bengali. Every other language is added by community contributors who speak that language and understand the communities it serves.
 
-We made a commitment early on not to promise languages we cannot deliver — it would be dishonest, and the communities waiting for languages that never arrive deserve better than false promises. If you want to bring LUMIO to your language community, we want to work with you. See [CONTRIBUTING.md](CONTRIBUTING.md).
+We made a commitment early on not to promise languages we cannot deliver — it would be dishonest, and the communities waiting for languages that never arrive deserve better than false promises. If you want to bring JONAKI to your language community, we want to work with you. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 English communication is mandatory in every language version, taught alongside the student's native language from Grade 1. This is non-negotiable for the reasons explained in the English section above.
 
@@ -1079,7 +1079,7 @@ English communication is mandatory in every language version, taught alongside t
 
 Each grade downloads as approximately 60–90MB including audio, animations, and simulations. Every lesson, simulation, and assessment works fully offline. Progress syncs and certificates issue when internet reconnects.
 
-The offline-first commitment comes from the communities LUMIO is designed for. Many of them have intermittent, expensive, or no internet access. A learning platform that requires connectivity is a learning platform that excludes them. LUMIO's content is downloaded in chunks — one grade at a time, approximately the size of a small music album. Students can learn for weeks or months between internet connections.
+The offline-first commitment comes from the communities JONAKI is designed for. Many of them have intermittent, expensive, or no internet access. A learning platform that requires connectivity is a learning platform that excludes them. JONAKI's content is downloaded in chunks — one grade at a time, approximately the size of a small music album. Students can learn for weeks or months between internet connections.
 
 ---
 
@@ -1100,5 +1100,5 @@ We are building something that affects real people, including some of the most v
 ---
 
 *Curriculum: CC BY-NC-SA 4.0 | App code: GPL v3*
-*Original publication: github.com/henaswarnali-tech/Lumio — March 2026*
+*Original publication: github.com/henaswarnali-tech/JONAKI — March 2026*
 *Built for every learner the world forgot. With the help of everyone willing to remember them.*
