@@ -1,6 +1,6 @@
 #  JONAKI — Light for Every Learner
 
-> *"Intelligence is equally distributed around the world. Opportunity is not. LUMIO exists to close that gap."*
+> *"Intelligence is equally distributed around the world. Opportunity is not. JONAKI exists to close that gap."*
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Curriculum: CC BY-NC-SA 4.0](https://img.shields.io/badge/Curriculum-CC%20BY--NC--SA%204.0-green.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -37,7 +37,7 @@ That's JONAKI.
 
 Over 300 million children are currently out of school. 750 million adults cannot read or write. But the crisis isn't just about the children and adults who are entirely outside the system. It's also about the hundreds of millions who are nominally inside it — who attend school sporadically, who passed through without learning to read properly, who studied for years and graduated without skills that connect to actual employment.
 
-Existing free platforms — and there are good ones — still require connectivity, still require baseline literacy, still tend to measure success in the way that made sense for students who already had most of what they needed. LUMIO is trying to serve the people those platforms reach last, if at all.
+Existing free platforms — and there are good ones — still require connectivity, still require baseline literacy, still tend to measure success in the way that made sense for students who already had most of what they needed. JONAKI is trying to serve the people those platforms reach last, if at all.
 
 ---
 
@@ -91,9 +91,9 @@ The full curriculum with research foundations and assessment philosophy is in [C
 
 *Multiple income streams* — the explicit, repeated teaching that one income source is one point of failure. What active income is. What passive income actually takes to build. How to build a second income stream alongside the first. Real examples from people in similar circumstances who did it.
 
-*English* — mandatory in every language version, from Grade 1 onward, progressing from basic greetings to academic and professional fluency by graduation. English is the language of the global labour market and international higher education. Withholding it from learners because they speak a different language is a form of gatekeeping. LUMIO teaches both the student's native language and English simultaneously.
+*English* — mandatory in every language version, from Grade 1 onward, progressing from basic greetings to academic and professional fluency by graduation. English is the language of the global labour market and international higher education. Withholding it from learners because they speak a different language is a form of gatekeeping. JONAKI teaches both the student's native language and English simultaneously.
 
-*Creativity as an economic skill* — not just in the Creative pathway. Taught as the thinking skill most resistant to automation across every pathway. Specific techniques: brainstorming, lateral thinking, iteration, creative confidence, creativity under constraints. Every simulation in LUMIO has multiple correct answers because that's what the real world looks like.
+*Creativity as an economic skill* — not just in the Creative pathway. Taught as the thinking skill most resistant to automation across every pathway. Specific techniques: brainstorming, lateral thinking, iteration, creative confidence, creativity under constraints. Every simulation in JONAKI has multiple correct answers because that's what the real world looks like.
 
 *Biodiversity and climate justice* — taught as science and ethics simultaneously. The science without the justice is incomplete. The justice without the science is ineffective. Students learn what biodiversity actually is and why it matters to food systems, not just to nature. They learn who caused climate change, who is suffering most from it, and how to act on that understanding without being paralysed by it.
 
@@ -101,13 +101,13 @@ The full curriculum with research foundations and assessment philosophy is in [C
 
 *Behaviour with others* — taught explicitly, from Grade 1. How to behave with peers, with adults, with people different from you, and with animals. Respectful disagreement is not disrespect. Cruelty to animals is ethically wrong. Including someone who is being left out is a choice that requires practice.
 
-*Scholarships* — because most scholarship information assumes you have a school counsellor, know where to look, and have the English to navigate the application. LUMIO provides what students from vulnerable communities actually need: a full table of major international scholarships, what each requires, and exactly how LUMIO prepares students for each requirement. Because the students who overcame the most have the most compelling stories — if they know how to tell them.
+*Scholarships* — because most scholarship information assumes you have a school counsellor, know where to look, and have the English to navigate the application. JONAKI provides what students from vulnerable communities actually need: a full table of major international scholarships, what each requires, and exactly how JONAKI prepares students for each requirement. Because the students who overcame the most have the most compelling stories — if they know how to tell them.
 
 ---
 
 ## Student Choice — Really
 
-The two choice points in LUMIO are not token moments. They are the structural design of the whole thing.
+The two choice points in JONAKI are not token moments. They are the structural design of the whole thing.
 
 At the end of Grade 5, every student sees a pathway selection screen showing real people from communities like theirs who followed each pathway and where it led. Not aspirational models from wealthy countries. People they might recognise. Students choose based on what interests them, what they're good at, and where they want to go. They can choose two pathways if they want to — and finishing two unlocks a merged specialisation.
 
@@ -120,15 +120,15 @@ At the end of Grade 5, every student sees a pathway selection screen showing rea
 | Agriculture | Business | AgriPreneur |
 | Technical | Education | EdTech Builder |
 
-At the end of each pathway, students choose a career direction. This is where LUMIO is most deliberately different from most education:
+At the end of each pathway, students choose a career direction. This is where JONAKI is most deliberately different from most education:
 
-**Self-Employment** means you sell your own skill directly. You are the business. The freedom is real. The income ceiling is also real — it stops when you stop working. LUMIO teaches you how to move beyond that ceiling over time.
+**Self-Employment** means you sell your own skill directly. You are the business. The freedom is real. The income ceiling is also real — it stops when you stop working. JONAKI teaches you how to move beyond that ceiling over time.
 
-**Job-Seeking** means working within someone else's organisation. This is the most accessible path for many students immediately after LUMIO. It provides stability and a starting point. LUMIO teaches it without romanticising it — worker rights exist, building additional income streams alongside employment is wise, and the skills to advance within an organisation are learnable.
+**Job-Seeking** means working within someone else's organisation. This is the most accessible path for many students immediately after JONAKI. It provides stability and a starting point. JONAKI teaches it without romanticising it — worker rights exist, building additional income streams alongside employment is wise, and the skills to advance within an organisation are learnable.
 
-**Entrepreneurship** means building a system that can eventually earn without you personally doing every task. The highest potential of the three. The highest risk. Most businesses fail, and LUMIO is honest about why and how to reduce those odds.
+**Entrepreneurship** means building a system that can eventually earn without you personally doing every task. The highest potential of the three. The highest risk. Most businesses fail, and JONAKI is honest about why and how to reduce those odds.
 
-Students can choose more than one direction. The most financially resilient people often combine all three — employment for stability, freelance work for income diversity, and something they're slowly building. LUMIO teaches this combination explicitly, because it's wisdom that doesn't get passed down to people who didn't grow up around financially successful adults.
+Students can choose more than one direction. The most financially resilient people often combine all three — employment for stability, freelance work for income diversity, and something they're slowly building. JONAKI teaches this combination explicitly, because it's wisdom that doesn't get passed down to people who didn't grow up around financially successful adults.
 
 ---
 
@@ -140,7 +140,7 @@ Every JONAKI graduate leaves with six things:
 
 **Verified graduate transcript** — every course completed, every skill demonstrated, every simulation passed, with dates and mastery levels. Formatted for employer review and university applications.
 
-**Graduate portfolio** — real work created throughout: essays, business plans, design projects, code samples, health education materials, agricultural plans. Hosted on a permanent LUMIO portfolio page. Employers and universities can see what the student made, not just what they passed.
+**Graduate portfolio** — real work created throughout: essays, business plans, design projects, code samples, health education materials, agricultural plans. Hosted on a permanent JONAKI portfolio page. Employers and universities can see what the student made, not just what they passed.
 
 **Employment readiness** — professional CV built in the app, cover letter templates in native language and English, practised interview responses for their chosen field, knowledge of their rights as a worker, and a personal plan for building multiple income streams.
 
@@ -187,9 +187,9 @@ JONAKI sustains itself through the people and organisations that serve students,
 
 **Educator Accounts** — Teachers, NGO workers, and community facilitators managing groups of students pay a small monthly fee for a group dashboard. Their students are always free.
 
-**Community Deployment** — Governments and organisations deploying LUMIO for a specific community — with local language, local content, and local branding — pay for deployment and support.
+**Community Deployment** — Governments and organisations deploying JONAKI for a specific community — with local language, local content, and local branding — pay for deployment and support.
 
-**Donations and Sponsorships** — Individuals and organisations who believe in what this is trying to do can support development directly. No advertiser ever influences what LUMIO teaches.
+**Donations and Sponsorships** — Individuals and organisations who believe in what this is trying to do can support development directly. No advertiser ever influences what JONAKI teaches.
 
 ---
 
@@ -214,7 +214,7 @@ Every other language is added by community contributors who speak that language 
 
 English is mandatory in every language version, taught alongside the student's native language from Grade 1. This is not negotiable. See the curriculum for the reasoning.
 
-If you want to bring LUMIO to your language community: [CONTRIBUTING.md](CONTRIBUTING.md)
+If you want to bring JONAKI to your language community: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
@@ -224,7 +224,7 @@ JONAKI cannot be built by one person. Here is what it needs:
 
 **Curriculum writers** — write or improve lesson content, simulations, and assessment questions. The curriculum is CC BY-NC-SA 4.0 and the full framework is in [CURRICULUM.md](CURRICULUM.md).
 
-**Translators** — every language version opens LUMIO to a new community. Translation is not just language — it's cultural adaptation of examples, references, and local history content.
+**Translators** — every language version opens JONAKI to a new community. Translation is not just language — it's cultural adaptation of examples, references, and local history content.
 
 **Designers** — illustrations, animations, UI design. The design language is warm, human, and game-inspired. Lottie and Rive skills are particularly useful.
 
@@ -238,9 +238,9 @@ JONAKI cannot be built by one person. Here is what it needs:
 
 **Educators** — review curriculum content, test simulations, identify gaps between what's written and what actually works with real learners.
 
-**Testers** — test with real learners from the communities LUMIO is designed for. Report what works, what doesn't, and what's missing.
+**Testers** — test with real learners from the communities JONAKI is designed for. Report what works, what doesn't, and what's missing.
 
-**Advocates** — share LUMIO with communities, NGOs, governments, and organisations that need it.
+**Advocates** — share JONAKI with communities, NGOs, governments, and organisations that need it.
 
 → [CONTRIBUTING.md](CONTRIBUTING.md) · [SETUP.md](SETUP.md) · [CURRICULUM.md](CURRICULUM.md) 
 
@@ -258,7 +258,7 @@ If you want to understand *why* every decision was made, what evidence it's base
 
 **App code:** GPL v3 — open source forever. Anyone can use, modify, and redistribute, as long as derivatives remain open source.
 
-**Curriculum content:** CC BY-NC-SA 4.0 — free to use and adapt for non-commercial purposes, with attribution to LUMIO, and with any adaptations shared under the same licence.
+**Curriculum content:** CC BY-NC-SA 4.0 — free to use and adapt for non-commercial purposes, with attribution to JONAKI, and with any adaptations shared under the same licence.
 
 ---
 
