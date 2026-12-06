@@ -10,13 +10,13 @@
 
 ---
 
-##  What Is LUMIO?
+##  What Is JONAKI?
 
-**LUMIO** is a free, offline-capable, gamified self-learning mobile platform for underserved children and adults worldwide — from zero literacy to fully employable skills.
+**JONAKI** is a free, offline-capable, gamified self-learning mobile platform for underserved children and adults worldwide — from zero literacy to fully employable skills.
 
 Millions of people are locked out of quality education not because they lack intelligence, but because the system was never built for them. Child labourers, rural communities, neurodivergent learners, adults who never finished school — every platform that claims to serve them still assumes they have internet, a teacher, and a brain that works one specific way.
 
-LUMIO was built for everyone that assumption leaves behind.
+JONAKI was built for everyone that assumption leaves behind.
 
 -  **Mobile-first** — works on any basic Android smartphone
 -  **Offline-capable** — download once, learn forever
@@ -29,7 +29,7 @@ LUMIO was built for everyone that assumption leaves behind.
 
 It would start wherever the learner starts — no prerequisites, no shame about being behind. It would adapt to how their brain works. It would teach things that are directly useful in real life. And it would end with something the learner can actually show someone — not just a certificate, but a portfolio of real work, in a world that increasingly wants evidence not credentials.
 
-That's LUMIO.
+That's JONAKI.
 
 ---
 
@@ -43,7 +43,7 @@ Existing free platforms — and there are good ones — still require connectivi
 
 ## How It Works
 
-LUMIO is a self-learning app. Students learn alone, at their own pace, with no teacher required — though it works well alongside human educators too.
+JONAKI is a self-learning app. Students learn alone, at their own pace, with no teacher required — though it works well alongside human educators too.
 
 ```
 STAGE 0 — PLACEMENT
@@ -73,7 +73,7 @@ GRADUATION
     Employment-ready OR university application-ready — or both
 ```
 
-Two genuine choice points. One at the end of Grade 5, where students choose their pathway based on what interests them. One at the end of each pathway, where students choose between self-employment, job-seeking, and entrepreneurship — three genuinely different life directions that require different preparation. Most education systems only prepare students for one of those. LUMIO teaches all three.
+Two genuine choice points. One at the end of Grade 5, where students choose their pathway based on what interests them. One at the end of each pathway, where students choose between self-employment, job-seeking, and entrepreneurship — three genuinely different life directions that require different preparation. Most education systems only prepare students for one of those. JONAKI teaches all three.
 
 ---
 
@@ -134,7 +134,7 @@ Students can choose more than one direction. The most financially resilient peop
 
 ## What Students Graduate With
 
-Every LUMIO graduate leaves with six things:
+Every JONAKI graduate leaves with six things:
 
 **Blockchain-verified certificates** — one per completed grade, one per completed pathway level, one per Stage 3 course. Each has a QR code for instant verification by any employer or university anywhere in the world. Tamper-proof. Cannot be inflated.
 
@@ -152,7 +152,7 @@ Every LUMIO graduate leaves with six things:
 
 ## Built for Every Brain
 
-LUMIO adapts to four learner profiles, selected during onboarding through eight visual questions. No diagnosis required. Change modes anytime.
+JONAKI adapts to four learner profiles, selected during onboarding through eight visual questions. No diagnosis required. Change modes anytime.
 
 | Mode | What Changes |
 |------|-------------|
@@ -167,13 +167,13 @@ The modes are based on evidence — what the research on ADHD, dyslexia, and ear
 
 ## Designed Around Child Safety
 
-Many LUMIO users don't have a safe adult in their lives. "Tell a trusted adult" is incomplete advice when the trusted adult is the problem, or doesn't exist.
+Many JONAKI users don't have a safe adult in their lives. "Tell a trusted adult" is incomplete advice when the trusted adult is the problem, or doesn't exist.
 
-LUMIO's approach is different. Students learn a trust ladder: name what you're feeling to yourself first, write it in a private journal if nothing else, tell one person outside your immediate situation if you safely can, access a helpline if one exists and is safe in your location, and keep this knowledge for when you're older and in a safer situation.
+JONAKI's approach is different. Students learn a trust ladder: name what you're feeling to yourself first, write it in a private journal if nothing else, tell one person outside your immediate situation if you safely can, access a helpline if one exists and is safe in your location, and keep this knowledge for when you're older and in a safer situation.
 
 The private journal is stored only on the device. Never synced. Never accessible to anyone else. One gentle offer after sensitive lessons. No pressure. No consequences either way.
 
-LUMIO does not use AI chat to respond to trauma disclosures or crisis statements. This is a permanent design decision. The appropriate response to a child disclosing harm is human connection and appropriate referral — not an automated chat response.
+JONAKI does not use AI chat to respond to trauma disclosures or crisis statements. This is a permanent design decision. The appropriate response to a child disclosing harm is human connection and appropriate referral — not an automated chat response.
 
 For the full reasoning and an open invitation to child psychologists and trauma specialists to review and improve this approach: [CHILD_SAFETY_PSYCHOLOGY.md](CHILD_SAFETY_PSYCHOLOGY.md)
 
@@ -181,9 +181,9 @@ For the full reasoning and an open invitation to child psychologists and trauma 
 
 ## How It Stays Free
 
-Students use LUMIO completely free. Forever. No exceptions, no hidden costs, no ads.
+Students use JONAKI completely free. Forever. No exceptions, no hidden costs, no ads.
 
-LUMIO sustains itself through the people and organisations that serve students, never from the students themselves:
+JONAKI sustains itself through the people and organisations that serve students, never from the students themselves:
 
 **Educator Accounts** — Teachers, NGO workers, and community facilitators managing groups of students pay a small monthly fee for a group dashboard. Their students are always free.
 
@@ -208,7 +208,7 @@ LUMIO sustains itself through the people and organisations that serve students, 
 
 ## Languages
 
-LUMIO launches in **English and Bengali.**
+JONAKI launches in **English and Bengali.**
 
 Every other language is added by community contributors who speak that language and understand the communities it serves. We don't promise languages we can't deliver — it would be dishonest, and the communities waiting deserve better than false timelines.
 
@@ -220,7 +220,7 @@ If you want to bring LUMIO to your language community: [CONTRIBUTING.md](CONTRIB
 
 ## How To Contribute
 
-LUMIO cannot be built by one person. Here is what it needs:
+JONAKI cannot be built by one person. Here is what it needs:
 
 **Curriculum writers** — write or improve lesson content, simulations, and assessment questions. The curriculum is CC BY-NC-SA 4.0 and the full framework is in [CURRICULUM.md](CURRICULUM.md).
 
@@ -280,4 +280,4 @@ A world where your postcode, your income, your language, your neurology, or your
 
 ---
 
-*LUMIO — Light for every learner.*
+*JONAKI — Light for every learner.*
