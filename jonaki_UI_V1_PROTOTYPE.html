@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Jonaki — Learning with Nature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-surface": "#313123",
+            "surface-container-high": "#ebe9d4",
+            "primary-container": "#4c2148",
+            "on-background": "#1c1c0f",
+            "surface-container-highest": "#e5e3ce",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#bf88b5",
+            "error-container": "#ffdad6",
+            "secondary": "#aa3150",
+            "surface-container-low": "#f6f5df",
+            "inverse-on-surface": "#f4f2dc",
+            "on-secondary-fixed": "#400014",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f1efd9",
+            "outline": "#80747c",
+            "tertiary-fixed-dim": "#ffb77e",
+            "tertiary-fixed": "#ffdcc3",
+            "primary-fixed-dim": "#f0b4e4",
+            "on-tertiary-fixed": "#2f1500",
+            "primary-fixed": "#ffd7f5",
+            "secondary-fixed": "#ffd9de",
+            "inverse-primary": "#f0b4e4",
+            "on-primary-fixed-variant": "#64375f",
+            "surface-bright": "#fcfae4",
+            "on-surface-variant": "#4e444b",
+            "surface-variant": "#e5e3ce",
+            "cream-dim": "#f1efd9",
+            "on-error-container": "#93000a",
+            "lime": "#b6db00",
+            "olive": "#a7ae70",
+            "rose": "#d15a70",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "secondary-fixed-dim": "#ffb2bd",
+            "tertiary-container": "#4f2700",
+            "on-secondary-fixed-variant": "#891639",
+            "error": "#ba1a1a",
+            "background": "#fcfae4",
+            "primary": "#340b32",
+            "secondary-container": "#ff7290",
+            "blush-pink": "#ffc2d1",
+            "fresh-green": "#6ac758",
+            "outline-variant": "#d2c2cb",
+            "surface-tint": "#7f4e78",
+            "tertiary": "#301500",
+            "on-error": "#ffffff",
+            "bright-yellow": "#f4f75c",
+            "on-secondary": "#ffffff",
+            "on-tertiary-container": "#d8863e",
+            "on-secondary-container": "#73002a",
+            "on-primary-fixed": "#330a31",
+            "surface-dim": "#dddbc6",
+            "ink-dark": "#340b32",
+            "on-surface": "#1c1c0f",
+            "sky-blue": "#36bde2",
+            "surface": "#fcfae4",
+            "on-primary": "#ffffff"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "margin": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter-desktop": "1.5rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "4rem",
+            "margin-tablet": "2rem",
+            "space-md": "1rem",
+            "gutter-tablet": "1.25rem"
+          },
+          fontFamily: {
+            "headline-lg-mobile": ["Nunito Sans"],
+            "body-md": ["Nunito Sans"],
+            "headline-lg": ["Nunito Sans"],
+            "headline-md": ["Nunito Sans"],
+            "headline-sm": ["Nunito Sans"],
+            "display": ["Nunito Sans"],
+            "label-md": ["Nunito Sans"],
+            "label-lg": ["Nunito Sans"],
+            "label-sm": ["Nunito Sans"],
+            "display-mobile": ["Nunito Sans"],
+            "body-lg": ["Nunito Sans"]
+          },
+          fontSize: {
+            "headline-lg-mobile": ["26px", { lineHeight: "34px", fontWeight: "800" }],
+            "body-md": ["16px", { lineHeight: "26px", fontWeight: "500" }],
+            "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "800" }],
+            "headline-md": ["22px", { lineHeight: "30px", fontWeight: "800" }],
+            "headline-sm": ["18px", { lineHeight: "26px", fontWeight: "700" }],
+            "display": ["40px", { lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "900" }],
+            "label-md": ["14px", { lineHeight: "20px", fontWeight: "700" }],
+            "label-lg": ["16px", { lineHeight: "22px", letterSpacing: "0.02em", fontWeight: "700" }],
+            "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.04em", fontWeight: "700" }],
+            "display-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "900" }],
+            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "600" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @layer base {
+      html, body {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+        font-family: 'Nunito Sans', sans-serif;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+
+  <!-- Required CDN Scripts -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script crossorigin src="https://unpkg.com/history@5/umd/history.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-router@6.3.0/umd/react-router.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-router-dom@6.3.0/umd/react-router-dom.development.js"></script>
+  <script crossorigin src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface dark:bg-primary font-body-md text-body-md text-on-surface dark:text-surface antialiased min-h-screen">
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+    const { createRoot } = ReactDOM;
+    const { MemoryRouter, Routes, Route, Link, useNavigate } = ReactRouterDOM;
+
+    // Shared Assets
+    const AVATAR_URL = "https://lh3.googleusercontent.com/aida/AEtjO1XvPrlDXXZmaZFbdkWelGIylAhbC7cD6OU7DZYUnNRrylPB9F6MolslnGKN4gZ-5e9EF_cvgjoRd-bWt2t5ZtjYQFoSWwly5Sj1mPjQbDPwer85EIujh5Vl-ZAN-F8wwE2_K00_glqkgEi9Nm6NzepuV3vk1sRXX3EBPtZ3qsKn-YDVd_3eYYsFPK-0nbHdIBJERH7vH_x-HGVXiy7ViXAiujbNY9sE4qKqyfUPiSlSObr2u4xOJb_CUpLBO-ONOH4ixdMbTI76pw";
+    const JONAKI_SPLASH_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuBZmVgHQEBj_R9Xy0k7yUX-TxOjEm2-tApUKBiXNB2EcF_cZicNZminjCN_kUaK5-RCwNmezHFlshfmpuKcPNQwRn1QUbzha5QljQTggq4Wl8xcSalfE9ZRjQmSoYzbVpJvhHIoU13rykAp8HWbrpcvGT1HvnCNYnHxuyfHLxxzQUXsRJZ6lvdu9_aI6SidvP4GJQDXfI1Jilb640RaCrxcnOvY0bY2vTqZzxxmbM2yz5wb0p0QB-nF-Nkq_2I1dNYSgQ";
+    const TREE_ICON_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuC4WaiFgy6mdnSCBww7XGHqr7U74aYvJ3UjNiXVZHl5p7AUNRHQ_Pv855obug19QpxwhQuPZl7km1-pHHCYfcPazJDDAqbtIGlJxTe_5x7KAUCNVHYN2duSaBCk4qWOEORpG7cRXvt7IUiBzEc9Op8TOkzbHcIdks5J3lgdWBuDuKi65Zuk5tNz2Tswh9no5nLUOKp4noB4YGV278zWj3CfdKc8b1lThO-Z2g2hR2HJGx-wSjM6oDsPXDw135L6PV8Jsw";
+    const JONAKI_BUDDY_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuCcgPBZU7AtxjfE1UrbxLrw4sN3CbrauTPE9SLrszI8lmCXL2W4uWZ6P2ZdwaGKpZY8WzozhDY4eddW5p_rdjgvs9PyP-yWvPjZF0BJYlAJ8GR0HSJRlwA3mUl1_uQDJmu7cCgUNL-3DUsql2JAhmhcXVeQWl5k5h_8qdNPpXuPK4Kr4H5wWCdlFAnblFq2tvqA3GZqQ9zkj8-1GkKnPZzSabicaF2Z9K4DiAWlI8_JVyRuqmY6b6Wl6eD657XiMgLKeA";
+    const FINNY_BUDDY_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuCX1A_cZHNtrbCRsUkIDggFnHPuS7Osn5Gm-aGnDCkGIEHmx7buq3Fymr0fJ_q9_4-coCHD13RwoOBxUJjh1uXVuh6Bi1sQ-zD_njzTjd0nLzv70B-MNd7w4cLehJtlSYxGP78reF7HwuQDUuX_3CrWR3oDosF79r65UPwKbJYkg0eUsK0dG0-xnjYI9rdW6pSZQ0yNvxCHk318dgncMSYOzByqhRZV6MG3tWoWWa56e71uLbCTQCrKsfxQei55rzwDlQ";
+    const OTTO_BUDDY_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuCD-QinQq9864meCKL2-M49Ept9Oe2ACI1xWTjwwa-ejf-6lbAyk10q754DgFANkv4FAfZE8CjIxZmHCoi2RjdwqE-2hXtIxse8YPEYDAhGRqG4wy4kFIy9C4Qmc9j5W5kQRDG-OyDzNNPVbNUxn3I35Z8G2EzbYd5igPNI8uuvY_AEHHBicGIi0veN5ZNnBrxXeSsmIvAmogn4R6u_z3DwxeHBQp4JjZyt8qpQXCADXbhtdKetbXRkK3zdrVs-J7FSNw";
+    const KIKI_BUDDY_URL = "https://lh3.googleusercontent.com/aida-public/AB6AXuDwOtUjz3r5w8o7AuhOdbuXHBnaq7owH5OGK5loojcmLheTVJ32UwbN2ZibUXy4LSRdXvQUkue29n4NyrIGXrCi4_ZsBjpknOcBLib-1rI5QMm64F_1BVvvxpuqd2N6sd4dcVjb2VQdOueoCO66V_OCprp800ft7juui0xVh4JMjDrjWuVHBWLbLBxXCsohUs8TkIFuTuRGtxDTnmtttsW9Zd3abF6WnOKk1SCbkvUqWoi_ZOzWH12rEaU5Jc0g8wprTQ";
+
+    // Web Audio Helper
+    function playTone(freq = 440, duration = 0.4, type = 'sine') {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        gain.gain.setValueAtTime(0.18, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration + 0.05);
+      } catch (e) {}
+    }
+
+    function playMelody() {
+      const notes = [261.63, 293.66, 329.63, 349.23];
+      notes.forEach((n, i) => setTimeout(() => playTone(n, 0.35, 'triangle'), i * 240));
+    }
+
+    // Reusable Bottom Navigation
+    function BottomNav({ active }) {
+      return (
+        <nav className="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 dark:bg-primary/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]">
+          <div className="flex items-center justify-around h-20 px-gutter max-w-md mx-auto">
+            <Link
+              to="/map"
+              className={`min-h-[48px] min-w-[72px] px-3 py-1.5 rounded-2xl flex flex-col items-center justify-center gap-0.5 transition-all duration-150 ${
+                active === 'adventures'
+                  ? 'bg-blush-pink text-primary border-[3px] border-primary-container shadow-[2px_3px_0px_#4c2148] -translate-y-1'
+                  : 'text-on-surface-variant dark:text-blush-pink/70'
+              }`}
+            >
+              <span className="material-symbols-outlined text-[24px]">explore</span>
+              <span className="font-label-sm text-label-sm">Adventures</span>
+            </Link>
+            <Link
+              to="/trophies"
+              className={`min-h-[48px] min-w-[72px] px-3 py-1.5 rounded-2xl flex flex-col items-center justify-center gap-0.5 transition-all duration-150 ${
+                active === 'trophies'
+                  ? 'bg-blush-pink text-primary border-[3px] border-primary-container shadow-[2px_3px_0px_#4c2148] -translate-y-1'
+                  : 'text-on-surface-variant dark:text-blush-pink/70'
+              }`}
+            >
+              <span className="material-symbols-outlined text-[24px]">emoji_events</span>
+              <span className="font-label-sm text-label-sm">Trophies</span>
+            </Link>
+            <Link
+              to="/parent-gate"
+              className={`min-h-[48px] min-w-[72px] px-3 py-1.5 rounded-2xl flex flex-col items-center justify-center gap-0.5 transition-all duration-150 ${
+                active === 'parents'
+                  ? 'bg-blush-pink text-primary border-[3px] border-primary-container shadow-[2px_3px_0px_#4c2148] -translate-y-1'
+                  : 'text-on-surface-variant dark:text-blush-pink/70'
+              }`}
+            >
+              <span className="material-symbols-outlined text-[24px]">shield_person</span>
+              <span className="font-label-sm text-label-sm">Parents</span>
+            </Link>
+          </div>
+        </nav>
+      );
+    }
+
+    // Reusable Lesson Header
+    function LessonHeader({ title }) {
+      const navigate = useNavigate();
+      return (
+        <header className="fixed top-0 w-full z-50 pt-safe bg-surface/85 dark:bg-primary/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+          <div className="h-16 px-margin flex items-center justify-between max-w-md mx-auto">
+            <div className="flex items-center gap-space-sm">
+              <button
+                aria-label="Leave lesson"
+                onClick={() => navigate('/map')}
+                className="w-11 h-11 rounded-full bg-surface-container dark:bg-primary-container flex items-center justify-center text-primary dark:text-surface active:scale-95 transition-transform"
+              >
+                <span className="material-symbols-outlined text-headline-sm">close</span>
+              </button>
+              <h1 className="font-headline-sm text-headline-sm text-primary dark:text-surface tracking-tight">{title}</h1>
+            </div>
+            <div className="flex items-center gap-space-sm">
+              <button
+                aria-label="Audio playback"
+                onClick={() => playMelody()}
+                className="w-11 h-11 rounded-full bg-surface-container dark:bg-primary-container flex items-center justify-center text-primary dark:text-surface active:scale-95 transition-transform"
+              >
+                <span className="material-symbols-outlined text-headline-sm">volume_up</span>
+              </button>
+              <img alt="Profile" className="w-8 h-8 rounded-full object-cover" src={AVATAR_URL} />
+            </div>
+          </div>
+        </header>
+      );
+    }
+
+    // 1. Splash Screen
+    function SplashScreen() {
+      const navigate = useNavigate();
+      const [bounce, setBounce] = useState(false);
+
+      const handleStart = () => {
+        playTone(523.25, 0.3, 'triangle');
+        navigate('/onboarding');
+      };
+
+      return (
+        <div
+          onClick={handleStart}
+          className="flex flex-col w-full relative min-h-screen overflow-hidden select-none bg-primary-container justify-between items-center px-6 py-8 cursor-pointer"
+        >
+          <div className="absolute inset-0 pointer-events-none overflow-hidden">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-bright-yellow/20 blur-3xl"></div>
+            <div className="absolute top-[42%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-52 h-52 rounded-full bg-tertiary-fixed-dim/25 blur-2xl animate-pulse" style={{ animationDuration: '3s' }}></div>
+            <div className="absolute top-16 left-10 w-2.5 h-2.5 rounded-full bg-bright-yellow shadow-lg shadow-bright-yellow/80 animate-bounce" style={{ animationDuration: '4s' }}></div>
+            <div className="absolute top-32 right-12 w-3 h-3 rounded-full bg-tertiary-fixed-dim shadow-md animate-pulse"></div>
+          </div>
+
+          <header className="relative z-10 w-full flex justify-center items-center pt-2">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/40 backdrop-blur-sm">
+              <span className="material-symbols-outlined text-bright-yellow text-xs" style={{ fontVariationSettings: "'FILL' 1" }}>eco</span>
+              <span className="font-label-sm text-label-sm text-blush-pink tracking-wider uppercase">Safe Play • Ad-Free</span>
+            </div>
+          </header>
+
+          <main className="relative z-10 flex flex-col items-center justify-center text-center my-auto w-full max-w-xs">
+            <div
+              onClick={(e) => { e.stopPropagation(); setBounce(true); playTone(659.25, 0.25); setTimeout(() => setBounce(false), 350); }}
+              className={`relative cursor-pointer transition-transform duration-300 mb-6 ${bounce ? 'scale-110 rotate-3' : ''}`}
+            >
+              <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 w-36 h-36 rounded-full bg-bright-yellow/35 blur-xl pointer-events-none"></div>
+              <div className="relative w-44 h-48 flex items-center justify-center animate-[bounce_3.5s_infinite_ease-in-out]">
+                <img alt="Jonaki mascot" className="w-full h-full object-contain filter drop-shadow-[0_10px_16px_rgba(0,0,0,0.35)]" src={JONAKI_SPLASH_URL} />
+                <span className="absolute -top-1 -right-1 material-symbols-outlined text-bright-yellow text-xl animate-spin" style={{ animationDuration: '8s' }}>auto_awesome</span>
+              </div>
+            </div>
+
+            <h1 className="font-display text-display text-surface tracking-normal leading-tight" style={{ textShadow: '0px 4px 0px #340b32, 0px 8px 18px rgba(0,0,0,0.45)' }}>
+              Jonaki
+            </h1>
+            <p className="font-body-lg text-body-lg text-blush-pink mt-1 font-bold tracking-wide">Learning with Nature</p>
+            <div className="flex items-center gap-2 mt-3 text-bright-yellow/90">
+              <span className="w-1.5 h-1.5 rounded-full bg-bright-yellow"></span>
+              <span className="material-symbols-outlined text-xs" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-bright-yellow"></span>
+            </div>
+          </main>
+
+          <footer className="relative z-10 w-full flex flex-col items-center pb-2">
+            <button
+              type="button"
+              onClick={handleStart}
+              className="w-full max-w-xs flex items-center justify-between p-2.5 pl-3.5 bg-surface/10 hover:bg-surface/15 rounded-2xl backdrop-blur-md transition-all shadow-md"
+              style={{ outline: '2px dashed rgba(255, 194, 209, 0.45)' }}
+            >
+              <div className="w-11 h-11 rounded-xl bg-surface-container-highest/20 flex items-center justify-center p-1 shrink-0">
+                <img alt="Tree" className="w-full h-full object-contain" src={TREE_ICON_URL} />
+              </div>
+              <div className="flex flex-col items-start text-left px-2.5 min-w-0 flex-1">
+                <span className="font-label-lg text-label-lg text-surface leading-tight font-extrabold">Touch anywhere</span>
+                <span className="font-label-sm text-label-sm text-blush-pink opacity-90 truncate">to begin your adventure</span>
+              </div>
+              <div className="w-8 h-8 rounded-full bg-bright-yellow/20 flex items-center justify-center shrink-0">
+                <span className="w-3 h-3 rounded-full bg-bright-yellow animate-ping"></span>
+              </div>
+            </button>
+            <div className="mt-3 flex items-center gap-1.5 opacity-60">
+              <span className="material-symbols-outlined text-blush-pink text-xs">nest_eco_leaf</span>
+              <span className="font-label-sm text-label-sm text-blush-pink">Jonaki Kids Storybook • v1.0</span>
+            </div>
+          </footer>
+        </div>
+      );
+    }
+
+    // 2. Onboarding Screen
+    function OnboardingScreen({ learnerName, setLearnerName, selectedBuddy, setSelectedBuddy }) {
+      const navigate = useNavigate();
+      const [isBangla, setIsBangla] = useState(false);
+
+      const buddies = [
+        { name: 'Jonaki', img: JONAKI_BUDDY_URL, bg: 'bg-secondary-fixed' },
+        { name: 'Finny', img: FINNY_BUDDY_URL, bg: 'bg-surface-dim' },
+        { name: 'Otto', img: OTTO_BUDDY_URL, bg: 'bg-primary-fixed' },
+        { name: 'Kiki', img: KIKI_BUDDY_URL, bg: 'bg-secondary-fixed-dim' },
+      ];
+
+      return (
+        <div className="flex flex-col w-full max-w-md mx-auto px-margin pb-safe min-h-screen bg-surface dark:bg-primary">
+          <div className="flex items-center justify-between py-space-sm mb-space-sm">
+            <div className="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-secondary-fixed text-primary font-label-sm shadow-[2px_2px_0px_#4c2148] border-[2.5px] border-primary-container">
+              <span className="material-symbols-outlined text-sm font-bold text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>auto_stories</span>
+              <span>Step 2 of 3</span>
+            </div>
+            <button
+              onClick={() => setIsBangla(!isBangla)}
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-primary shadow-[2.5px_3px_0px_#4c2148] border-[2.5px] border-primary-container active:translate-y-0.5"
+            >
+              <span className="material-symbols-outlined text-[16px] text-tertiary-container">language</span>
+              <span className="font-label-sm font-bold tracking-tight">{isBangla ? 'বাংলা / EN' : 'EN / বাংলা'}</span>
+            </button>
+          </div>
+
+          <section className="relative w-full rounded-[24px] bg-surface-container p-space-md mb-space-md shadow-[3.5px_4px_0px_#4c2148] border-[3.5px] border-primary-container">
+            <div className="w-full rounded-[18px] p-space-sm bg-surface-bright/70 border-2 border-dashed border-olive">
+              <div className="flex items-start gap-space-sm">
+                <div className="w-10 h-10 rounded-full bg-bright-yellow flex items-center justify-center shrink-0 shadow-[2px_2px_0px_#4c2148] border-2 border-primary-container">
+                  <span className="text-xl">🎒</span>
+                </div>
+                <div>
+                  <h1 className="font-headline-md text-headline-md text-primary leading-snug">Who is exploring today?</h1>
+                  <p className="font-body-md text-body-md text-on-surface-variant text-sm mt-0.5">Pick your buddy and write your name!</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className="w-full mb-space-md">
+            <label className="block font-label-md text-label-md text-primary dark:text-surface mb-1.5 ml-1">Adventurer's Name</label>
+            <div className="relative flex items-center w-full rounded-[20px] bg-surface-container-lowest p-1 shadow-[3px_3.5px_0px_#4c2148] border-[3.5px] border-primary-container">
+              <div className="flex items-center justify-center w-11 h-11 text-secondary ml-1 rounded-full bg-secondary-fixed/50">
+                <span className="material-symbols-outlined text-[22px]">draw</span>
+              </div>
+              <input
+                type="text"
+                value={learnerName}
+                onChange={(e) => setLearnerName(e.target.value)}
+                placeholder="Enter your adventurer name..."
+                className="w-full px-space-sm py-2 bg-transparent text-primary font-headline-sm focus:outline-none"
+              />
+            </div>
+          </section>
+
+          <div className="flex items-center justify-between mb-space-sm px-1">
+            <span className="font-label-md text-label-md text-primary dark:text-surface flex items-center gap-1.5">
+              <span>Choose Your Learning Buddy</span>
+              <span className="inline-block w-2 h-2 rounded-full bg-fresh-green"></span>
+            </span>
+            <span className="font-label-sm text-label-sm text-on-surface-variant dark:text-blush-pink font-bold">1 Selected</span>
+          </div>
+
+          <section className="grid grid-cols-2 gap-space-sm mb-space-lg">
+            {buddies.map((b) => {
+              const isSelected = selectedBuddy === b.name;
+              return (
+                <div
+                  key={b.name}
+                  onClick={() => { setSelectedBuddy(b.name); playTone(523.25, 0.15); }}
+                  className={`relative flex flex-col items-center justify-between rounded-[26px] ${b.bg} p-space-sm shadow-[3.5px_4px_0px_#4c2148] border-[3.5px] border-primary-container cursor-pointer transition-transform ${
+                    isSelected ? 'scale-[1.02]' : ''
+                  }`}
+                >
+                  {isSelected && (
+                    <div className="absolute -top-2.5 -right-1 flex items-center justify-center w-7 h-7 rounded-full bg-fresh-green text-surface shadow-[1.5px_2px_0px_#4c2148] border-2 border-primary-container">
+                      <span className="material-symbols-outlined text-sm font-black">check</span>
+                    </div>
+                  )}
+                  <div className="w-full rounded-[18px] p-2 flex flex-col items-center bg-surface-bright/40 border-2 border-dashed border-primary-container/30">
+                    <div className="w-24 h-28 flex items-center justify-center overflow-hidden py-1">
+                      <img alt={b.name} className="max-h-full max-w-full object-contain" src={b.img} />
+                    </div>
+                    <div className="mt-1.5 px-3 py-0.5 rounded-full bg-surface shadow-[1.5px_1.5px_0px_#4c2148] border-2 border-primary-container">
+                      <span className="font-label-md text-label-md text-primary font-bold">{b.name}</span>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </section>
+
+          <div className="w-full mt-auto mb-space-md">
+            <button
+              onClick={() => { playTone(587.33, 0.2); navigate('/map'); }}
+              className="w-full h-14 rounded-[22px] bg-tertiary-fixed-dim text-primary flex items-center justify-center gap-2 font-headline-sm text-headline-sm active:translate-x-1 active:translate-y-1 active:shadow-none shadow-[3.5px_4px_0px_#4c2148] border-[3.5px] border-primary-container transition-all"
+            >
+              <span>Let's Go!</span>
+              <span className="material-symbols-outlined font-black text-xl">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      );
+    }
+
+    // 3. Home Adventure Map
+    function HomeAdventureMap({ selectedBuddy }) {
+      const navigate = useNavigate();
+      const [showSettings, setShowSettings] = useState(false);
+      const [showPlayModal, setShowPlayModal] = useState(false);
+      const [toastMsg, setToastMsg] = useState('');
+
+      const triggerToast = (msg) => {
+        setToastMsg(msg);
+        setTimeout(() => setToastMsg(''), 2400);
+      };
+
+      const buddyImg = selectedBuddy === 'Finny' ? FINNY_BUDDY_URL : selectedBuddy === 'Otto' ? OTTO_BUDDY_URL : selectedBuddy === 'Kiki' ? KIKI_BUDDY_URL : JONAKI_BUDDY_URL;
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-28">
+          <header className="fixed top-0 w-full z-50 pt-safe bg-surface/80 dark:bg-primary/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+            <div className="h-20 px-margin flex items-center justify-between max-w-md mx-auto">
+              <div className="flex items-center gap-space-sm">
+                <div className="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container rounded-full">
+                  <span className="material-symbols-outlined text-secondary font-bold text-headline-sm">stars</span>
+                  <span className="font-label-lg text-label-lg text-primary">142</span>
+                </div>
+                <h1 className="font-headline-sm text-headline-sm text-primary dark:text-surface tracking-tight">Home Adventure Map</h1>
+              </div>
+              <div className="flex items-center gap-space-sm">
+                <button
+                  onClick={() => playMelody()}
+                  className="w-11 h-11 rounded-full bg-surface-container flex items-center justify-center text-primary active:scale-95 transition-transform"
+                >
+                  <span className="material-symbols-outlined text-headline-sm">volume_up</span>
+                </button>
+                <img alt="Profile" className="w-8 h-8 rounded-full object-cover" src={AVATAR_URL} />
+              </div>
+            </div>
+          </header>
+
+          <main className="flex flex-col relative w-full pt-24 max-w-md mx-auto overflow-hidden select-none">
+            {/* Top Stat Card */}
+            <div className="px-margin mb-space-md z-30">
+              <div className="w-full bg-surface-container-lowest rounded-2xl p-space-md flex items-center justify-between shadow-[3px_4px_0px_#4c2148]">
+                <div className="flex items-center gap-space-sm">
+                  <div className="relative w-12 h-12 rounded-xl bg-blush-pink flex items-center justify-center">
+                    <img alt={selectedBuddy} className="w-10 h-10 object-contain" src={buddyImg} />
+                    <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-fresh-green rounded-full shadow-[1px_1px_0px_#4c2148]"></div>
+                  </div>
+                  <div className="flex flex-col">
+                    <span className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Level 3</span>
+                    <span className="font-headline-sm text-headline-sm text-ink-dark leading-tight">Music Meadow</span>
+                  </div>
+                </div>
+                <div className="flex items-center gap-space-xs">
+                  <div className="flex items-center gap-1 bg-surface-container px-2.5 py-1.5 rounded-full shadow-[2px_2px_0px_#4c2148]">
+                    <span className="text-base leading-none">⭐</span>
+                    <span className="font-label-md text-label-md text-ink-dark">12</span>
+                  </div>
+                  <button
+                    onClick={() => setShowSettings(!showSettings)}
+                    className="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-ink-dark shadow-[2px_2px_0px_#4c2148]"
+                  >
+                    <span className="material-symbols-outlined text-headline-sm">tune</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {showSettings && (
+              <div className="mx-margin mb-space-md p-space-md bg-surface-container-lowest rounded-2xl shadow-[3px_4px_0px_#4c2148] z-30">
+                <div className="flex items-center justify-between mb-space-sm">
+                  <span className="font-headline-sm text-headline-sm text-ink-dark">Audio & Language</span>
+                  <button onClick={() => setShowSettings(false)} className="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-ink-dark">
+                    <span className="material-symbols-outlined text-body-lg">close</span>
+                  </button>
+                </div>
+                <div className="grid grid-cols-2 gap-space-sm mb-space-sm">
+                  <button className="py-2.5 px-3 rounded-xl bg-fresh-green text-on-surface shadow-[2px_2px_0px_#4c2148] font-label-md">🇬🇧 English</button>
+                  <button className="py-2.5 px-3 rounded-xl bg-surface-container-low text-ink-dark shadow-[2px_2px_0px_#4c2148] font-label-md">🇧🇩 বাংলা</button>
+                </div>
+              </div>
+            )}
+
+            {/* Adventure Trail */}
+            <div className="relative w-full flex flex-col items-center justify-start pb-12 pt-2">
+              <div className="relative w-full max-w-sm flex flex-col z-20 px-margin space-y-12">
+                {/* Node 1 */}
+                <div onClick={() => navigate('/lesson/forest')} className="flex flex-col items-center self-center cursor-pointer group">
+                  <div className="relative w-16 h-16 rounded-full bg-bright-yellow flex items-center justify-center shadow-[3px_4px_0px_#4c2148] group-active:translate-y-1 transition-all">
+                    <span className="material-symbols-outlined text-ink-dark font-black text-headline-md" style={{ fontVariationSettings: "'FILL' 1" }}>done</span>
+                    <div className="absolute -top-1.5 -right-1.5 w-6 h-6 bg-fresh-green rounded-full flex items-center justify-center shadow-[1px_2px_0px_#4c2148]">
+                      <span className="text-[11px]">⭐</span>
+                    </div>
+                  </div>
+                  <div className="mt-2 px-3 py-1 bg-surface-container-lowest rounded-full shadow-[2px_3px_0px_#4c2148]">
+                    <span className="font-label-md text-label-md text-ink-dark">1. Whispering Forest</span>
+                  </div>
+                </div>
+
+                {/* Node 2 */}
+                <div onClick={() => navigate('/lesson/pitch')} className="flex flex-col items-center self-end pr-8 cursor-pointer group">
+                  <div className="relative w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center shadow-[3px_4px_0px_#4c2148] group-active:translate-y-1 transition-all">
+                    <span className="material-symbols-outlined text-ink-dark font-black text-headline-md" style={{ fontVariationSettings: "'FILL' 1" }}>music_note</span>
+                    <div className="absolute -top-1.5 -right-1.5 w-6 h-6 bg-bright-yellow rounded-full flex items-center justify-center shadow-[1px_2px_0px_#4c2148]">
+                      <span className="text-[11px]">⭐</span>
+                    </div>
+                  </div>
+                  <div className="mt-2 px-3 py-1 bg-surface-container-lowest rounded-full shadow-[2px_3px_0px_#4c2148]">
+                    <span className="font-label-md text-label-md text-ink-dark">2. High & Low</span>
+                  </div>
+                </div>
+
+                {/* Node 3 (Active) */}
+                <div onClick={() => setShowPlayModal(true)} className="flex flex-col items-center self-start pl-6 cursor-pointer relative group">
+                  <div className="relative z-30 mb-1 flex flex-col items-center animate-bounce" style={{ animationDuration: '2s' }}>
+                    <div className="bg-surface-container-lowest px-3 py-1 rounded-full shadow-[2px_2px_0px_#4c2148] mb-1">
+                      <span className="font-label-sm text-label-sm text-secondary font-black uppercase">Let's Play!</span>
+                    </div>
+                    <img alt="Jonaki" className="w-14 h-16 object-contain" src={JONAKI_BUDDY_URL} />
+                  </div>
+                  <div className="relative w-20 h-20 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-[4px_5px_0px_#4c2148] group-active:translate-y-1 transition-all">
+                    <div className="w-14 h-14 rounded-full bg-tertiary-fixed flex items-center justify-center">
+                      <span className="material-symbols-outlined text-secondary font-black text-headline-lg" style={{ fontVariationSettings: "'FILL' 1" }}>play_arrow</span>
+                    </div>
+                  </div>
+                  <div className="mt-2.5 px-3.5 py-1.5 bg-ink-dark rounded-full shadow-[2px_3px_0px_#4c2148] flex items-center gap-1.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-bright-yellow animate-pulse"></span>
+                    <span className="font-label-md text-label-md text-on-primary">3. Meadow Melody</span>
+                  </div>
+                </div>
+
+                {/* Node 4 (Rhythm River) */}
+                <div onClick={() => navigate('/lesson/river')} className="flex flex-col items-center self-end pr-8 cursor-pointer group">
+                  <div className="relative w-16 h-16 rounded-full bg-sky-blue/30 flex items-center justify-center shadow-[3px_4px_0px_#4c2148] group-active:translate-y-1 transition-all">
+                    <span className="material-symbols-outlined text-primary font-bold text-headline-sm">waves</span>
+                  </div>
+                  <div className="mt-2 px-3 py-1 bg-surface-container-lowest rounded-full shadow-[2px_2px_0px_#4c2148]">
+                    <span className="font-label-md text-label-md text-ink-dark">4. Rhythm River</span>
+                  </div>
+                </div>
+
+                {/* Node 5 (Locked) */}
+                <div onClick={() => triggerToast('Complete Meadow Melody first!')} className="flex flex-col items-center self-center opacity-80 cursor-not-allowed">
+                  <div className="relative w-16 h-16 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-[3px_4px_0px_#4c2148]">
+                    <span className="material-symbols-outlined text-outline font-bold text-headline-sm">lock</span>
+                    <div className="absolute -top-2 -right-1 bg-tertiary-fixed-dim px-1.5 py-0.5 rounded-md shadow-[1px_1px_0px_#4c2148]">
+                      <span className="font-label-sm text-[10px] text-ink-dark font-extrabold uppercase">Chest</span>
+                    </div>
+                  </div>
+                  <div className="mt-2 px-3 py-1 bg-surface-container-low rounded-full shadow-[2px_2px_0px_#4c2148]">
+                    <span className="font-label-md text-label-md text-outline">5. Treble Tree</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </main>
+
+          {/* Play Modal */}
+          {showPlayModal && (
+            <div className="fixed inset-0 z-50 bg-ink-dark/40 backdrop-blur-sm flex items-end justify-center p-space-md pb-safe">
+              <div className="w-full max-w-md bg-surface-container-lowest rounded-3xl p-space-lg shadow-[4px_6px_0px_#4c2148] flex flex-col items-center text-center relative">
+                <button onClick={() => setShowPlayModal(false)} className="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-ink-dark">
+                  <span className="material-symbols-outlined text-headline-sm">close</span>
+                </button>
+                <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-black bg-blush-pink px-3 py-1 rounded-full shadow-[1px_2px_0px_#4c2148] mb-2">Lesson 3</span>
+                <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-ink-dark mb-1">Meadow Melody</h2>
+                <p className="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-md">Help Jonaki follow the glowing pitch fireflies to play a merry tune!</p>
+                <button
+                  onClick={() => { setShowPlayModal(false); navigate('/lesson/lake'); }}
+                  className="w-full min-h-[58px] bg-fresh-green text-ink-dark font-headline-sm text-headline-sm rounded-2xl shadow-[3px_4px_0px_#4c2148] flex items-center justify-center gap-2"
+                >
+                  <span>Start Adventure</span>
+                  <span className="material-symbols-outlined text-headline-sm font-black">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          )}
+
+          {toastMsg && (
+            <div className="fixed top-24 left-1/2 -translate-x-1/2 z-50 bg-ink-dark text-on-primary px-4 py-2 rounded-full shadow-[3px_3px_0px_#aa3150] font-label-md text-label-md flex items-center gap-2">
+              <span className="material-symbols-outlined text-bright-yellow text-sm">lock</span>
+              <span>{toastMsg}</span>
+            </div>
+          )}
+
+          <BottomNav active="adventures" />
+        </div>
+      );
+    }
+
+    // 4. Interactive Lesson: Whispering Forest (Screen 13)
+    function ForestLessonScreen() {
+      const navigate = useNavigate();
+      const [selected, setSelected] = useState(null);
+      const [checked, setChecked] = useState(false);
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Whispering Forest" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="w-full bg-surface-container-highest rounded-full h-3.5 p-0.5 flex items-center">
+              <div className="bg-fresh-green h-full rounded-full w-2/5"></div>
+            </div>
+
+            <div className="bg-surface-container-lowest rounded-2xl p-space-md shadow-md flex flex-col gap-space-md">
+              <div className="flex items-center justify-between bg-surface-container-low rounded-xl p-space-sm">
+                <div className="flex items-center gap-space-sm">
+                  <div className="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary font-display-mobile text-display-mobile">B</div>
+                  <div>
+                    <span className="font-label-sm text-label-sm text-secondary uppercase">Target Phonic Sound</span>
+                    <div className="font-headline-sm text-headline-sm text-primary">/b/ as in Bird & Breeze</div>
+                  </div>
+                </div>
+                <button onClick={() => playTone(392, 0.3)} className="w-10 h-10 rounded-full bg-bright-yellow text-primary flex items-center justify-center">
+                  <span className="material-symbols-outlined">volume_up</span>
+                </button>
+              </div>
+              <p className="font-body-md text-body-md text-on-surface bg-surface-container-high rounded-xl p-space-sm">
+                “Listen to the soft forest sounds! Which of these nature treasures starts with the lively <strong className="text-primary">/b/</strong> sound?”
+              </p>
+            </div>
+
+            <div className="flex flex-col gap-space-sm">
+              {[
+                { word: 'Bird', sound: 'Starts with /b/ sound', icon: 'flutter', bg: 'bg-blush-pink text-secondary', correct: true },
+                { word: 'Tree', sound: 'Starts with /t/ sound', icon: 'park', bg: 'bg-fresh-green text-on-primary', correct: false },
+                { word: 'River', sound: 'Starts with /r/ sound', icon: 'water', bg: 'bg-sky-blue text-on-primary', correct: false },
+              ].map((opt) => (
+                <button
+                  key={opt.word}
+                  onClick={() => { setSelected(opt.word); setChecked(false); playTone(opt.correct ? 523.25 : 293.66, 0.2); }}
+                  className={`w-full rounded-2xl p-space-sm flex items-center justify-between shadow-sm transition-all ${
+                    selected === opt.word ? 'bg-surface-container-highest ring-2 ring-primary' : 'bg-surface-container'
+                  }`}
+                >
+                  <div className="flex items-center gap-space-md">
+                    <div className={`w-14 h-14 rounded-xl ${opt.bg} flex items-center justify-center`}>
+                      <span className="material-symbols-outlined text-headline-md">{opt.icon}</span>
+                    </div>
+                    <div className="text-left">
+                      <div className="font-headline-md text-headline-md text-primary">{opt.word}</div>
+                      <div className="font-label-sm text-label-sm text-on-surface-variant">{opt.sound}</div>
+                    </div>
+                  </div>
+                  <span className="material-symbols-outlined text-primary">volume_up</span>
+                </button>
+              ))}
+            </div>
+
+            {checked && (
+              <div className={`p-3 rounded-xl font-bold text-center ${selected === 'Bird' ? 'bg-fresh-green text-on-primary' : 'bg-tertiary-fixed text-primary'}`}>
+                {selected === 'Bird' ? "Yay! 'Bird' begins with /b/!" : "Let's listen again carefully!"}
+              </div>
+            )}
+
+            <button
+              onClick={() => {
+                if (checked && selected === 'Bird') {
+                  navigate('/complete');
+                } else {
+                  setChecked(true);
+                }
+              }}
+              className="w-full h-14 rounded-2xl bg-secondary text-on-secondary font-headline-sm text-headline-sm shadow-md flex items-center justify-center gap-2"
+            >
+              <span>{checked && selected === 'Bird' ? 'Splendid! Continue' : 'Hear & Check'}</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 5. Interactive Lesson: Melody of the Lake (Screen 11)
+    function LakeLessonScreen() {
+      const navigate = useNavigate();
+      const [isBn, setIsBn] = useState(false);
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Melody of the Lake" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="flex items-center justify-between">
+              <span className="px-2.5 py-1 rounded-full bg-bright-yellow text-primary font-label-sm font-black">Chapter 2</span>
+              <button onClick={() => setIsBn(!isBn)} className="px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm font-bold flex items-center gap-1">
+                <span className="material-symbols-outlined text-sm">translate</span>
+                <span>{isBn ? 'BN' : 'EN'}</span>
+              </button>
+            </div>
+
+            <div className="relative w-full h-64 rounded-2xl bg-gradient-to-b from-sky-blue/20 via-surface-container-low to-surface-container-highest overflow-hidden shadow-md flex items-center justify-around p-4">
+              <div onClick={() => playTone(880, 0.3)} className="flex flex-col items-center cursor-pointer active:scale-95 transition-transform">
+                <img alt="Jonaki" className="w-24 h-28 object-contain" src={JONAKI_BUDDY_URL} />
+                <span className="px-2 py-0.5 rounded-full bg-bright-yellow text-primary font-label-sm font-black">High Sparkle ✨</span>
+              </div>
+              <div onClick={() => playTone(220, 0.4)} className="flex flex-col items-center cursor-pointer active:scale-95 transition-transform">
+                <img alt="Finny" className="w-24 h-20 object-contain" src={FINNY_BUDDY_URL} />
+                <span className="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm font-black mt-2">Low Hum ♪</span>
+              </div>
+            </div>
+
+            <div className="bg-surface-container-low rounded-2xl p-space-md shadow-sm">
+              <div className="flex items-center justify-between mb-2">
+                <span className="font-label-md text-primary font-black uppercase">Jonaki Speaks</span>
+                <button onClick={() => playMelody()} className="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm">Listen</button>
+              </div>
+              <p className="font-body-lg text-body-lg text-primary leading-snug">
+                {isBn
+                  ? '“মন দিয়ে শোনো! ছোট্ট মাছটি গাইছে নিচু সুর, আর আমি গাইছি ঝিলমিল উঁচু সুর।”'
+                  : '“Listen closely! The fish makes a low hum, while I sing the high sparkle note. Can you hear the melody together?”'}
+              </p>
+            </div>
+
+            <button
+              onClick={() => navigate('/lesson/pitch')}
+              className="w-full h-14 rounded-2xl bg-tertiary-fixed text-primary font-label-lg font-black flex items-center justify-center gap-2 shadow-md"
+            >
+              <span>Next Story Card</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 6. Interactive Lesson: Pitch & Melody Ladder (Screen 2)
+    function PitchLessonScreen() {
+      const navigate = useNavigate();
+      const [played, setPlayed] = useState(false);
+
+      const triggerHigh = () => {
+        playTone(698.46, 0.6, 'triangle');
+        setPlayed(true);
+      };
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Pitch & Melody" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="w-full rounded-[28px] bg-surface-container shadow-[4px_4px_0px_#4c2148] p-4 flex flex-col gap-space-md">
+              <div className="w-full bg-surface-container-lowest rounded-2xl py-3 px-4 shadow-[2px_3px_0px_#4c2148] text-center">
+                <p className="font-headline-sm text-headline-sm text-primary font-extrabold">🔔 Tap the speaker to hear the chime!</p>
+              </div>
+
+              <div className="w-full bg-surface-container-low rounded-2xl p-3 shadow-[2px_2px_0px_#4c2148]">
+                <div className="grid grid-cols-4 gap-2 items-end h-24">
+                  <button onClick={() => playTone(261.6, 0.3)} className="h-10 rounded-xl bg-surface-container-highest shadow-[2px_3px_0px_#4c2148] font-black text-primary">Do</button>
+                  <button onClick={() => playTone(293.7, 0.3)} className="h-14 rounded-xl bg-surface-container-highest shadow-[2px_3px_0px_#4c2148] font-black text-primary">Re</button>
+                  <button onClick={() => playTone(329.6, 0.3)} className="h-18 rounded-xl bg-surface-container-highest shadow-[2px_3px_0px_#4c2148] font-black text-primary py-3">Mi</button>
+                  <button onClick={triggerHigh} className="h-22 rounded-xl bg-bright-yellow shadow-[2px_4px_0px_#4c2148] font-black text-primary py-4">Fa! ★</button>
+                </div>
+              </div>
+
+              <button
+                onClick={triggerHigh}
+                className="w-full min-h-[64px] py-3.5 px-5 rounded-2xl bg-tertiary-fixed-dim text-on-tertiary-fixed shadow-[3px_4px_0px_#4c2148] flex items-center justify-between"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-full bg-surface-container-lowest text-primary shadow-[2px_2px_0px_#4c2148] flex items-center justify-center">
+                    <span className="material-symbols-outlined text-[28px]">volume_up</span>
+                  </div>
+                  <div className="text-left">
+                    <div className="font-headline-sm font-black">Play High Note</div>
+                    <div className="font-label-sm text-on-tertiary-fixed-variant">Crystal chime bell (High Fa)</div>
+                  </div>
+                </div>
+                <div className="w-9 h-9 rounded-xl bg-bright-yellow text-primary shadow-[2px_2px_0px_#4c2148] flex items-center justify-center">
+                  <span className="material-symbols-outlined">play_arrow</span>
+                </div>
+              </button>
+
+              {played && (
+                <div className="w-full py-2.5 px-3 rounded-xl bg-fresh-green/20 text-primary text-center font-label-md font-extrabold">
+                  Sweet and airy! That's a sunny high pitch!
+                </div>
+              )}
+            </div>
+
+            <button
+              onClick={() => navigate('/quiz')}
+              className="w-full min-h-[58px] px-5 rounded-2xl bg-tertiary-fixed-dim text-on-tertiary-fixed shadow-[3px_4px_0px_#4c2148] flex items-center justify-center gap-2 font-headline-sm font-black"
+            >
+              <span>Ready for Quiz!</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 7. Meadow Melody Quiz (Screen 1)
+    function QuizScreen() {
+      const navigate = useNavigate();
+      const [selectedNote, setSelectedNote] = useState('Fa');
+
+      const notes = [
+        { name: 'Do', freq: 261.63, label: 'Lowest Root', bg: 'bg-blush-pink/35', dots: 1 },
+        { name: 'Re', freq: 293.66, label: 'Step Two', bg: 'bg-olive/20', dots: 2 },
+        { name: 'Mi', freq: 329.63, label: 'Step Three', bg: 'bg-tertiary-fixed/60', dots: 3 },
+        { name: 'Fa', freq: 349.23, label: 'Highest Peak', bg: 'bg-fresh-green/30', dots: 4 },
+      ];
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Meadow Melody Quiz" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="bg-surface-container-lowest rounded-[26px] p-4 shadow-[4px_4px_0px_#4c2148]">
+              <span className="bg-secondary-fixed text-on-secondary-fixed font-label-sm px-2.5 py-0.5 rounded-full uppercase font-extrabold">LISTEN & FIND</span>
+              <h2 className="font-headline-md text-headline-md text-primary mt-2">Which note is highest? 🎈</h2>
+              <p className="font-body-md text-on-surface-variant text-sm">Tap each card to hear its pitch, then choose the sound that climbs up the highest!</p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-space-md">
+              {notes.map((n, idx) => (
+                <button
+                  key={n.name}
+                  onClick={() => { setSelectedNote(n.name); playTone(n.freq, 0.4, 'triangle'); }}
+                  className={`relative flex flex-col items-center justify-between p-3.5 rounded-[22px] ${n.bg} text-primary min-h-[140px] shadow-[3px_4px_0px_#4c2148] transition-all ${
+                    selectedNote === n.name ? 'scale-[1.03] ring-2 ring-primary' : ''
+                  }`}
+                >
+                  <div className="w-full flex items-center justify-between">
+                    <span className="w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center font-label-sm shadow-[1px_2px_0px_#4c2148]">{idx + 1}</span>
+                    <div className="flex gap-1">
+                      {[1, 2, 3, 4].map((d) => (
+                        <span key={d} className={`w-2 h-2 rounded-full ${d <= n.dots ? 'bg-primary' : 'bg-outline-variant opacity-40'}`}></span>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-[2px_2px_0px_#4c2148]">
+                    <span className="material-symbols-outlined text-headline-md text-primary">music_note</span>
+                  </div>
+                  <div className="text-center">
+                    <span className="font-headline-sm text-primary block leading-none font-black">{n.name}</span>
+                    <span className="font-label-sm text-on-surface-variant">{n.label}</span>
+                  </div>
+                </button>
+              ))}
+            </div>
+
+            <div className={`w-full rounded-2xl p-3 shadow-[3px_3px_0px_#4c2148] ${selectedNote === 'Fa' ? 'bg-fresh-green/20' : 'bg-tertiary-fixed/40'}`}>
+              <p className="font-label-lg text-primary font-black">
+                {selectedNote === 'Fa' ? 'Super ear! "Fa" is the highest! 🌟' : `Good try! "${selectedNote}" is lower down.`}
+              </p>
+            </div>
+
+            <button
+              onClick={() => { playMelody(); navigate('/complete'); }}
+              className="h-14 w-full rounded-2xl bg-tertiary-fixed-dim text-primary flex items-center justify-center gap-2 shadow-[4px_4px_0px_#4c2148] font-headline-sm font-black"
+            >
+              <span>Check Note</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 8. Rhythm River Lesson (Screen 12)
+    function RiverLessonScreen() {
+      const navigate = useNavigate();
+      const [choice, setChoice] = useState(null);
+      const [submitted, setSubmitted] = useState(false);
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Rhythm River" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="rounded-3xl bg-gradient-to-b from-sky-blue/20 via-surface-container-low to-surface-container p-space-md shadow-sm">
+              <div className="flex items-center justify-around mb-3">
+                <img alt="Otto" className="w-16 h-16 object-contain" src={OTTO_BUDDY_URL} />
+                <img alt="Jonaki" className="w-14 h-14 object-contain" src={JONAKI_BUDDY_URL} />
+                <img alt="Finny" className="w-16 h-16 object-contain" src={FINNY_BUDDY_URL} />
+              </div>
+              <div className="bg-surface rounded-2xl p-space-md shadow-sm">
+                <p className="font-body-md text-primary font-bold">“Count by twos! <span className="text-secondary font-black">2, 4, 6...</span> what comes next on the river trail?”</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl bg-surface-container-low p-space-md flex items-center justify-between gap-2">
+              {[2, 4, 6].map((num) => (
+                <div key={num} className="w-16 h-16 rounded-2xl bg-blush-pink/50 flex items-center justify-center font-headline-md font-black text-primary shadow-sm">
+                  {num}
+                </div>
+              ))}
+              <div className={`w-16 h-16 rounded-2xl flex items-center justify-center font-headline-md font-black shadow-md ${
+                submitted && choice === 8 ? 'bg-fresh-green text-surface' : 'bg-surface-container-highest text-secondary'
+              }`}>
+                {choice || '?'}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-space-sm">
+              {[7, 8, 10].map((val) => (
+                <button
+                  key={val}
+                  onClick={() => { setChoice(val); setSubmitted(false); playTone(val === 8 ? 523.25 : 330, 0.2); }}
+                  className={`min-h-[76px] rounded-2xl font-headline-md font-black text-primary shadow-sm transition-all ${
+                    choice === val ? 'bg-blush-pink scale-105' : 'bg-surface-container'
+                  }`}
+                >
+                  {val}
+                </button>
+              ))}
+            </div>
+
+            {submitted && (
+              <div className={`p-3 rounded-xl font-bold text-center ${choice === 8 ? 'bg-fresh-green text-surface' : 'bg-surface-container text-primary'}`}>
+                {choice === 8 ? 'Splendid splash! 2, 4, 6, 8!' : 'Close jump! Count two more after 6: 6 + 2 = ?'}
+              </div>
+            )}
+
+            <button
+              disabled={!choice}
+              onClick={() => {
+                if (submitted && choice === 8) {
+                  navigate('/complete');
+                } else {
+                  setSubmitted(true);
+                }
+              }}
+              className="w-full min-h-[58px] rounded-2xl bg-secondary-container text-on-secondary-container font-headline-sm font-black shadow-md disabled:opacity-50"
+            >
+              {submitted && choice === 8 ? 'Continue River Journey →' : 'Place Lily Pad'}
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 9. Level Complete Celebration (Screen 17)
+    function LevelCompleteScreen() {
+      const navigate = useNavigate();
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <LessonHeader title="Level Complete" />
+          <main className="pt-20 px-margin max-w-md mx-auto flex flex-col gap-space-md pb-8">
+            <div className="relative bg-surface-container-lowest rounded-[32px] p-space-md pt-space-lg shadow-[4px_6px_0px_#4c2148] flex flex-col items-center">
+              <div className="flex items-center justify-center gap-3 mb-4">
+                <div className="w-16 h-16 bg-bright-yellow rounded-[22px] flex items-center justify-center shadow-[4px_5px_0px_#4c2148] -rotate-12">
+                  <span className="material-symbols-outlined text-headline-lg text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                </div>
+                <div className="w-20 h-20 bg-bright-yellow rounded-[26px] flex items-center justify-center shadow-[4px_6px_0px_#4c2148] -translate-y-2">
+                  <span className="material-symbols-outlined text-display text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                </div>
+                <div className="w-16 h-16 bg-bright-yellow rounded-[22px] flex items-center justify-center shadow-[4px_5px_0px_#4c2148] rotate-12">
+                  <span className="material-symbols-outlined text-headline-lg text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                </div>
+              </div>
+
+              <div className="flex items-end justify-center gap-2 my-4">
+                <img alt="Finny" className="w-16 h-16 object-contain" src={FINNY_BUDDY_URL} />
+                <img alt="Jonaki" className="w-28 h-32 object-contain" src={JONAKI_BUDDY_URL} />
+                <img alt="Kiki" className="w-16 h-16 object-contain" src={KIKI_BUDDY_URL} />
+              </div>
+
+              <div className="w-full grid grid-cols-3 gap-2.5 mt-3">
+                <div className="bg-bright-yellow rounded-2xl py-3 px-2 flex flex-col items-center shadow-[3px_4px_0px_#4c2148]">
+                  <span className="text-headline-md">🪙</span>
+                  <span className="font-headline-sm text-primary font-black mt-1">+50 ⭐</span>
+                </div>
+                <div className="bg-tertiary-fixed rounded-2xl py-3 px-2 flex flex-col items-center shadow-[3px_4px_0px_#4c2148]">
+                  <span className="text-headline-md">🔥</span>
+                  <span className="font-headline-sm text-primary font-black mt-1">3 Days</span>
+                </div>
+                <div className="bg-blush-pink rounded-2xl py-3 px-2 flex flex-col items-center shadow-[3px_4px_0px_#4c2148]">
+                  <span className="text-headline-md">🏆</span>
+                  <span className="font-headline-sm text-primary font-black mt-1">🎵 Winner</span>
+                </div>
+              </div>
+            </div>
+
+            <button
+              onClick={() => navigate('/map')}
+              className="w-full h-14 bg-tertiary-fixed-dim rounded-2xl flex items-center justify-center gap-2 text-primary shadow-[3px_4px_0px_#4c2148] font-headline-md font-black"
+            >
+              <span>Next</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <button
+              onClick={() => navigate('/lesson/lake')}
+              className="w-full py-3 bg-surface-container-low rounded-2xl flex items-center justify-center gap-2 text-primary shadow-[2px_3px_0px_#4c2148] font-label-md"
+            >
+              <span className="material-symbols-outlined">replay</span>
+              <span>Replay Lesson</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 10. Trophies Screen (Screen 10)
+    function TrophiesScreen() {
+      const [showCheer, setShowCheer] = useState(false);
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-28">
+          <header className="fixed top-0 w-full z-50 pt-safe bg-surface/90 dark:bg-primary/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+            <div className="h-16 px-gutter flex items-center justify-between max-w-md mx-auto">
+              <div className="flex items-center gap-1 bg-surface-container px-3 py-1.5 rounded-full border-[3px] border-primary-container shadow-[2px_2px_0px_#4c2148]">
+                <span className="material-symbols-outlined text-bright-yellow text-[20px]">star</span>
+                <span className="font-label-md text-primary font-black">140</span>
+              </div>
+              <h1 className="font-headline-sm text-headline-sm text-primary dark:text-surface font-extrabold">Trophies</h1>
+              <img alt="Profile" className="w-8 h-8 rounded-full object-cover border-2 border-primary-container" src={AVATAR_URL} />
+            </div>
+          </header>
+
+          <main className="pt-20 px-gutter max-w-md mx-auto flex flex-col gap-4">
+            <section className="rounded-2xl bg-surface-container p-4 shadow-[3px_4px_0px_#4c2148]">
+              <h2 className="font-headline-md text-ink-dark font-extrabold">Trophies & Badges</h2>
+              <div className="mt-3 grid grid-cols-3 gap-2 bg-surface rounded-xl p-2 shadow-[2px_2px_0px_#4c2148] text-center">
+                <div><div className="font-headline-sm font-black text-ink-dark">142</div><div className="font-label-sm text-on-surface-variant">Stars</div></div>
+                <div><div className="font-headline-sm font-black text-ink-dark">6</div><div className="font-label-sm text-on-surface-variant">Trophies</div></div>
+                <div><div className="font-headline-sm font-black text-ink-dark">3</div><div className="font-label-sm text-on-surface-variant">Day Streak</div></div>
+              </div>
+            </section>
+
+            <section className="rounded-2xl bg-surface-container p-4 shadow-[3px_4px_0px_#4c2148]">
+              <div className="flex items-center gap-3 mb-3">
+                <img alt="Jonaki" className="w-14 h-14 object-contain bg-bright-yellow rounded-2xl p-1 shadow-[2px_2px_0px_#4c2148]" src={JONAKI_BUDDY_URL} />
+                <div>
+                  <h3 className="font-headline-sm text-ink-dark font-extrabold">Jonaki the Firefly</h3>
+                  <p className="font-label-md text-on-surface-variant">Buddy Level: 4 • Melody Scout</p>
+                </div>
+              </div>
+              <button
+                onClick={() => { setShowCheer(true); playMelody(); setTimeout(() => setShowCheer(false), 3000); }}
+                className="w-full h-12 rounded-xl bg-bright-yellow text-ink-dark font-label-lg font-black flex items-center justify-center gap-2 shadow-[3px_3px_0px_#4c2148]"
+              >
+                <span className="material-symbols-outlined">volume_up</span>
+                <span>Tap Jonaki to hear your cheer!</span>
+              </button>
+              {showCheer && (
+                <div className="mt-2 p-2.5 rounded-xl bg-fresh-green text-on-primary font-headline-sm text-center font-black animate-bounce">
+                  “Bzz-bzz! Keep fluttering high, Little Maestro!” 🌟
+                </div>
+              )}
+            </section>
+
+            <section className="grid grid-cols-2 gap-3">
+              {[
+                { title: 'First Melody', bg: 'bg-blush-pink', icon: 'notifications_active', unlocked: true },
+                { title: 'High Pitch Hero', bg: 'bg-bright-yellow', icon: 'music_note', unlocked: true },
+                { title: '3-Day Explorer', bg: 'bg-secondary-fixed', icon: 'local_fire_department', unlocked: true },
+                { title: 'Forest Whisperer', bg: 'bg-surface-container-high', icon: 'park', unlocked: true },
+                { title: 'Rhythm River', bg: 'bg-surface-dim/70', icon: 'lock', unlocked: false },
+                { title: 'Concert Crown', bg: 'bg-surface-dim/70', icon: 'lock', unlocked: false },
+              ].map((b) => (
+                <div key={b.title} className={`rounded-2xl ${b.bg} p-3 shadow-[3px_3px_0px_#4c2148] flex flex-col items-center text-center`}>
+                  <div className="w-12 h-12 rounded-2xl bg-surface-bright flex items-center justify-center shadow-[2px_2px_0px_#4c2148] mb-2">
+                    <span className="material-symbols-outlined text-primary text-[28px]">{b.icon}</span>
+                  </div>
+                  <h4 className="font-headline-sm text-ink-dark font-black">{b.title}</h4>
+                  <span className="font-label-sm text-on-surface-variant mt-1">{b.unlocked ? 'Completed' : 'Locked'}</span>
+                </div>
+              ))}
+            </section>
+          </main>
+          <BottomNav active="trophies" />
+        </div>
+      );
+    }
+
+    // 11. Parent Gate (Screen 8)
+    function ParentGateScreen() {
+      const navigate = useNavigate();
+      const [input, setInput] = useState('');
+      const [error, setError] = useState(false);
+
+      const handleVerify = () => {
+        if (input === '42') {
+          playTone(587.33, 0.2);
+          navigate('/parent-portal');
+        } else {
+          setError(true);
+          setInput('');
+        }
+      };
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <header className="fixed top-0 w-full z-50 pt-safe bg-surface/90 dark:bg-primary/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+            <div className="h-16 px-gutter flex items-center justify-between max-w-md mx-auto">
+              <button onClick={() => navigate('/map')} className="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-primary border-[3px] border-primary-container shadow-[2px_3px_0px_#4c2148]">
+                <span className="material-symbols-outlined">arrow_back</span>
+              </button>
+              <h1 className="font-headline-sm text-primary dark:text-surface font-extrabold">Parents</h1>
+              <img alt="Profile" className="w-8 h-8 rounded-full object-cover border-2 border-primary-container" src={AVATAR_URL} />
+            </div>
+          </header>
+
+          <main className="pt-20 px-gutter max-w-md mx-auto flex flex-col gap-5 pb-8">
+            <div className="bg-surface-container-lowest rounded-[28px] p-5 shadow-[4px_4px_0px_#4c2148]">
+              <p className="font-body-md text-on-surface-variant mb-4">Please solve this arithmetic equation to prove you are an adult:</p>
+              <div className="bg-surface-container-low rounded-2xl p-4 flex flex-col items-center gap-3">
+                <div className="font-display-mobile text-display-mobile text-primary">6 × 7 = ?</div>
+                <div className="w-full max-w-[200px] h-14 bg-surface-container-lowest rounded-xl flex items-center justify-center shadow-inner">
+                  <span className="font-display-mobile text-secondary">{input || '...'}</span>
+                </div>
+                {error && <p className="font-label-sm text-secondary font-bold">Try again! Remember, 6 times 7.</p>}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3 max-w-[340px] mx-auto w-full">
+              {['1','2','3','4','5','6','7','8','9'].map((n) => (
+                <button
+                  key={n}
+                  onClick={() => { if (input.length < 3) { setInput(input + n); setError(false); } }}
+                  className="h-16 rounded-2xl bg-surface-container text-primary font-headline-lg-mobile shadow-[3px_3px_0px_#4c2148] active:translate-y-0.5"
+                >
+                  {n}
+                </button>
+              ))}
+              <button onClick={() => setInput('')} className="h-16 rounded-2xl bg-surface-container-high text-primary font-label-md shadow-[3px_3px_0px_#4c2148]">Clear</button>
+              <button onClick={() => { if (input.length < 3) setInput(input + '0'); }} className="h-16 rounded-2xl bg-surface-container text-primary font-headline-lg-mobile shadow-[3px_3px_0px_#4c2148]">0</button>
+              <button onClick={() => setInput(input.slice(0, -1))} className="h-16 rounded-2xl bg-surface-container-high text-primary flex items-center justify-center shadow-[3px_3px_0px_#4c2148]">
+                <span className="material-symbols-outlined">backspace</span>
+              </button>
+            </div>
+
+            <button
+              onClick={handleVerify}
+              className="w-full h-14 rounded-2xl bg-secondary-container text-on-secondary-container font-headline-sm flex items-center justify-center gap-2 shadow-[3px_4px_0px_#4c2148]"
+            >
+              <span>Open Parent Portal</span>
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // 12. Parent Portal (Screen 9)
+    function ParentPortalScreen({ learnerName }) {
+      const navigate = useNavigate();
+
+      return (
+        <div className="min-h-screen bg-surface dark:bg-primary pb-safe">
+          <header className="fixed top-0 w-full z-50 pt-safe bg-surface/90 dark:bg-primary/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+            <div className="h-16 px-gutter flex items-center justify-between max-w-md mx-auto">
+              <button onClick={() => navigate('/map')} className="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-primary border-[3px] border-primary-container shadow-[2px_3px_0px_#4c2148]">
+                <span className="material-symbols-outlined">arrow_back</span>
+              </button>
+              <h1 className="font-headline-sm text-primary dark:text-surface font-extrabold">Parent Portal</h1>
+              <img alt="Profile" className="w-8 h-8 rounded-full object-cover border-2 border-primary-container" src={AVATAR_URL} />
+            </div>
+          </header>
+
+          <main className="pt-20 px-gutter max-w-md mx-auto flex flex-col gap-5 pb-10">
+            <div className="bg-surface-container-lowest rounded-2xl p-space-md shadow-md flex items-center gap-space-md">
+              <img alt="Jonaki" className="w-14 h-14 object-contain bg-cream-dim rounded-2xl p-1" src={JONAKI_BUDDY_URL} />
+              <div>
+                <h2 className="font-headline-md text-ink-dark">{learnerName || 'Amiya'}'s Desk</h2>
+                <p className="font-label-md text-on-surface-variant">Early Learner • Level 3 • 3 Day Streak</p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2.5">
+              <div className="bg-surface-container-lowest rounded-xl p-2.5 text-center shadow-sm">
+                <div className="font-headline-sm text-ink-dark">42m</div>
+                <div className="font-label-sm text-on-surface-variant">Active Time</div>
+              </div>
+              <div className="bg-surface-container-lowest rounded-xl p-2.5 text-center shadow-sm">
+                <div className="font-headline-sm text-ink-dark">8</div>
+                <div className="font-label-sm text-on-surface-variant">Completed</div>
+              </div>
+              <div className="bg-surface-container-lowest rounded-xl p-2.5 text-center shadow-sm">
+                <div className="font-headline-sm text-ink-dark">94%</div>
+                <div className="font-label-sm text-on-surface-variant">Pitch Flow</div>
+              </div>
+            </div>
+
+            <div className="bg-surface-container-lowest rounded-2xl p-space-md shadow-md space-y-3">
+              <h3 className="font-headline-sm text-ink-dark">Caregiver Controls</h3>
+              <div className="p-3 bg-surface-container rounded-xl flex items-center justify-between">
+                <div>
+                  <p className="font-headline-sm text-ink-dark text-[14px]">Gentle 3-Min Sessions</p>
+                  <p className="font-label-sm text-on-surface-variant">Prevents overstimulation</p>
+                </div>
+                <input type="checkbox" defaultChecked className="w-5 h-5 accent-fresh-green" />
+              </div>
+              <div className="p-3 bg-surface-container rounded-xl flex items-center justify-between">
+                <div>
+                  <p className="font-headline-sm text-ink-dark text-[14px]">Full Story Narration</p>
+                  <p className="font-label-sm text-on-surface-variant">Jonaki reads instructions</p>
+                </div>
+                <input type="checkbox" defaultChecked className="w-5 h-5 accent-fresh-green" />
+              </div>
+            </div>
+
+            <button
+              onClick={() => navigate('/map')}
+              className="w-full bg-secondary text-on-secondary font-headline-sm py-4 rounded-2xl flex items-center justify-center gap-2 shadow-md"
+            >
+              <span className="material-symbols-outlined">play_circle</span>
+              <span>Return to Music Meadow</span>
+            </button>
+          </main>
+        </div>
+      );
+    }
+
+    // Main App Component with MemoryRouter
+    function App() {
+      const [learnerName, setLearnerName] = useState('Amiya');
+      const [selectedBuddy, setSelectedBuddy] = useState('Jonaki');
+
+      return (
+        <MemoryRouter>
+          <Routes>
+            <Route path="/" element={<SplashScreen />} />
+            <Route
+              path="/onboarding"
+              element={
+                <OnboardingScreen
+                  learnerName={learnerName}
+                  setLearnerName={setLearnerName}
+                  selectedBuddy={selectedBuddy}
+                  setSelectedBuddy={setSelectedBuddy}
+                />
+              }
+            />
+            <Route path="/map" element={<HomeAdventureMap selectedBuddy={selectedBuddy} />} />
+            <Route path="/lesson/forest" element={<ForestLessonScreen />} />
+            <Route path="/lesson/lake" element={<LakeLessonScreen />} />
+            <Route path="/lesson/pitch" element={<PitchLessonScreen />} />
+            <Route path="/lesson/river" element={<RiverLessonScreen />} />
+            <Route path="/quiz" element={<QuizScreen />} />
+            <Route path="/complete" element={<LevelCompleteScreen />} />
+            <Route path="/trophies" element={<TrophiesScreen />} />
+            <Route path="/parent-gate" element={<ParentGateScreen />} />
+            <Route path="/parent-portal" element={<ParentPortalScreen learnerName={learnerName} />} />
+          </Routes>
+        </MemoryRouter>
+      );
+    }
+
+    const root = createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
