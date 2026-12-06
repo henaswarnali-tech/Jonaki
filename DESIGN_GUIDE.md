@@ -1,19 +1,19 @@
 <!--
-LUMIO Design Guide
+JONAKI Design Guide
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0)
-Original publication: github.com/henaswarnali-tech/Lumio — March 2026
+Original publication: github.com/henaswarnali-tech/JONAKI — March 2026
 -->
 
-# LUMIO Design Guide
+# JONAKI Design Guide
 ### For Designers, Animators, and UI/UX Contributors
 
 ---
 
 ## Hello, Designer
 
-If you're reading this, you're thinking about contributing creative work to LUMIO — illustrations, animations, UI components, icons, or UX thinking. This guide is everything you need to make sure your work fits into the project and actually ships.
+If you're reading this, you're thinking about contributing creative work to JONAKI — illustrations, animations, UI components, icons, or UX thinking. This guide is everything you need to make sure your work fits into the project and actually ships.
 
-A quick word before the specs: design is one of the places where LUMIO can be exceptional or mediocre, and the difference matters enormously. The children and adults using this app have often been failed by systems that treated them as an afterthought. They have almost certainly never had a piece of software designed with them specifically in mind. Every illustration that reflects their world rather than a Western default, every animation that makes learning feel like play rather than punishment, every UI decision that works on a low-end phone with a cracked screen — those choices accumulate into something that either feels like it was made for this person, or something that doesn't.
+A quick word before the specs: design is one of the places where JONAKI can be exceptional or mediocre, and the difference matters enormously. The children and adults using this app have often been failed by systems that treated them as an afterthought. They have almost certainly never had a piece of software designed with them specifically in mind. Every illustration that reflects their world rather than a Western default, every animation that makes learning feel like play rather than punishment, every UI decision that works on a low-end phone with a cracked screen — those choices accumulate into something that either feels like it was made for this person, or something that doesn't.
 
 That's what we're going for. This guide will help you get there.
 
@@ -21,7 +21,7 @@ That's what we're going for. This guide will help you get there.
 
 ## What We're Building — Design Context
 
-LUMIO is a mobile learning app, primarily Android, designed for:
+JONAKI is a mobile learning app, primarily Android, designed for:
 - Low-end smartphones (2GB RAM, older processors)
 - Intermittent or no internet connection
 - Users with limited digital literacy
@@ -36,7 +36,7 @@ If yes — it works for everyone.
 
 ## The Brand in One Sentence
 
-LUMIO feels like a wise, warm older sibling — never a teacher, never a charity, never a corporation.
+JONAKI feels like a wise, warm older sibling — never a teacher, never a charity, never a corporation.
 
 That feeling should come through in every visual, every animation, every layout choice. Warm but not childish. Simple but not dumbed down. Joyful because learning genuinely is.
 
@@ -44,14 +44,14 @@ That feeling should come through in every visual, every animation, every layout 
 
 ## Brand Name
 
-**LUMIO** — derived from *lumen*, Latin for light. Light for every learner.
+**JONAKI** — derived from *lumen*, Latin for light. Light for every learner.
 
 **Pronunciation:** LOO-mee-oh
 
 **In your designs:**
-- Headlines and logos: **LUMIO** (all caps)
-- Body text and descriptions: Lumio (title case)
-- Never: lumio, LUMIO App, The Lumio App
+- Headlines and logos: **JONAKI** (all caps)
+- Body text and descriptions: JONAKI (title case)
+- Never: JONAKI, JONAKI App, The JONAKI App
 
 ---
 
@@ -61,12 +61,12 @@ These colours are the core of every screen, illustration, and animation in the p
 
 ### Primary Colours
 
-**Sunrise Orange — the heart of LUMIO**
+**Sunrise Orange — the heart of JONAKI**
 ```
 Hex:  #FF6B35
 RGB:  255, 107, 53
 ```
-This is the first colour anyone associates with LUMIO. Use it for primary buttons, the logo accent, key highlights, and anywhere you want to draw the eye. It reads as warm, energetic, and hopeful — a sunrise, not a warning sign.
+This is the first colour anyone associates with JONAKI. Use it for primary buttons, the logo accent, key highlights, and anywhere you want to draw the eye. It reads as warm, energetic, and hopeful — a sunrise, not a warning sign.
 
 **Sky Teal — the second voice**
 ```
@@ -101,7 +101,7 @@ Gentle Warning:  #F39C12  — "almost there" states, reminders (never for wrong 
 Achievement:     #9B59B6  — special achievements, certificates
 ```
 
-**Important:** LUMIO never uses red or harsh colours to signal wrong answers. A student getting something wrong is not a failure — it's a step in the process. The visual language should reflect that.
+**Important:** JONAKI never uses red or harsh colours to signal wrong answers. A student getting something wrong is not a failure — it's a step in the process. The visual language should reflect that.
 
 ### Pathway Accent Colours
 
@@ -118,7 +118,7 @@ Each learning pathway has its own accent colour that runs through its UI:
 
 ### Accessibility
 
-All text must meet **WCAG AA contrast ratio: 4.5:1 minimum.** This is not optional — many LUMIO users have varying visual ability, and low contrast makes the app genuinely harder to use.
+All text must meet **WCAG AA contrast ratio: 4.5:1 minimum.** This is not optional — many JONAKI users have varying visual ability, and low contrast makes the app genuinely harder to use.
 
 Check your colour combinations before finalising. Tools like [Colour Contrast Checker](https://colourcontrast.cc/) make this quick.
 
@@ -166,7 +166,7 @@ Small     12sp   Inter 400     Labels, badges
 
 ## The Mascot — LUMI
 
-LUMI is LUMIO's mascot. A small glowing creature somewhere between a firefly, a sun, and an owl. Wise but playful. Genderless. No specific ethnicity. Universally lovable.
+LUMI is JONAKI's mascot. A small glowing creature somewhere between a firefly, a sun, and an owl. Wise but playful. Genderless. No specific ethnicity. Universally lovable.
 
 LUMI appears on the loading screen, when celebrating achievements, when encouraging a student after a wrong answer, as the narrator in story-based lessons, and on the app icon.
 
@@ -185,15 +185,15 @@ LUMI appears on the loading screen, when celebrating achievements, when encourag
 
 ## Illustration Style
 
-This is where your skills as an artist matter most. The LUMIO illustration style is **warm, diverse, flat-style characters with soft gradient fills** — globally recognisable without defaulting to any one culture.
+This is where your skills as an artist matter most. The JONAKI illustration style is **warm, diverse, flat-style characters with soft gradient fills** — globally recognisable without defaulting to any one culture.
 
 ### Characters
 
-- **Diverse representation is the baseline, not a bonus.** Various skin tones, facial features, hair types, body types, and clothing. The app is designed for learners across South and Southeast Asia, sub-Saharan Africa, the Middle East, and beyond. Every student who opens LUMIO should see someone who could be from their world.
+- **Diverse representation is the baseline, not a bonus.** Various skin tones, facial features, hair types, body types, and clothing. The app is designed for learners across South and Southeast Asia, sub-Saharan Africa, the Middle East, and beyond. Every student who opens JONAKI should see someone who could be from their world.
 - **Thick outlines** (3–4px) so characters read clearly on small, low-resolution screens.
 - **Expressive faces** — large eyes, clear and readable emotions. Students need to understand what characters are feeling without reading text.
 - **Simple backgrounds** — characters are always the focus. Backgrounds set context without competing.
-- **Avoid the Western default** in objects and environments. Show rice, not hamburgers. Rivers and wells, not swimming pools. Markets, not shopping malls. The world most LUMIO students live in.
+- **Avoid the Western default** in objects and environments. Show rice, not hamburgers. Rivers and wells, not swimming pools. Markets, not shopping malls. The world most JONAKI students live in.
 
 ### Fills and Colour
 
@@ -211,7 +211,7 @@ This is where your skills as an artist matter most. The LUMIO illustration style
 
 ## Animation Guidelines
 
-LUMIO uses two tools for animation. They have different purposes.
+JONAKI uses two tools for animation. They have different purposes.
 
 ### Lottie — Celebrations and Decorative Animation
 
@@ -244,9 +244,9 @@ Rive handles character states and interactive animations driven by the app's log
 
 ### Animation Principles (The Relevant Ones)
 
-You probably know these. A reminder of the ones that matter most for LUMIO:
+You probably know these. A reminder of the ones that matter most for JONAKI:
 
-**Ease in/ease out** — nothing moves at constant speed in the real world. Nothing should in LUMIO either.
+**Ease in/ease out** — nothing moves at constant speed in the real world. Nothing should in JONAKI either.
 
 **Squash and stretch** — makes things feel physical and alive rather than digital.
 
@@ -321,7 +321,7 @@ Understanding the overall structure helps you design components that fit into th
 
 ## Neurodivergent Mode Design Considerations
 
-LUMIO has four learner modes. When designing any component, consider how it will behave in each:
+JONAKI has four learner modes. When designing any component, consider how it will behave in each:
 
 **ADHD Mode** reduces screen elements to a maximum of 3. Any component you design should work in a simplified layout. Avoid layouts that depend on peripheral visual information.
 
@@ -350,13 +350,13 @@ All sounds are stored locally — the app works fully offline, and every audio f
 
 ---
 
-## A Few Things LUMIO Doesn't Look Like
+## A Few Things JONAKI Doesn't Look Like
 
-**It doesn't look like a charity app.** Sad children, muted colours, hand-outstretched imagery — that framing reduces learners to recipients. LUMIO's learners are capable people with agency. The design should reflect that.
+**It doesn't look like a charity app.** Sad children, muted colours, hand-outstretched imagery — that framing reduces learners to recipients. JONAKI's learners are capable people with agency. The design should reflect that.
 
-**It doesn't look like a corporate EdTech product.** Blue gradients, stock photography of diverse children at laptops, motivational quote overlays. Those designs communicate "we built this for you" from the outside. LUMIO was built from the inside.
+**It doesn't look like a corporate EdTech product.** Blue gradients, stock photography of diverse children at laptops, motivational quote overlays. Those designs communicate "we built this for you" from the outside. JONAKI was built from the inside.
 
-**It doesn't look like a children's toy.** Aggressively bright primaries and cartoonish letterforms infantilise the adults who use LUMIO and fail to respect that this app serves learners from age 7 to 40+. Friendly is not the same as childish.
+**It doesn't look like a children's toy.** Aggressively bright primaries and cartoonish letterforms infantilise the adults who use JONAKI and fail to respect that this app serves learners from age 7 to 40+. Friendly is not the same as childish.
 
 ---
 
@@ -375,7 +375,7 @@ All sounds are stored locally — the app works fully offline, and every audio f
 - Illustration library: diverse characters in grade-level lesson contexts
 - Correct / not yet answer feedback animations (Lottie)
 - Grade completion celebration (Lottie)
-- Icon set expansion (Lucide-style, custom LUMIO-specific icons)
+- Icon set expansion (Lucide-style, custom JONAKI-specific icons)
 - Pathway card designs for the learning map
 
 **Questions?** Open an issue tagged `design-question`. Someone will respond.
@@ -384,10 +384,10 @@ All sounds are stored locally — the app works fully offline, and every audio f
 
 ## Core Brand Rules — The Non-Negotiables
 
-Some things you can adapt. Some things must stay consistent for LUMIO to be recognisable as LUMIO across every language and every contributor.
+Some things you can adapt. Some things must stay consistent for JONAKI to be recognisable as JONAKI across every language and every contributor.
 
 These must not change:
-- The name: LUMIO
+- The name: JONAKI
 - Primary colours: Sunrise Orange, Sky Teal, Night, Cream
 - Fonts: Nunito (headlines) and Inter (body)
 - LUMI mascot's core character and genderless identity
@@ -400,6 +400,6 @@ These can be adapted by regional contributors with cultural sensitivity:
 
 ---
 
-*LUMIO Design Guide v1.0*
-*CC BY-NC-SA 4.0 — adapt freely for non-commercial use, credit LUMIO, share alike*
-*github.com/henaswarnali-tech/Lumio*
+*JONAKI Design Guide v1.0*
+*CC BY-NC-SA 4.0 — adapt freely for non-commercial use, credit JONAKI, share alike*
+*github.com/henaswarnali-tech/JONAKI*
