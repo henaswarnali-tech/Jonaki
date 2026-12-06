@@ -1,4 +1,4 @@
-# LUMIO — Roadmap
+# JONAKI — Roadmap
 
 This is where the project stands and where it's going. Updated as things change.
 
@@ -60,7 +60,7 @@ The foundation every subsequent contributor builds on. Getting this right matter
 
 **Goal:** A student can take the placement assessment, be placed at a grade level, and complete real lessons with real content from Grade 1.
 
-This is where LUMIO becomes something a real student can use, even in a very limited form.
+This is where JONAKI becomes something a real student can use, even in a very limited form.
 
 - [ ] Stage 0 — adaptive placement assessment (5 rounds, adaptive logic)
 - [ ] Lesson content renderer — parses lesson JSON, renders text / illustration / audio / interaction blocks
@@ -146,7 +146,7 @@ Then progressively:
 
 ## Phase 8 — Educator Accounts and Community Deployment
 
-**Goal:** A teacher, NGO worker, or community facilitator can manage a group of LUMIO students and monitor progress.
+**Goal:** A teacher, NGO worker, or community facilitator can manage a group of JONAKI students and monitor progress.
 
 - [ ] Educator account system (separate from student accounts)
 - [ ] Group dashboard — student progress at a glance
@@ -161,7 +161,7 @@ Then progressively:
 
 Things we know we want but haven't scoped in detail yet:
 
-**More languages** — every language added by community contributors opens LUMIO to a new population. We'll build the translation system in Phase 2 so adding languages is as easy as adding a JSON file.
+**More languages** — every language added by community contributors opens JONAKI to a new population. We'll build the translation system in Phase 2 so adding languages is as easy as adding a JSON file.
 
 **Simulation depth** — the current roadmap includes basic simulations. Deeper, more interactive simulations — particularly for the Health and Agriculture pathways — need dedicated design and development effort.
 
@@ -186,4 +186,4 @@ If you think something is missing, wrong, or should be prioritised differently �
 ---
 
 *Last updated: March 2026*
-*github.com/henaswarnali-tech/Lumio*
+*github.com/henaswarnali-tech/JONAKI*
