@@ -14,7 +14,7 @@ Describe the feature clearly. What is it, and what does it do?
 
 Who does this help, and how? The more specific you are about the real student, educator, or contributor this benefits — and how — the easier it is to evaluate.
 
-## Which part of LUMIO does this affect?
+## Which part of JONAKI does this affect?
 
 - [ ] App — Flutter code
 - [ ] Curriculum — lesson content or structure
