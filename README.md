@@ -1,4 +1,4 @@
-#  LUMIO — Light for Every Learner
+#  JONAKI — Light for Every Learner
 
 > *"Intelligence is equally distributed around the world. Opportunity is not. LUMIO exists to close that gap."*
 
