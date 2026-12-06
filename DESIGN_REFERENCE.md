@@ -28,7 +28,6 @@ Colours measured from the image:
 | Background | #FDFADE |
 
 Open question: the head pink #FF3E87 is not in the palette below.
-Decision: [Hena to fill in: add as a mascot-only colour, or change the head to #D15A70]
 
 Animation states needed later: idle, correct, encouraging, thinking, celebrating, walking.
 
@@ -36,7 +35,7 @@ Animation states needed later: idle, correct, encouraging, thinking, celebrating
 
 ## Colour palette
 
-File: `jonaki-palette-v1.png`
+File: jonaki-palette-v1.png
 
 | Name | Hex |
 |------|-----|
@@ -56,31 +55,9 @@ File: `jonaki-palette-v1.png`
 
 ## UI prototype
 
-Files: `jonaki_UI_V1_PROTOTYPE.html` and `screen.png`
+Files: jonaki_UI_V1_PROTOTYPE.html and screen.png
 
 Visual idea only. Do not use it as the app's code.
 
-What it shows: [Hena to fill in: which screens, and what it was made with]
 
 ---
-
-## Inspiration (links only, images not stored here)
-
-The artwork below belongs to its creators, so it is linked and not copied into this repository.
-
-What we like, and where to see it:
-
-1. Adventure map with a winding path and round lesson buttons (jungle and desert themes). Source: [add link and creator name]
-2. Activity cards with animal characters and one bright colour per activity. Source: [add link and creator name]
-3. Welcome screen with a group of characters and one big button, a map with water around it, and a question screen with one character and one big check button. Source: [add link and creator name]
-
-What to take from them:
-- A path with round nodes as the main screen
-- Big, friendly buttons
-- One character on question screens
-- One bright colour per activity
-
-What not to copy:
-- Their characters, illustrations or exact layouts
-
-Jonaki's world is its own: Bengali and South Asian places, rice fields, rivers, markets, and a firefly guide.
