@@ -1,4 +1,5 @@
 # Jonaki — Curriculum Index
+> Master reference. App files: [Kids](CURRICULUM_KIDS.md) · [Learn](CURRICULUM_LEARN.md) · [Skills](CURRICULUM_SKILLS.md) · [Assessment](ASSESSMENT.md)
 
 This is the master curriculum reference. The three apps each have their own file:
 
