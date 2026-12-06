@@ -1,6 +1,6 @@
 ---
 name: Curriculum Feedback
-about: Suggest an improvement, correction, or addition to LUMIO's curriculum content
+about: Suggest an improvement, correction, or addition to JONAKI's curriculum content
 title: '[CURRICULUM] '
 labels: curriculum
 assignees: ''
