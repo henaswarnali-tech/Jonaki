@@ -8,7 +8,7 @@
 
 ## What This App Covers
 
-Jonaki Learn is where students choose a direction. After completing Jonaki Kids (or entering via placement assessment), students pick one or two pathways from six and follow them to professional readiness. Students may show complete projects and practice industry simulation to be ready for read world. 
+Jonaki Learn is where students choose a direction. After completing Jonaki Kids (or entering via placement assessment), students pick one or two pathways from six and follow them to professional readiness.
 
 **Framework alignment:** Cambridge Lower Secondary + Cambridge IGCSE (International General Certificate of Secondary Education)
 **Entry:** Via placement assessment or completion of Jonaki Kids Grade 5
@@ -56,7 +56,7 @@ Full design in [ASSESSMENT.md](ASSESSMENT.md). Summary:
 |---------|--------------------------|---------------------|---------|
 | 🔧 Technical | Computer Science (0984) | Creative | Digital Product Designer |
 | 💼 Business | Business Studies (0450) | Technical | Tech Entrepreneur |
-| 🎨 Creative | Art & Design (0400) + Media (0411) | Business | Creative Entrepreneur |
+| 🎨 Creative | Art & Design (0400) | Business | Creative Entrepreneur |
 | 🏥 Health | Biology (0610) | Education | Community Health Educator |
 | 🌱 Agriculture | Environmental Management (0680) | Business | AgriPreneur |
 | 👩‍🏫 Education | Sociology (0495) | Technical | EdTech Builder |
@@ -179,7 +179,7 @@ Level 5 of every pathway includes full preparation for all three career directio
 ---
 
 ## 🎨 Creative Pathway
-*Cambridge IGCSE Art & Design (0400) + Media Studies (0411) aligned*
+*Cambridge IGCSE Art & Design (0400) aligned. Media and animation content is Jonaki's own; no matching Cambridge IGCSE subject has been confirmed.*
 
 **Level 1 — Design Foundations**
 - Colour theory: why colours affect people the way they do

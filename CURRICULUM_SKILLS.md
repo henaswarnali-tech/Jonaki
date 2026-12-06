@@ -25,7 +25,9 @@ BTEC (Business and Technology Education Council) is run by Pearson/Edexcel — t
 
 Jonaki Skills certificates state alignment with BTEC standards. This means an employer anywhere in the world understands what level the student has reached.
 
-*Note: Jonaki is aligned with BTEC, not formally accredited by it. Formal accreditation is a future milestone pending scale and funding.*
+*Note: Jonaki is aligned with BTEC subject areas, not formally accredited by it. Formal accreditation is a future milestone pending scale and funding.*
+
+*To do before any certificate is issued: check each course against the current Pearson BTEC specification and record the exact units it maps to. Until then, certificates say "aligned with the subject area of" and nothing more specific.*
 
 ---
 
@@ -53,7 +55,7 @@ Full design in [ASSESSMENT.md](ASSESSMENT.md). Summary for Skills:
 ---
 
 **Web Development Fundamentals**
-*BTEC IT Level 2 — Unit 2: Creating Systems to Manage Information*
+*Aligned to the subject area of BTEC IT Level 2*
 
 Duration: 15 hours · Certificate: Junior Web Developer
 
@@ -69,7 +71,7 @@ Duration: 15 hours · Certificate: Junior Web Developer
 ---
 
 **Python for Beginners**
-*BTEC IT Level 2 — Unit 15: Introduction to Programming*
+*Aligned to the subject area of BTEC IT Level 2*
 
 Duration: 20 hours · Certificate: Python Fundamentals
 
@@ -83,7 +85,7 @@ Duration: 20 hours · Certificate: Python Fundamentals
 ---
 
 **No-Code App Development**
-*BTEC IT Level 2 — Unit 2 (applied)*
+*Aligned to the subject area of BTEC IT Level 2*
 
 Duration: 12 hours · Certificate: No-Code Developer
 
@@ -95,7 +97,7 @@ Duration: 12 hours · Certificate: No-Code Developer
 ---
 
 **Cybersecurity Basics**
-*BTEC IT Level 3 — Unit 7: IT Systems Security*
+*Aligned to the subject area of BTEC IT Level 3*
 
 Duration: 15 hours · Certificate: Cybersecurity Fundamentals
 
@@ -108,7 +110,7 @@ Duration: 15 hours · Certificate: Cybersecurity Fundamentals
 ---
 
 **Hardware and Device Repair**
-*BTEC IT Level 2 — Unit 3: Computer Systems*
+*Aligned to the subject area of BTEC IT Level 2*
 
 Duration: 18 hours · Certificate: Device Repair Technician
 
@@ -126,7 +128,7 @@ Duration: 18 hours · Certificate: Device Repair Technician
 ---
 
 **Bookkeeping and Basic Accounting**
-*BTEC Business Level 2 — Unit 3: Financial Forecasting for Business*
+*Aligned to the subject area of BTEC Business Level 2*
 
 Duration: 15 hours · Certificate: Bookkeeper
 
@@ -140,7 +142,7 @@ Duration: 15 hours · Certificate: Bookkeeper
 ---
 
 **Digital Marketing Fundamentals**
-*BTEC Business Level 3 — Unit 17: Digital Marketing*
+*Aligned to the subject area of BTEC Business Level 3*
 
 Duration: 18 hours · Certificate: Digital Marketing Practitioner
 
@@ -155,7 +157,7 @@ Duration: 18 hours · Certificate: Digital Marketing Practitioner
 ---
 
 **E-Commerce Management**
-*BTEC Business Level 2 — Unit 9: Exploring Business*
+*Aligned to the subject area of BTEC Business Level 2*
 
 Duration: 15 hours · Certificate: E-Commerce Practitioner
 
@@ -169,7 +171,7 @@ Duration: 15 hours · Certificate: E-Commerce Practitioner
 ---
 
 **Customer Service Excellence**
-*BTEC Business Level 2 — Unit 8: Recruitment, Selection and Employment*
+*Aligned to the subject area of BTEC Business Level 2*
 
 Duration: 10 hours · Certificate: Customer Service Professional
 
@@ -183,7 +185,7 @@ Duration: 10 hours · Certificate: Customer Service Professional
 ---
 
 **Freelancing Internationally**
-*BTEC Business Level 3 — Unit 36: Starting a Small Business*
+*Aligned to the subject area of BTEC Business Level 3*
 
 Duration: 12 hours · Certificate: International Freelancer
 
@@ -198,7 +200,7 @@ Duration: 12 hours · Certificate: International Freelancer
 ---
 
 **Starting a Micro-Business with Zero Capital**
-*BTEC Business Level 2 — Unit 36 (applied)*
+*Aligned to the subject area of BTEC Business Level 2*
 
 Duration: 15 hours · Certificate: Micro-Business Founder
 
@@ -216,7 +218,7 @@ Duration: 15 hours · Certificate: Micro-Business Founder
 ---
 
 **Graphic Design for Business**
-*BTEC Creative Media Level 2 — Unit 2: Digital Graphics*
+*Aligned to the subject area of BTEC Creative Media Level 2*
 
 Duration: 18 hours · Certificate: Graphic Designer
 
@@ -231,7 +233,7 @@ Duration: 18 hours · Certificate: Graphic Designer
 ---
 
 **Video Production and Editing**
-*BTEC Creative Media Level 2 — Unit 9: Video Production*
+*Aligned to the subject area of BTEC Creative Media Level 2*
 
 Duration: 20 hours · Certificate: Video Producer
 
@@ -245,7 +247,7 @@ Duration: 20 hours · Certificate: Video Producer
 ---
 
 **Motion Graphics with Lottie and Rive**
-*BTEC Creative Media Level 3 — Unit 5: Motion Graphics*
+*Aligned to the subject area of BTEC Creative Media Level 3*
 
 Duration: 22 hours · Certificate: Motion Designer
 
@@ -260,7 +262,7 @@ Duration: 22 hours · Certificate: Motion Designer
 ---
 
 **UX/UI Design Fundamentals**
-*BTEC Creative Media Level 3 — Unit 19: Interactive Media Design*
+*Aligned to the subject area of BTEC Creative Media Level 3*
 
 Duration: 20 hours · Certificate: UX/UI Designer
 
@@ -294,7 +296,7 @@ Duration: 12 hours · Certificate: Digital Asset Creator
 ---
 
 **Community Health Worker Certification**
-*BTEC Health and Social Care Level 2 — Unit 1: Human Lifespan Development*
+*Aligned to the subject area of BTEC Health and Social Care Level 2*
 
 Duration: 25 hours · Certificate: Community Health Worker
 
@@ -309,7 +311,7 @@ Duration: 25 hours · Certificate: Community Health Worker
 ---
 
 **First Aid and Emergency Response**
-*BTEC Health Level 2 — Unit 5: Promoting Health and Wellbeing*
+*Aligned to the subject area of BTEC Health Level 2*
 *Aligned to: International Red Cross First Aid Standards*
 
 Duration: 20 hours · Certificate: First Aid Responder
@@ -327,7 +329,7 @@ Duration: 20 hours · Certificate: First Aid Responder
 ---
 
 **Mental Health First Aid**
-*BTEC Health Level 3 — Unit 14: Physiological Disorders and their Care*
+*Aligned to the subject area of BTEC Health Level 3*
 
 Duration: 18 hours · Certificate: Mental Health First Aider
 
@@ -346,7 +348,7 @@ Duration: 18 hours · Certificate: Mental Health First Aider
 ---
 
 **Organic Farming Certification**
-*BTEC Land-Based Studies Level 2 — Unit 3: Animal and Plant Science*
+*Aligned to the subject area of BTEC Land-Based Studies Level 2*
 
 Duration: 20 hours · Certificate: Organic Farming Practitioner
 
@@ -375,7 +377,7 @@ Duration: 18 hours · Certificate: Agricultural Business Manager
 ---
 
 **Climate-Smart Farming Techniques**
-*BTEC Environmental Science Level 3 — Unit 3: Energy Resources*
+*Aligned to the subject area of BTEC Environmental Science Level 3*
 
 Duration: 15 hours · Certificate: Climate-Smart Farmer
 
@@ -393,7 +395,7 @@ Duration: 15 hours · Certificate: Climate-Smart Farmer
 ---
 
 **Early Childhood Education**
-*BTEC Education and Early Years Level 3 — Unit 1: Principles of Early Years Practice*
+*Aligned to the subject area of BTEC Education and Early Years Level 3*
 
 Duration: 22 hours · Certificate: Early Childhood Educator
 
@@ -408,7 +410,7 @@ Duration: 22 hours · Certificate: Early Childhood Educator
 ---
 
 **Adult Literacy Teaching**
-*BTEC Education Level 3 — Unit 6: Supporting Learning Activities*
+*Aligned to the subject area of BTEC Education Level 3*
 
 Duration: 18 hours · Certificate: Adult Literacy Teacher
 
@@ -422,7 +424,7 @@ Duration: 18 hours · Certificate: Adult Literacy Teacher
 ---
 
 **Curriculum Design Basics**
-*BTEC Education Level 3 — Unit 9: Educational Research and Practice*
+*Aligned to the subject area of BTEC Education Level 3*
 
 Duration: 20 hours · Certificate: Curriculum Designer
 
@@ -457,7 +459,7 @@ Duration: 20 hours · Certificate: Professional English Communicator
 - Portfolio work submitted (for Level 3 equivalent courses)
 
 **Certificate states:**
-*"This certifies that [pseudonym] has completed [Course Name], aligned with [BTEC Level X, Unit X: Subject Name] / [Cambridge qualification name]."*
+*"This certifies that [pseudonym] has completed [Course Name], aligned with the subject area of [BTEC Level X, Subject Name] / [Cambridge qualification name]."*
 
 **The certificate includes:**
 - Course name and duration

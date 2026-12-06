@@ -200,4 +200,4 @@ The certificate records:
 *Assessment design is based on Bloom's Mastery Learning (1968), Dweck's Growth Mindset research, and Self-Determination Theory (Deci & Ryan).*
 *Full research foundation: see CURRICULUM.md*
 
-*CC BY-NC-SA 4.0 · github.com/henaswarnali-tech/Lumio*
+*CC BY-NC-SA 4.0 · github.com/henaswarnali-tech/Jonaki*

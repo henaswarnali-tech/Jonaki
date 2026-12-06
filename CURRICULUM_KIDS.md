@@ -1,9 +1,4 @@
-## Placement Assessment
-See [ASSESSMENT.md](ASSESSMENT.md) for full placement design.
-All students take a 5-minute adaptive test before Grade 1 begins.
-Entry points: Grade 1, 2, 3, 4, or 5 depending on result.
-
-# Lumio Kids — Curriculum
+# Jonaki Kids — Curriculum
 ### App 1 · Ages 5–12 · Foundation Learning · Cambridge Primary Aligned
 
 > For full lesson detail, research foundations, and assessment philosophy → see [CURRICULUM.md](CURRICULUM.md)
@@ -12,7 +7,7 @@ Entry points: Grade 1, 2, 3, 4, or 5 depending on result.
 
 ## What This App Covers
 
-Lumio Kids takes a student from zero literacy to the end of primary education — entirely self-directed, offline-capable, on a basic Android phone. No teacher required. No prerequisites.
+Jonaki Kids takes a student from zero literacy to the end of primary education — entirely self-directed, offline-capable, on a basic Android phone. No teacher required. No prerequisites.
 
 **Framework alignment:** Cambridge Primary International Framework (Stages 1–5)
 **Assessment:** Mastery-based. 70% threshold to advance. Unlimited retakes. No time limits. No scores shown.
@@ -128,7 +123,7 @@ Simple sentences · Everyday vocabulary · Name and basic information
 - What happens when one species disappears
 - Human impact on habitats: age-appropriate, factual
 
-**Life Skills** *(Lumio addition)*
+**Life Skills** *(Jonaki addition)*
 - Decision-making framework
 - Peer pressure: what it is and how to navigate it
 - Conflict resolution: 5-step model
@@ -170,13 +165,13 @@ Short texts · Paragraphs · Questions and answers · Email format
 - Colonisation — honest, age-appropriate, non-traumatising
 - Ordinary people who changed history
 
-**Climate Justice** *(Lumio addition — IPCC AR6 foundation)*
+**Climate Justice** *(Jonaki addition — IPCC AR6 foundation)*
 - Climate change as documented science, not opinion
 - Who caused it, who suffers most — the asymmetry explained simply
 - What individuals and communities can do
 - Action paired with every problem — no paralysis content
 
-**Financial Literacy** *(Lumio addition — OECD research foundation)*
+**Financial Literacy** *(Jonaki addition — OECD research foundation)*
 - What money is and how value is created
 - Active vs passive income introduced
 - Why one income source is fragile
@@ -211,14 +206,14 @@ Formal letters · News articles · Structured paragraphs
 - Earth processes: weathering, erosion
 - Human impact at global scale
 
-**Critical Thinking** *(Lumio addition)*
+**Critical Thinking** *(Jonaki addition)*
 - Argument structure: claim, evidence, reasoning
 - Strong vs weak evidence
 - Logical fallacies: how smart people are tricked
 - Media literacy: reading news critically
 - Statistical literacy: what numbers actually mean
 
-**Digital Literacy & AI** *(Lumio addition — UNESCO AI Framework)*
+**Digital Literacy & AI** *(Jonaki addition — UNESCO AI Framework)*
 - How the internet works
 - Source evaluation
 - What AI actually is and what it cannot do
@@ -245,7 +240,7 @@ Academic reading and writing · Presentations · Professional email · Interview
 - No time limit — unlimited retakes
 
 **Certificate states:**
-*"This certifies that [student pseudonym] has demonstrated mastery of Lumio Kids Grade [X], aligned with Cambridge Primary International Framework Stage [X]."*
+*"This certifies that [student pseudonym] has demonstrated mastery of Jonaki Kids Grade [X], aligned with Cambridge Primary International Framework Stage [X]."*
 
 Blockchain-verifiable via QR code. Pseudonymous — no real name stored.
 
@@ -262,6 +257,6 @@ Blockchain-verifiable via QR code. Pseudonymous — no real name stored.
 
 ---
 
-*Curriculum licence: CC BY-NC-SA 4.0 · Free to adapt, non-commercial, credit Lumio*
+*Curriculum licence: CC BY-NC-SA 4.0 · Free to adapt, non-commercial, credit Jonaki*
 *Code licence: GPL v3*
-*github.com/henaswarnali-tech/Lumio*
+*github.com/henaswarnali-tech/Jonaki*
