@@ -2,7 +2,7 @@
 
 ## The Short Version
 
-LUMIO is built for some of the most vulnerable people in the world. The community that builds it should reflect the dignity and respect we're trying to give them.
+JONAKI is built for some of the most vulnerable people in the world. The community that builds it should reflect the dignity and respect we're trying to give them.
 
 Be kind. Be honest. Be useful. Don't make this space harder to be in for anyone who belongs here.
 
@@ -10,7 +10,7 @@ Be kind. Be honest. Be useful. Don't make this space harder to be in for anyone 
 
 ## Who This Applies To
 
-Everyone who participates in the LUMIO community — in GitHub issues, pull requests, discussions, commit messages, and anywhere else the project exists. This includes contributors, maintainers, reviewers, commenters, and anyone else present in the community spaces.
+Everyone who participates in the JONAKI community — in GitHub issues, pull requests, discussions, commit messages, and anywhere else the project exists. This includes contributors, maintainers, reviewers, commenters, and anyone else present in the community spaces.
 
 ---
 
@@ -26,7 +26,7 @@ Everyone who participates in the LUMIO community — in GitHub issues, pull requ
 
 **Give credit.** If you build on someone else's idea or work, acknowledge it. If someone opened an issue that led to a fix, mention it. Small acknowledgements build a community where people feel their contributions matter.
 
-**Protect the students.** LUMIO serves children and vulnerable adults. Any content, decision, or discussion that could put those users at greater risk — even indirectly — should be raised immediately and treated seriously.
+**Protect the students.** JONAKI serves children and vulnerable adults. Any content, decision, or discussion that could put those users at greater risk — even indirectly — should be raised immediately and treated seriously.
 
 ---
 
@@ -67,6 +67,6 @@ The goal is a community where the best idea wins because it was argued most clea
 
 ---
 
-*LUMIO Code of Conduct*
+*JONAKI Code of Conduct*
 *Adapted from the Contributor Covenant (v2.1), with modifications*
-*github.com/henaswarnali-tech/Lumio*
+*github.com/henaswarnali-tech/JONAKI*
