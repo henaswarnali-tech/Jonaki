@@ -17,7 +17,7 @@ Commercial use requires written permission.
 Original publication: github.com/henaswarnali-tech/Lumio — March 2026
 -->
 
-# LUMIO Curriculum — The Full Picture
+# JONAKI Curriculum — The Full Picture
 ### Version 5.0 · With Research Foundations and Assessment Philosophy
 
 ---
