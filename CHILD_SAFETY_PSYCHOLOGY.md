@@ -1,10 +1,10 @@
 <!--
 This document is an open invitation to qualified child psychologists, trauma specialists,
-and child safety experts to contribute their expertise to LUMIO.
+and child safety experts to contribute their expertise to JONAKI.
 If you have relevant qualifications and want to contribute, please open an Issue or Pull Request.
 -->
 
-# LUMIO — Child Safety and Trauma-Informed Design Guidelines
+# JONAKI — Child Safety and Trauma-Informed Design Guidelines
 ### For Qualified Contributors: Child Psychologists, Trauma Specialists, and Child Safety Experts
 
 ---
@@ -19,15 +19,15 @@ This document is written by and for:
 - Researchers in child development, abuse prevention, and recovery
 - Organisations with direct experience supporting abused or at-risk children
 
-If you have relevant qualifications and want to contribute to how LUMIO handles sensitive content for vulnerable children — **your expertise is needed and deeply welcomed.**
+If you have relevant qualifications and want to contribute to how JONAKI handles sensitive content for vulnerable children — **your expertise is needed and deeply welcomed.**
 
 ---
 
 ## Why This Document Exists
 
-LUMIO serves children in some of the most vulnerable circumstances in the world — child labourers, children in conflict zones, children experiencing domestic violence, children without any adult they can safely trust.
+JONAKI serves children in some of the most vulnerable circumstances in the world — child labourers, children in conflict zones, children experiencing domestic violence, children without any adult they can safely trust.
 
-The curriculum team has made foundational design decisions based on published research. But research is not the same as clinical experience. The people who have sat with traumatised children, who have seen what helps and what harms, who understand the nuance that no paper fully captures — those people need to shape how LUMIO handles sensitive content.
+The curriculum team has made foundational design decisions based on published research. But research is not the same as clinical experience. The people who have sat with traumatised children, who have seen what helps and what harms, who understand the nuance that no paper fully captures — those people need to shape how JONAKI handles sensitive content.
 
 We do not have all the answers. We are asking for help.
 
@@ -35,7 +35,7 @@ We do not have all the answers. We are asking for help.
 
 ## The Core Problem We Are Trying To Solve
 
-LUMIO teaches:
+JONAKI teaches:
 - Body safety and consent
 - Healthy and unhealthy relationships
 - Mental wellbeing and emotional regulation
@@ -72,7 +72,7 @@ Instead of "tell a trusted adult" — which assumes a safe adult exists — we t
 **Question for experts:** Is Level 5 — "wait until you are older and safer" — ever harmful? Does it risk normalising an abusive situation for too long?
 
 ### Decision 3 — No In-App Reporting or AI Chat for Sensitive Disclosures
-LUMIO deliberately does NOT have an AI conversation feature for sensitive disclosures, and does NOT have an in-app abuse reporting button that contacts authorities.
+JONAKI deliberately does NOT have an AI conversation feature for sensitive disclosures, and does NOT have an in-app abuse reporting button that contacts authorities.
 
 Reasons:
 - AI responses to trauma disclosures can cause harm if not expertly designed
@@ -82,12 +82,12 @@ Reasons:
 **Question for experts:** Is this the right decision? What is the minimum safe infrastructure needed before any form of disclosure support should be offered?
 
 ### Decision 4 — Private On-Device Journal
-After sensitive lessons, LUMIO gently offers a private journal — stored only on the device, never synced, never read by anyone including developers.
+After sensitive lessons, JONAKI gently offers a private journal — stored only on the device, never synced, never read by anyone including developers.
 
 **Question for experts:** Is a private journal beneficial or could it create risk — for example, if a caregiver finds it on the device?
 
 ### Decision 5 — No Mention of Local Authorities in Countries With Poor Child Protection
-In countries without functional child protection system - LUMIO does not suggest contacting police or government authorities as a safety option.
+In countries without functional child protection system - JONAKI does not suggest contacting police or government authorities as a safety option.
 
 **Question for experts:** How should we communicate the absence of safe reporting options without increasing hopelessness?
 
@@ -113,7 +113,7 @@ We need guidance on exactly what language is appropriate at each age level for d
 What words are safe? What words can re-traumatise? At what age can each concept be introduced?
 
 ### 2. Cultural Sensitivity in Abuse Content
-Physical punishment of children is culturally normalised in many countries where LUMIO will be used. How do we:
+Physical punishment of children is culturally normalised in many countries where JONAKI will be used. How do we:
 - Teach that children deserve not to be hurt
 - Without making children feel their parents are bad people
 - Without creating conflict that could worsen the child's situation at home
@@ -148,7 +148,7 @@ If you want to directly edit this document or the curriculum, fork the repositor
 Please include your qualifications and the evidence base for your recommendations in the pull request description.
 
 ### Option 3 — Join the Advisory Group
-If you or your organisation would like to be formally acknowledged as a child safety advisor to LUMIO, please open an issue with the label `advisory-request`.
+If you or your organisation would like to be formally acknowledged as a child safety advisor to JONAKI, please open an issue with the label `advisory-request`.
 Advisors are credited in the app and in all published documentation.
 This is a volunteer role — there is no payment — but it is a real and meaningful contribution to a platform that will reach millions of children.
 
@@ -165,7 +165,7 @@ This is a volunteer role — there is no payment — but it is a real and meanin
 
 ## A Note From The Creator
 
-*I built LUMIO because I was failed by an education system that didn't see me. I know there are children using this platform who are being failed in ways far worse than I ever experienced. I am not a psychologist. I am not a child protection specialist. I am someone who cares deeply and is trying to do this right.*
+*I built JONAKI because I was failed by an education system that didn't see me. I know there are children using this platform who are being failed in ways far worse than I ever experienced. I am not a psychologist. I am not a child protection specialist. I am someone who cares deeply and is trying to do this right.*
 
 *If you have the expertise to make this safer for the most vulnerable children — please help. Not for me. For them.*
 
@@ -192,6 +192,6 @@ The following is a starting list of international child safety resources. **This
 
 ---
 
-*LUMIO Child Safety Guidelines — Open for expert contribution*
-*GPL v3 License — github.com/henaswarnali-tech/Lumio*
+*JONAKI Child Safety Guidelines — Open for expert contribution*
+*GPL v3 License — github.com/henaswarnali-tech/JONAKI*
 *Last updated: March 2026*
