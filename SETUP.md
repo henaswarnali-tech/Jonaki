@@ -1,6 +1,6 @@
-# Setting Up LUMIO Locally
+# Setting Up JONAKI Locally
 
-This guide walks you through running LUMIO on your own computer for development or testing. Read every step before starting.
+This guide walks you through running JONAKI on your own computer for development or testing. Read every step before starting.
 
 ---
 
@@ -15,7 +15,7 @@ This guide walks you through running LUMIO on your own computer for development 
 
 ## Step 1 — Install Flutter
 
-Flutter is the tool that builds LUMIO for both Android and iOS.
+Flutter is the tool that builds JONAKI for both Android and iOS.
 
 1. Go to **flutter.dev/docs/get-started/install**
 2. Select your operating system (Windows / Mac / Linux)
@@ -53,25 +53,25 @@ sudo apt install git
 
 ## Step 3 — Clone the Repository
 
-This downloads the LUMIO code to your computer.
+This downloads the JONAKI code to your computer.
 
 Open your terminal and type:
 
 ```
-git clone https://github.com/henaswarnali-tech/Lumio.git
+git clone https://github.com/henaswarnali-tech/JONAKI.git
 ```
 
 Then navigate into the folder:
 
 ```
-cd Lumio
+cd JONAKI
 ```
 
 ---
 
 ## Step 4 — Install Dependencies
 
-This installs everything LUMIO needs to run:
+This installs everything JONAKI needs to run:
 
 ```
 flutter pub get
@@ -83,11 +83,11 @@ Wait for it to finish. This may take a few minutes.
 
 ## Step 5 — Set Up Firebase
 
-LUMIO uses Firebase for user data, offline sync, and authentication.
+JONAKI uses Firebase for user data, offline sync, and authentication.
 
 1. Go to **console.firebase.google.com**
 2. Create a free account if you do not have one
-3. Tap **"Add project"** → name it `lumio-dev`
+3. Tap **"Add project"** → name it `JONAKI-dev`
 4. Follow Firebase setup instructions for Flutter at **firebase.google.com/docs/flutter/setup**
 5. Download the config file and place it in the correct folder as instructed
 
@@ -112,7 +112,7 @@ The app will build and launch. First build takes 3–5 minutes. After that it is
 3. Go to **Settings → Developer Options** → turn on **USB Debugging**
 4. Connect your phone to your computer with a USB cable
 5. Run `flutter devices` to confirm your phone is detected
-6. Run `flutter run` to launch LUMIO on your phone
+6. Run `flutter run` to launch JONAKI on your phone
 
 ---
 
@@ -132,7 +132,7 @@ Open an Issue on GitHub with the exact error message from your terminal.
 ## Project Folder Structure
 
 ```
-lumio/
+JONAKI/
 ├── lib/                    # All Flutter app code
 │   ├── main.dart           # App entry point
 │   ├── screens/            # Individual app screens
@@ -163,4 +163,4 @@ We will help you from there.
 
 ---
 
-*Thank you for setting up LUMIO. Every developer who runs this locally brings the project one step closer to the children it was built for.*
+*Thank you for setting up JONAKI. Every developer who runs this locally brings the project one step closer to the children it was built for.*
