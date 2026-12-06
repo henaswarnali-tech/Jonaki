@@ -1,6 +1,6 @@
-# Contributing to LUMIO
+# Contributing to JONAKI
 
-First — thank you. Every contribution to LUMIO, no matter how small, reaches a real child or adult who has no other access to education. That is not an exaggeration. It is the entire point.
+First — thank you. Every contribution to JONAKI, no matter how small, reaches a real child or adult who has no other access to education. That is not an exaggeration. It is the entire point.
 
 This document explains how to contribute. You do not need to be a developer.
 
@@ -15,7 +15,7 @@ Anyone. Seriously.
 - You can draw? You can create illustrations or animations.
 - You write code? You can build features or fix bugs.
 - You have lived experience with ADHD, dyslexia, or another learning difference? Your feedback is more valuable than any developer's opinion.
-- You know someone in an underserved community? You can test LUMIO with real users and report back.
+- You know someone in an underserved community? You can test JONAKI with real users and report back.
 
 ---
 
@@ -50,7 +50,7 @@ Fix bugs, build features, or improve performance.
 - Test on both Android and iOS if possible
 
 ### 🧪 User Testing
-Test LUMIO with real learners and report findings.
+Test JONAKI with real learners and report findings.
 - Document who tested it (age, literacy level, location — no names)
 - Note what confused them, what delighted them, what broke
 - Submit findings as an issue with the label `user-testing`
@@ -96,7 +96,7 @@ Go to the **Issues** tab → tap **New Issue** → describe clearly what you fou
 
 ## Code of Conduct
 
-LUMIO is a safe space for contributors of all backgrounds, nationalities, languages, neurotypes, and experience levels.
+JONAKI is a safe space for contributors of all backgrounds, nationalities, languages, neurotypes, and experience levels.
 
 We do not tolerate:
 - Discrimination of any kind
