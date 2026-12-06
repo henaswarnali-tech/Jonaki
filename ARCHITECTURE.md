@@ -1,12 +1,12 @@
-# LUMIO — Technical Architecture
+# JONAKI — Technical Architecture
 
-> This document is for developers who want to contribute code. It explains how LUMIO is structured, why it's built the way it is, and how the pieces connect. Read this before writing any code.
+> This document is for developers who want to contribute code. It explains how JONAKI is structured, why it's built the way it is, and how the pieces connect. Read this before writing any code.
 
 ---
 
 ## The Core Constraint That Shapes Everything
 
-LUMIO is designed for users on low-end Android devices (2GB RAM, older processors) with intermittent or no internet access. Every architectural decision flows from this constraint.
+JONAKI is designed for users on low-end Android devices (2GB RAM, older processors) with intermittent or no internet access. Every architectural decision flows from this constraint.
 
 - **Offline-first** — the app must work completely without internet. Network is a bonus, not a requirement.
 - **Low memory** — no heavy libraries, no keeping large data trees in RAM.
@@ -36,7 +36,7 @@ If a technical decision makes the app heavier, slower, or more network-dependent
 ## Repository Structure
 
 ```
-lumio/
+JONAKI/
 │
 ├── lib/                          # All Dart application code
 │   │
@@ -227,7 +227,7 @@ The mode can be changed at any time from settings. Changing mode does not affect
 
 ## Assessment Logic
 
-LUMIO's assessment is mastery-based, not time-based. Here's the logic:
+JONAKI's assessment is mastery-based, not time-based. Here's the logic:
 
 **Placement assessment (Stage 0):**
 ```
@@ -283,7 +283,7 @@ Student achieves mastery of a grade or pathway level
   → Certificate shown in app with QR for verification
 ```
 
-**Privacy:** Certificates use a student pseudonym (not their real name, which LUMIO doesn't collect). The student controls whether to share the certificate and QR with anyone.
+**Privacy:** Certificates use a student pseudonym (not their real name, which JONAKI doesn't collect). The student controls whether to share the certificate and QR with anyone.
 
 ---
 
@@ -467,5 +467,5 @@ Open a GitHub Issue tagged `architecture-question` and describe what you're tryi
 
 ---
 
-*LUMIO Technical Architecture v1.0*
-*github.com/henaswarnali-tech/Lumio*
+*JONAKI Technical Architecture v1.0*
+*github.com/henaswarnali-tech/JONAKI*
