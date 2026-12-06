@@ -2,11 +2,11 @@
 
 ## Reporting a Vulnerability
 
-If you find a security vulnerability in LUMIO — in the app code, the certificate system, the authentication logic, or anywhere else — please do not open a public GitHub issue. A public issue exposes the vulnerability to everyone before it can be fixed.
+If you find a security vulnerability in JONAKI — in the app code, the certificate system, the authentication logic, or anywhere else — please do not open a public GitHub issue. A public issue exposes the vulnerability to everyone before it can be fixed.
 
 **Instead, report it privately:**
 
-Go to the [Security tab](https://github.com/henaswarnali-tech/Lumio/security) of this repository and use the **"Report a vulnerability"** button. This sends a private report directly to the maintainer.
+Go to the [Security tab](https://github.com/henaswarnali-tech/JONAKI/security) of this repository and use the **"Report a vulnerability"** button. This sends a private report directly to the maintainer.
 
 If you cannot use that method, contact the maintainer directly through GitHub.
 
@@ -31,9 +31,9 @@ You'll receive an acknowledgement within 72 hours. We'll keep you updated as the
 
 ## Our Priority Areas
 
-Given what LUMIO is and who uses it, we take the following especially seriously:
+Given what JONAKI is and who uses it, we take the following especially seriously:
 
-**Student privacy.** LUMIO collects no personal identifying information. No names, no email addresses, no phone numbers. Any vulnerability that could expose a student's device ID, progress data, or location is high severity.
+**Student privacy.** JONAKI collects no personal identifying information. No names, no email addresses, no phone numbers. Any vulnerability that could expose a student's device ID, progress data, or location is high severity.
 
 **The private journal.** Lesson content occasionally offers students a private journal — stored only on-device, never synced. Any vulnerability that could access or expose journal data is critical.
 
@@ -45,10 +45,10 @@ Given what LUMIO is and who uses it, we take the following especially seriously:
 
 ## Scope
 
-This policy covers the LUMIO application code and infrastructure managed in this repository.
+This policy covers the JONAKI application code and infrastructure managed in this repository.
 
 It does not cover third-party services (Firebase, Blockcerts, IPFS) — report vulnerabilities in those services to their respective maintainers.
 
 ---
 
-*github.com/henaswarnali-tech/Lumio*
+*github.com/henaswarnali-tech/JONAKI*
